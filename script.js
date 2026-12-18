@@ -20,11 +20,11 @@
     storageKey: 'paisabhai_auth_session_v1'
   };
 
-  const STORAGE_KEY = 'paisabhai_ledger_store_v4';
+  const STORAGE_KEY = 'paisabhai_ledger_store_v5';
 
   // Neutral, fully editable starter defaults
   const DEFAULT_INITIAL_STATE = {
-    schemaVersion: 4,
+    schemaVersion: 5,
     settings: {
       currency: '₹',
       appName: 'Paisabhai'
@@ -1171,7 +1171,7 @@
 },
     transactions: [
       {
-            "id": "tx_hist_841",
+            "id": "tx_hist_848",
             "date": "2026-10-29",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -1182,7 +1182,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_842",
+            "id": "tx_hist_849",
             "date": "2026-10-29",
             "particularId": "part_1",
             "categoryId": "cat_34",
@@ -1193,7 +1193,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_843",
+            "id": "tx_hist_850",
             "date": "2026-10-29",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -1204,7 +1204,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_844",
+            "id": "tx_hist_851",
             "date": "2026-10-29",
             "particularId": "part_1",
             "categoryId": "cat_24",
@@ -1215,7 +1215,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_845",
+            "id": "tx_hist_852",
             "date": "2026-10-29",
             "particularId": "part_1",
             "categoryId": "cat_13",
@@ -1226,7 +1226,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_846",
+            "id": "tx_hist_853",
             "date": "2026-10-29",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -1237,7 +1237,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_847",
+            "id": "tx_hist_854",
             "date": "2026-10-29",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -1248,7 +1248,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_848",
+            "id": "tx_hist_855",
             "date": "2026-10-29",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -1259,7 +1259,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_849",
+            "id": "tx_hist_856",
             "date": "2026-10-29",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -1270,7 +1270,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_850",
+            "id": "tx_hist_857",
             "date": "2026-10-29",
             "particularId": "part_7",
             "categoryId": "cat_5",
@@ -1281,7 +1281,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_835",
+            "id": "tx_hist_842",
             "date": "2026-10-28",
             "particularId": "part_7",
             "categoryId": "cat_29",
@@ -1292,7 +1292,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_836",
+            "id": "tx_hist_843",
             "date": "2026-10-28",
             "particularId": "part_7",
             "categoryId": "cat_56",
@@ -1303,7 +1303,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_837",
+            "id": "tx_hist_844",
             "date": "2026-10-28",
             "particularId": "part_7",
             "categoryId": "cat_25",
@@ -1314,7 +1314,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_838",
+            "id": "tx_hist_845",
             "date": "2026-10-28",
             "particularId": "part_7",
             "categoryId": "cat_14",
@@ -1325,7 +1325,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_839",
+            "id": "tx_hist_846",
             "date": "2026-10-28",
             "particularId": "part_7",
             "categoryId": "cat_9",
@@ -1336,7 +1336,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_840",
+            "id": "tx_hist_847",
             "date": "2026-10-28",
             "particularId": "part_7",
             "categoryId": "cat_12",
@@ -1347,7 +1347,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_830",
+            "id": "tx_hist_837",
             "date": "2026-10-27",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -1358,7 +1358,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_831",
+            "id": "tx_hist_838",
             "date": "2026-10-27",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -1369,7 +1369,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_832",
+            "id": "tx_hist_839",
             "date": "2026-10-27",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -1380,7 +1380,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_833",
+            "id": "tx_hist_840",
             "date": "2026-10-27",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -1391,7 +1391,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_834",
+            "id": "tx_hist_841",
             "date": "2026-10-27",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -1402,7 +1402,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_828",
+            "id": "tx_hist_835",
             "date": "2026-10-24",
             "particularId": "part_7",
             "categoryId": "cat_25",
@@ -1413,7 +1413,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_829",
+            "id": "tx_hist_836",
             "date": "2026-10-24",
             "particularId": "part_1",
             "categoryId": "cat_24",
@@ -1424,7 +1424,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_822",
+            "id": "tx_hist_829",
             "date": "2026-10-23",
             "particularId": "part_7",
             "categoryId": "cat_56",
@@ -1435,7 +1435,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_823",
+            "id": "tx_hist_830",
             "date": "2026-10-23",
             "particularId": "part_7",
             "categoryId": "cat_38",
@@ -1446,7 +1446,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_824",
+            "id": "tx_hist_831",
             "date": "2026-10-23",
             "particularId": "part_7",
             "categoryId": "cat_56",
@@ -1457,7 +1457,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_825",
+            "id": "tx_hist_832",
             "date": "2026-10-23",
             "particularId": "part_7",
             "categoryId": "cat_12",
@@ -1468,7 +1468,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_826",
+            "id": "tx_hist_833",
             "date": "2026-10-23",
             "particularId": "part_7",
             "categoryId": "cat_12",
@@ -1479,7 +1479,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_827",
+            "id": "tx_hist_834",
             "date": "2026-10-23",
             "particularId": "part_7",
             "categoryId": "cat_56",
@@ -1490,7 +1490,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_819",
+            "id": "tx_hist_826",
             "date": "2026-10-22",
             "particularId": "part_1",
             "categoryId": "cat_40",
@@ -1501,7 +1501,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_820",
+            "id": "tx_hist_827",
             "date": "2026-10-22",
             "particularId": "part_1",
             "categoryId": "cat_34",
@@ -1512,7 +1512,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_821",
+            "id": "tx_hist_828",
             "date": "2026-10-22",
             "particularId": "part_7",
             "categoryId": "cat_34",
@@ -1523,7 +1523,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_816",
+            "id": "tx_hist_823",
             "date": "2026-10-21",
             "particularId": "part_7",
             "categoryId": "cat_26",
@@ -1534,7 +1534,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_817",
+            "id": "tx_hist_824",
             "date": "2026-10-21",
             "particularId": "part_7",
             "categoryId": "cat_5",
@@ -1545,7 +1545,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_818",
+            "id": "tx_hist_825",
             "date": "2026-10-21",
             "particularId": "part_7",
             "categoryId": "cat_26",
@@ -1556,7 +1556,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_815",
+            "id": "tx_hist_822",
             "date": "2026-10-18",
             "particularId": "part_7",
             "categoryId": "cat_26",
@@ -1567,7 +1567,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_806",
+            "id": "tx_hist_813",
             "date": "2026-10-17",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -1578,7 +1578,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_807",
+            "id": "tx_hist_814",
             "date": "2026-10-17",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -1589,7 +1589,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_808",
+            "id": "tx_hist_815",
             "date": "2026-10-17",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -1600,7 +1600,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_809",
+            "id": "tx_hist_816",
             "date": "2026-10-17",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -1611,7 +1611,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_810",
+            "id": "tx_hist_817",
             "date": "2026-10-17",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -1622,7 +1622,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_811",
+            "id": "tx_hist_818",
             "date": "2026-10-17",
             "particularId": "part_3",
             "categoryId": "cat_47",
@@ -1633,7 +1633,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_812",
+            "id": "tx_hist_819",
             "date": "2026-10-17",
             "particularId": "part_1",
             "categoryId": "cat_21",
@@ -1644,7 +1644,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_813",
+            "id": "tx_hist_820",
             "date": "2026-10-17",
             "particularId": "part_7",
             "categoryId": "cat_26",
@@ -1655,7 +1655,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_814",
+            "id": "tx_hist_821",
             "date": "2026-10-17",
             "particularId": "part_7",
             "categoryId": "cat_12",
@@ -1666,7 +1666,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_804",
+            "id": "tx_hist_811",
             "date": "2026-10-16",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -1677,7 +1677,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_805",
+            "id": "tx_hist_812",
             "date": "2026-10-16",
             "particularId": "part_7",
             "categoryId": "cat_25",
@@ -1688,7 +1688,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_797",
+            "id": "tx_hist_804",
             "date": "2026-10-15",
             "particularId": "part_3",
             "categoryId": "cat_48",
@@ -1699,7 +1699,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_798",
+            "id": "tx_hist_805",
             "date": "2026-10-15",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -1710,7 +1710,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_799",
+            "id": "tx_hist_806",
             "date": "2026-10-15",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -1721,7 +1721,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_800",
+            "id": "tx_hist_807",
             "date": "2026-10-15",
             "particularId": "part_3",
             "categoryId": "cat_27",
@@ -1732,7 +1732,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_801",
+            "id": "tx_hist_808",
             "date": "2026-10-15",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -1743,7 +1743,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_802",
+            "id": "tx_hist_809",
             "date": "2026-10-15",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -1754,7 +1754,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_803",
+            "id": "tx_hist_810",
             "date": "2026-10-15",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -1765,7 +1765,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_796",
+            "id": "tx_hist_803",
             "date": "2026-10-14",
             "particularId": "part_7",
             "categoryId": "cat_13",
@@ -1776,7 +1776,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_794",
+            "id": "tx_hist_801",
             "date": "2026-10-13",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -1787,7 +1787,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_795",
+            "id": "tx_hist_802",
             "date": "2026-10-13",
             "particularId": "part_7",
             "categoryId": "cat_13",
@@ -1798,7 +1798,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_791",
+            "id": "tx_hist_798",
             "date": "2026-10-12",
             "particularId": "part_1",
             "categoryId": "cat_24",
@@ -1809,7 +1809,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_792",
+            "id": "tx_hist_799",
             "date": "2026-10-12",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -1820,7 +1820,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_793",
+            "id": "tx_hist_800",
             "date": "2026-10-12",
             "particularId": "part_7",
             "categoryId": "cat_25",
@@ -1831,7 +1831,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_786",
+            "id": "tx_hist_793",
             "date": "2026-10-11",
             "particularId": "part_7",
             "categoryId": "cat_24",
@@ -1842,7 +1842,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_787",
+            "id": "tx_hist_794",
             "date": "2026-10-11",
             "particularId": "part_7",
             "categoryId": "cat_26",
@@ -1853,7 +1853,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_788",
+            "id": "tx_hist_795",
             "date": "2026-10-11",
             "particularId": "part_7",
             "categoryId": "cat_26",
@@ -1864,7 +1864,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_789",
+            "id": "tx_hist_796",
             "date": "2026-10-11",
             "particularId": "part_7",
             "categoryId": "cat_13",
@@ -1875,7 +1875,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_790",
+            "id": "tx_hist_797",
             "date": "2026-10-11",
             "particularId": "part_7",
             "categoryId": "cat_26",
@@ -1886,7 +1886,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_778",
+            "id": "tx_hist_785",
             "date": "2026-10-08",
             "particularId": "part_3",
             "categoryId": "cat_47",
@@ -1897,7 +1897,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_779",
+            "id": "tx_hist_786",
             "date": "2026-10-08",
             "particularId": "part_3",
             "categoryId": "cat_46",
@@ -1908,7 +1908,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_780",
+            "id": "tx_hist_787",
             "date": "2026-10-08",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -1919,7 +1919,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_781",
+            "id": "tx_hist_788",
             "date": "2026-10-08",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -1930,7 +1930,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_782",
+            "id": "tx_hist_789",
             "date": "2026-10-08",
             "particularId": "part_3",
             "categoryId": "cat_30",
@@ -1941,7 +1941,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_783",
+            "id": "tx_hist_790",
             "date": "2026-10-08",
             "particularId": "part_7",
             "categoryId": "cat_26",
@@ -1952,7 +1952,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_784",
+            "id": "tx_hist_791",
             "date": "2026-10-08",
             "particularId": "part_1",
             "categoryId": "cat_24",
@@ -1963,7 +1963,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_785",
+            "id": "tx_hist_792",
             "date": "2026-10-08",
             "particularId": "part_7",
             "categoryId": "cat_26",
@@ -1974,7 +1974,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_774",
+            "id": "tx_hist_781",
             "date": "2026-10-07",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -1985,7 +1985,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_775",
+            "id": "tx_hist_782",
             "date": "2026-10-07",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -1996,7 +1996,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_776",
+            "id": "tx_hist_783",
             "date": "2026-10-07",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -2007,7 +2007,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_777",
+            "id": "tx_hist_784",
             "date": "2026-10-07",
             "particularId": "part_1",
             "categoryId": "cat_21",
@@ -2018,7 +2018,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_770",
+            "id": "tx_hist_777",
             "date": "2026-10-06",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -2029,7 +2029,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_771",
+            "id": "tx_hist_778",
             "date": "2026-10-06",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -2040,7 +2040,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_772",
+            "id": "tx_hist_779",
             "date": "2026-10-06",
             "particularId": "part_1",
             "categoryId": "cat_13",
@@ -2051,7 +2051,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_773",
+            "id": "tx_hist_780",
             "date": "2026-10-06",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -2062,7 +2062,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_766",
+            "id": "tx_hist_773",
             "date": "2026-10-05",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -2073,7 +2073,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_767",
+            "id": "tx_hist_774",
             "date": "2026-10-05",
             "particularId": "part_7",
             "categoryId": "cat_26",
@@ -2084,7 +2084,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_768",
+            "id": "tx_hist_775",
             "date": "2026-10-05",
             "particularId": "part_1",
             "categoryId": "cat_21",
@@ -2095,7 +2095,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_769",
+            "id": "tx_hist_776",
             "date": "2026-10-05",
             "particularId": "part_1",
             "categoryId": "cat_13",
@@ -2106,7 +2106,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_759",
+            "id": "tx_hist_766",
             "date": "2026-10-04",
             "particularId": "part_7",
             "categoryId": "cat_15",
@@ -2117,7 +2117,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_760",
+            "id": "tx_hist_767",
             "date": "2026-10-04",
             "particularId": "part_7",
             "categoryId": "cat_35",
@@ -2128,7 +2128,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_761",
+            "id": "tx_hist_768",
             "date": "2026-10-04",
             "particularId": "part_7",
             "categoryId": "cat_9",
@@ -2139,7 +2139,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_762",
+            "id": "tx_hist_769",
             "date": "2026-10-04",
             "particularId": "part_7",
             "categoryId": "cat_26",
@@ -2150,7 +2150,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_763",
+            "id": "tx_hist_770",
             "date": "2026-10-04",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -2161,7 +2161,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_764",
+            "id": "tx_hist_771",
             "date": "2026-10-04",
             "particularId": "part_1",
             "categoryId": "cat_13",
@@ -2172,7 +2172,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_765",
+            "id": "tx_hist_772",
             "date": "2026-10-04",
             "particularId": "part_7",
             "categoryId": "cat_13",
@@ -2183,7 +2183,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_758",
+            "id": "tx_hist_765",
             "date": "2026-10-03",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -2194,7 +2194,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_750",
+            "id": "tx_hist_757",
             "date": "2026-10-02",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -2205,7 +2205,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_751",
+            "id": "tx_hist_758",
             "date": "2026-10-02",
             "particularId": "part_7",
             "categoryId": "cat_35",
@@ -2216,7 +2216,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_752",
+            "id": "tx_hist_759",
             "date": "2026-10-02",
             "particularId": "part_1",
             "categoryId": "cat_12",
@@ -2227,7 +2227,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_753",
+            "id": "tx_hist_760",
             "date": "2026-10-02",
             "particularId": "part_1",
             "categoryId": "cat_12",
@@ -2238,7 +2238,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_754",
+            "id": "tx_hist_761",
             "date": "2026-10-02",
             "particularId": "part_1",
             "categoryId": "cat_24",
@@ -2249,7 +2249,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_755",
+            "id": "tx_hist_762",
             "date": "2026-10-02",
             "particularId": "part_1",
             "categoryId": "cat_6",
@@ -2260,7 +2260,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_756",
+            "id": "tx_hist_763",
             "date": "2026-10-02",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -2271,7 +2271,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_757",
+            "id": "tx_hist_764",
             "date": "2026-10-02",
             "particularId": "part_1",
             "categoryId": "cat_21",
@@ -2282,7 +2282,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_742",
+            "id": "tx_hist_749",
             "date": "2026-10-01",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -2293,7 +2293,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_743",
+            "id": "tx_hist_750",
             "date": "2026-10-01",
             "particularId": "part_5",
             "categoryId": "cat_36",
@@ -2304,7 +2304,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_744",
+            "id": "tx_hist_751",
             "date": "2026-10-01",
             "particularId": "part_1",
             "categoryId": "cat_12",
@@ -2315,7 +2315,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_745",
+            "id": "tx_hist_752",
             "date": "2026-10-01",
             "particularId": "part_1",
             "categoryId": "cat_13",
@@ -2326,7 +2326,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_746",
+            "id": "tx_hist_753",
             "date": "2026-10-01",
             "particularId": "part_1",
             "categoryId": "cat_12",
@@ -2337,7 +2337,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_747",
+            "id": "tx_hist_754",
             "date": "2026-10-01",
             "particularId": "part_1",
             "categoryId": "cat_13",
@@ -2348,7 +2348,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_748",
+            "id": "tx_hist_755",
             "date": "2026-10-01",
             "particularId": "part_1",
             "categoryId": "cat_12",
@@ -2359,7 +2359,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_749",
+            "id": "tx_hist_756",
             "date": "2026-10-01",
             "particularId": "part_1",
             "categoryId": "cat_13",
@@ -2370,7 +2370,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_737",
+            "id": "tx_hist_744",
             "date": "2026-09-30",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -2381,7 +2381,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_738",
+            "id": "tx_hist_745",
             "date": "2026-09-30",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -2392,7 +2392,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_739",
+            "id": "tx_hist_746",
             "date": "2026-09-30",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -2403,7 +2403,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_740",
+            "id": "tx_hist_747",
             "date": "2026-09-30",
             "particularId": "part_3",
             "categoryId": "cat_49",
@@ -2414,7 +2414,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_741",
+            "id": "tx_hist_748",
             "date": "2026-09-30",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -2425,7 +2425,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_732",
+            "id": "tx_hist_739",
             "date": "2026-09-29",
             "particularId": "part_1",
             "categoryId": "cat_31",
@@ -2436,7 +2436,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_733",
+            "id": "tx_hist_740",
             "date": "2026-09-29",
             "particularId": "part_1",
             "categoryId": "cat_11",
@@ -2447,7 +2447,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_734",
+            "id": "tx_hist_741",
             "date": "2026-09-29",
             "particularId": "part_3",
             "categoryId": "cat_11",
@@ -2458,7 +2458,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_735",
+            "id": "tx_hist_742",
             "date": "2026-09-29",
             "particularId": "part_1",
             "categoryId": "cat_24",
@@ -2469,7 +2469,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_736",
+            "id": "tx_hist_743",
             "date": "2026-09-29",
             "particularId": "part_7",
             "categoryId": "cat_13",
@@ -2480,7 +2480,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_727",
+            "id": "tx_hist_734",
             "date": "2026-09-28",
             "particularId": "part_6",
             "categoryId": "cat_17",
@@ -2491,7 +2491,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_728",
+            "id": "tx_hist_735",
             "date": "2026-09-28",
             "particularId": "part_6",
             "categoryId": "cat_17",
@@ -2502,7 +2502,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_729",
+            "id": "tx_hist_736",
             "date": "2026-09-28",
             "particularId": "part_7",
             "categoryId": "cat_35",
@@ -2513,7 +2513,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_730",
+            "id": "tx_hist_737",
             "date": "2026-09-28",
             "particularId": "part_7",
             "categoryId": "cat_13",
@@ -2524,7 +2524,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_731",
+            "id": "tx_hist_738",
             "date": "2026-09-28",
             "particularId": "part_1",
             "categoryId": "cat_6",
@@ -2535,7 +2535,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_723",
+            "id": "tx_hist_730",
             "date": "2026-09-26",
             "particularId": "part_7",
             "categoryId": "cat_25",
@@ -2546,7 +2546,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_724",
+            "id": "tx_hist_731",
             "date": "2026-09-26",
             "particularId": "part_7",
             "categoryId": "cat_12",
@@ -2557,7 +2557,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_725",
+            "id": "tx_hist_732",
             "date": "2026-09-26",
             "particularId": "part_7",
             "categoryId": "cat_26",
@@ -2568,7 +2568,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_726",
+            "id": "tx_hist_733",
             "date": "2026-09-26",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -2579,7 +2579,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_710",
+            "id": "tx_hist_717",
             "date": "2026-09-25",
             "particularId": "part_1",
             "categoryId": "cat_34",
@@ -2590,7 +2590,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_711",
+            "id": "tx_hist_718",
             "date": "2026-09-25",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -2601,7 +2601,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_712",
+            "id": "tx_hist_719",
             "date": "2026-09-25",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -2612,7 +2612,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_713",
+            "id": "tx_hist_720",
             "date": "2026-09-25",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -2623,7 +2623,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_714",
+            "id": "tx_hist_721",
             "date": "2026-09-25",
             "particularId": "part_3",
             "categoryId": "cat_30",
@@ -2634,7 +2634,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_715",
+            "id": "tx_hist_722",
             "date": "2026-09-25",
             "particularId": "part_1",
             "categoryId": "cat_23",
@@ -2645,7 +2645,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_716",
+            "id": "tx_hist_723",
             "date": "2026-09-25",
             "particularId": "part_3",
             "categoryId": "cat_46",
@@ -2656,7 +2656,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_717",
+            "id": "tx_hist_724",
             "date": "2026-09-25",
             "particularId": "part_3",
             "categoryId": "cat_46",
@@ -2667,7 +2667,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_718",
+            "id": "tx_hist_725",
             "date": "2026-09-25",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -2678,7 +2678,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_719",
+            "id": "tx_hist_726",
             "date": "2026-09-25",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -2689,7 +2689,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_720",
+            "id": "tx_hist_727",
             "date": "2026-09-25",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -2700,7 +2700,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_721",
+            "id": "tx_hist_728",
             "date": "2026-09-25",
             "particularId": "part_7",
             "categoryId": "cat_25",
@@ -2711,7 +2711,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_722",
+            "id": "tx_hist_729",
             "date": "2026-09-25",
             "particularId": "part_7",
             "categoryId": "cat_43",
@@ -2722,7 +2722,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_708",
+            "id": "tx_hist_715",
             "date": "2026-09-24",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -2733,7 +2733,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_709",
+            "id": "tx_hist_716",
             "date": "2026-09-24",
             "particularId": "part_1",
             "categoryId": "cat_24",
@@ -2744,7 +2744,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_703",
+            "id": "tx_hist_710",
             "date": "2026-09-23",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -2755,7 +2755,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_704",
+            "id": "tx_hist_711",
             "date": "2026-09-23",
             "particularId": "part_7",
             "categoryId": "cat_13",
@@ -2766,7 +2766,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_705",
+            "id": "tx_hist_712",
             "date": "2026-09-23",
             "particularId": "part_7",
             "categoryId": "cat_25",
@@ -2777,7 +2777,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_706",
+            "id": "tx_hist_713",
             "date": "2026-09-23",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -2788,7 +2788,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_707",
+            "id": "tx_hist_714",
             "date": "2026-09-23",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -2799,7 +2799,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_698",
+            "id": "tx_hist_705",
             "date": "2026-09-21",
             "particularId": "part_7",
             "categoryId": "cat_24",
@@ -2810,7 +2810,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_699",
+            "id": "tx_hist_706",
             "date": "2026-09-21",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -2821,7 +2821,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_700",
+            "id": "tx_hist_707",
             "date": "2026-09-21",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -2832,7 +2832,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_701",
+            "id": "tx_hist_708",
             "date": "2026-09-21",
             "particularId": "part_6",
             "categoryId": "cat_19",
@@ -2843,7 +2843,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_702",
+            "id": "tx_hist_709",
             "date": "2026-09-21",
             "particularId": "part_7",
             "categoryId": "cat_24",
@@ -2854,7 +2854,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_689",
+            "id": "tx_hist_696",
             "date": "2026-09-20",
             "particularId": "part_1",
             "categoryId": "cat_24",
@@ -2865,7 +2865,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_690",
+            "id": "tx_hist_697",
             "date": "2026-09-20",
             "particularId": "part_1",
             "categoryId": "cat_21",
@@ -2876,7 +2876,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_691",
+            "id": "tx_hist_698",
             "date": "2026-09-20",
             "particularId": "part_7",
             "categoryId": "cat_13",
@@ -2887,7 +2887,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_692",
+            "id": "tx_hist_699",
             "date": "2026-09-20",
             "particularId": "part_7",
             "categoryId": "cat_25",
@@ -2898,7 +2898,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_693",
+            "id": "tx_hist_700",
             "date": "2026-09-20",
             "particularId": "part_7",
             "categoryId": "cat_12",
@@ -2909,7 +2909,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_694",
+            "id": "tx_hist_701",
             "date": "2026-09-20",
             "particularId": "part_7",
             "categoryId": "cat_25",
@@ -2920,7 +2920,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_695",
+            "id": "tx_hist_702",
             "date": "2026-09-20",
             "particularId": "part_7",
             "categoryId": "cat_25",
@@ -2931,7 +2931,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_696",
+            "id": "tx_hist_703",
             "date": "2026-09-20",
             "particularId": "part_7",
             "categoryId": "cat_12",
@@ -2942,7 +2942,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_697",
+            "id": "tx_hist_704",
             "date": "2026-09-20",
             "particularId": "part_7",
             "categoryId": "cat_38",
@@ -2953,7 +2953,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_687",
+            "id": "tx_hist_694",
             "date": "2026-09-19",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -2964,7 +2964,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_688",
+            "id": "tx_hist_695",
             "date": "2026-09-19",
             "particularId": "part_3",
             "categoryId": "cat_46",
@@ -2975,7 +2975,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_683",
+            "id": "tx_hist_690",
             "date": "2026-09-17",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -2986,7 +2986,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_684",
+            "id": "tx_hist_691",
             "date": "2026-09-17",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -2997,7 +2997,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_685",
+            "id": "tx_hist_692",
             "date": "2026-09-17",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -3008,7 +3008,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_686",
+            "id": "tx_hist_693",
             "date": "2026-09-17",
             "particularId": "part_3",
             "categoryId": "cat_42",
@@ -3019,7 +3019,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_675",
+            "id": "tx_hist_682",
             "date": "2026-09-15",
             "particularId": "part_3",
             "categoryId": "cat_46",
@@ -3030,7 +3030,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_676",
+            "id": "tx_hist_683",
             "date": "2026-09-15",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -3041,7 +3041,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_677",
+            "id": "tx_hist_684",
             "date": "2026-09-15",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -3052,7 +3052,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_678",
+            "id": "tx_hist_685",
             "date": "2026-09-15",
             "particularId": "part_1",
             "categoryId": "cat_21",
@@ -3063,7 +3063,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_679",
+            "id": "tx_hist_686",
             "date": "2026-09-15",
             "particularId": "part_1",
             "categoryId": "cat_21",
@@ -3074,7 +3074,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_680",
+            "id": "tx_hist_687",
             "date": "2026-09-15",
             "particularId": "part_7",
             "categoryId": "cat_5",
@@ -3085,7 +3085,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_681",
+            "id": "tx_hist_688",
             "date": "2026-09-15",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -3096,7 +3096,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_682",
+            "id": "tx_hist_689",
             "date": "2026-09-15",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -3107,7 +3107,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_673",
+            "id": "tx_hist_680",
             "date": "2026-09-14",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -3118,7 +3118,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_674",
+            "id": "tx_hist_681",
             "date": "2026-09-14",
             "particularId": "part_3",
             "categoryId": "cat_30",
@@ -3129,7 +3129,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_670",
+            "id": "tx_hist_677",
             "date": "2026-09-13",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -3140,7 +3140,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_671",
+            "id": "tx_hist_678",
             "date": "2026-09-13",
             "particularId": "part_7",
             "categoryId": "cat_5",
@@ -3151,7 +3151,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_672",
+            "id": "tx_hist_679",
             "date": "2026-09-13",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -3162,7 +3162,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_664",
+            "id": "tx_hist_671",
             "date": "2026-09-12",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -3173,7 +3173,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_665",
+            "id": "tx_hist_672",
             "date": "2026-09-12",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -3184,7 +3184,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_666",
+            "id": "tx_hist_673",
             "date": "2026-09-12",
             "particularId": "part_3",
             "categoryId": "cat_24",
@@ -3195,7 +3195,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_667",
+            "id": "tx_hist_674",
             "date": "2026-09-12",
             "particularId": "part_3",
             "categoryId": "cat_24",
@@ -3206,7 +3206,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_668",
+            "id": "tx_hist_675",
             "date": "2026-09-12",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -3217,7 +3217,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_669",
+            "id": "tx_hist_676",
             "date": "2026-09-12",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -3228,7 +3228,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_653",
+            "id": "tx_hist_660",
             "date": "2026-09-11",
             "particularId": "part_7",
             "categoryId": "cat_26",
@@ -3239,7 +3239,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_654",
+            "id": "tx_hist_661",
             "date": "2026-09-11",
             "particularId": "part_1",
             "categoryId": "cat_21",
@@ -3250,7 +3250,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_655",
+            "id": "tx_hist_662",
             "date": "2026-09-11",
             "particularId": "part_3",
             "categoryId": "cat_24",
@@ -3261,7 +3261,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_656",
+            "id": "tx_hist_663",
             "date": "2026-09-11",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -3272,7 +3272,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_657",
+            "id": "tx_hist_664",
             "date": "2026-09-11",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -3283,7 +3283,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_658",
+            "id": "tx_hist_665",
             "date": "2026-09-11",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -3294,7 +3294,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_659",
+            "id": "tx_hist_666",
             "date": "2026-09-11",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -3305,7 +3305,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_660",
+            "id": "tx_hist_667",
             "date": "2026-09-11",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -3316,7 +3316,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_661",
+            "id": "tx_hist_668",
             "date": "2026-09-11",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -3327,7 +3327,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_662",
+            "id": "tx_hist_669",
             "date": "2026-09-11",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -3338,7 +3338,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_663",
+            "id": "tx_hist_670",
             "date": "2026-09-11",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -3349,7 +3349,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_650",
+            "id": "tx_hist_657",
             "date": "2026-09-10",
             "particularId": "part_1",
             "categoryId": "cat_21",
@@ -3360,7 +3360,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_651",
+            "id": "tx_hist_658",
             "date": "2026-09-10",
             "particularId": "part_1",
             "categoryId": "cat_21",
@@ -3371,7 +3371,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_652",
+            "id": "tx_hist_659",
             "date": "2026-09-10",
             "particularId": "part_1",
             "categoryId": "cat_21",
@@ -3382,7 +3382,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_636",
+            "id": "tx_hist_643",
             "date": "2026-09-09",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -3393,7 +3393,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_637",
+            "id": "tx_hist_644",
             "date": "2026-09-09",
             "particularId": "part_3",
             "categoryId": "cat_37",
@@ -3404,7 +3404,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_638",
+            "id": "tx_hist_645",
             "date": "2026-09-09",
             "particularId": "part_1",
             "categoryId": "cat_12",
@@ -3415,7 +3415,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_639",
+            "id": "tx_hist_646",
             "date": "2026-09-09",
             "particularId": "part_7",
             "categoryId": "cat_5",
@@ -3426,7 +3426,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_640",
+            "id": "tx_hist_647",
             "date": "2026-09-09",
             "particularId": "part_3",
             "categoryId": "cat_46",
@@ -3437,7 +3437,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_641",
+            "id": "tx_hist_648",
             "date": "2026-09-09",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -3448,7 +3448,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_642",
+            "id": "tx_hist_649",
             "date": "2026-09-09",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -3459,7 +3459,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_643",
+            "id": "tx_hist_650",
             "date": "2026-09-09",
             "particularId": "part_3",
             "categoryId": "cat_46",
@@ -3470,7 +3470,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_644",
+            "id": "tx_hist_651",
             "date": "2026-09-09",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -3481,7 +3481,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_645",
+            "id": "tx_hist_652",
             "date": "2026-09-09",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -3492,7 +3492,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_646",
+            "id": "tx_hist_653",
             "date": "2026-09-09",
             "particularId": "part_1",
             "categoryId": "cat_23",
@@ -3503,7 +3503,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_647",
+            "id": "tx_hist_654",
             "date": "2026-09-09",
             "particularId": "part_3",
             "categoryId": "cat_47",
@@ -3514,7 +3514,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_648",
+            "id": "tx_hist_655",
             "date": "2026-09-09",
             "particularId": "part_3",
             "categoryId": "cat_18",
@@ -3525,7 +3525,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_649",
+            "id": "tx_hist_656",
             "date": "2026-09-09",
             "particularId": "part_3",
             "categoryId": "cat_33",
@@ -3536,7 +3536,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_635",
+            "id": "tx_hist_642",
             "date": "2026-09-08",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -3547,7 +3547,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_634",
+            "id": "tx_hist_641",
             "date": "2026-09-06",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -3558,7 +3558,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_632",
+            "id": "tx_hist_639",
             "date": "2026-09-05",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -3569,7 +3569,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_633",
+            "id": "tx_hist_640",
             "date": "2026-09-05",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -3580,7 +3580,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_628",
+            "id": "tx_hist_635",
             "date": "2026-09-04",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -3591,7 +3591,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_629",
+            "id": "tx_hist_636",
             "date": "2026-09-04",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -3602,7 +3602,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_630",
+            "id": "tx_hist_637",
             "date": "2026-09-04",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -3613,7 +3613,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_631",
+            "id": "tx_hist_638",
             "date": "2026-09-04",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -3624,7 +3624,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_619",
+            "id": "tx_hist_626",
             "date": "2026-09-03",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -3635,7 +3635,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_620",
+            "id": "tx_hist_627",
             "date": "2026-09-03",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -3646,7 +3646,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_621",
+            "id": "tx_hist_628",
             "date": "2026-09-03",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -3657,7 +3657,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_622",
+            "id": "tx_hist_629",
             "date": "2026-09-03",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -3668,7 +3668,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_623",
+            "id": "tx_hist_630",
             "date": "2026-09-03",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -3679,7 +3679,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_624",
+            "id": "tx_hist_631",
             "date": "2026-09-03",
             "particularId": "part_3",
             "categoryId": "cat_30",
@@ -3690,7 +3690,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_625",
+            "id": "tx_hist_632",
             "date": "2026-09-03",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -3701,7 +3701,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_626",
+            "id": "tx_hist_633",
             "date": "2026-09-03",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -3712,7 +3712,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_627",
+            "id": "tx_hist_634",
             "date": "2026-09-03",
             "particularId": "part_3",
             "categoryId": "cat_42",
@@ -3723,7 +3723,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_613",
+            "id": "tx_hist_620",
             "date": "2026-09-02",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -3734,7 +3734,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_614",
+            "id": "tx_hist_621",
             "date": "2026-09-02",
             "particularId": "part_3",
             "categoryId": "cat_11",
@@ -3745,7 +3745,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_615",
+            "id": "tx_hist_622",
             "date": "2026-09-02",
             "particularId": "part_3",
             "categoryId": "cat_30",
@@ -3756,7 +3756,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_616",
+            "id": "tx_hist_623",
             "date": "2026-09-02",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -3767,7 +3767,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_617",
+            "id": "tx_hist_624",
             "date": "2026-09-02",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -3778,7 +3778,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_618",
+            "id": "tx_hist_625",
             "date": "2026-09-02",
             "particularId": "part_3",
             "categoryId": "cat_33",
@@ -3789,7 +3789,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_600",
+            "id": "tx_hist_607",
             "date": "2026-09-01",
             "particularId": "part_3",
             "categoryId": "cat_30",
@@ -3800,7 +3800,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_601",
+            "id": "tx_hist_608",
             "date": "2026-09-01",
             "particularId": "part_3",
             "categoryId": "cat_5",
@@ -3811,7 +3811,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_602",
+            "id": "tx_hist_609",
             "date": "2026-09-01",
             "particularId": "part_3",
             "categoryId": "cat_30",
@@ -3822,7 +3822,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_603",
+            "id": "tx_hist_610",
             "date": "2026-09-01",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -3833,7 +3833,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_604",
+            "id": "tx_hist_611",
             "date": "2026-09-01",
             "particularId": "part_3",
             "categoryId": "cat_30",
@@ -3844,7 +3844,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_605",
+            "id": "tx_hist_612",
             "date": "2026-09-01",
             "particularId": "part_3",
             "categoryId": "cat_33",
@@ -3855,7 +3855,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_606",
+            "id": "tx_hist_613",
             "date": "2026-09-01",
             "particularId": "part_1",
             "categoryId": "cat_16",
@@ -3866,7 +3866,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_607",
+            "id": "tx_hist_614",
             "date": "2026-09-01",
             "particularId": "part_1",
             "categoryId": "cat_16",
@@ -3877,7 +3877,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_608",
+            "id": "tx_hist_615",
             "date": "2026-09-01",
             "particularId": "part_7",
             "categoryId": "cat_13",
@@ -3888,7 +3888,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_609",
+            "id": "tx_hist_616",
             "date": "2026-09-01",
             "particularId": "part_7",
             "categoryId": "cat_12",
@@ -3899,7 +3899,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_610",
+            "id": "tx_hist_617",
             "date": "2026-09-01",
             "particularId": "part_1",
             "categoryId": "cat_21",
@@ -3910,7 +3910,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_611",
+            "id": "tx_hist_618",
             "date": "2026-09-01",
             "particularId": "part_1",
             "categoryId": "cat_21",
@@ -3921,7 +3921,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_612",
+            "id": "tx_hist_619",
             "date": "2026-09-01",
             "particularId": "part_1",
             "categoryId": "cat_12",
@@ -3932,7 +3932,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_594",
+            "id": "tx_hist_601",
             "date": "2026-08-31",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -3943,7 +3943,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_595",
+            "id": "tx_hist_602",
             "date": "2026-08-31",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -3954,7 +3954,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_596",
+            "id": "tx_hist_603",
             "date": "2026-08-31",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -3965,7 +3965,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_597",
+            "id": "tx_hist_604",
             "date": "2026-08-31",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -3976,7 +3976,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_598",
+            "id": "tx_hist_605",
             "date": "2026-08-31",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -3987,7 +3987,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_599",
+            "id": "tx_hist_606",
             "date": "2026-08-31",
             "particularId": "part_1",
             "categoryId": "cat_21",
@@ -3998,7 +3998,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_566",
+            "id": "tx_hist_573",
             "date": "2026-08-28",
             "particularId": "part_1",
             "categoryId": "cat_12",
@@ -4009,7 +4009,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_567",
+            "id": "tx_hist_574",
             "date": "2026-08-28",
             "particularId": "part_7",
             "categoryId": "cat_14",
@@ -4020,7 +4020,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_568",
+            "id": "tx_hist_575",
             "date": "2026-08-28",
             "particularId": "part_1",
             "categoryId": "cat_16",
@@ -4031,7 +4031,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_569",
+            "id": "tx_hist_576",
             "date": "2026-08-28",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -4042,7 +4042,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_570",
+            "id": "tx_hist_577",
             "date": "2026-08-28",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4053,7 +4053,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_571",
+            "id": "tx_hist_578",
             "date": "2026-08-28",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4064,7 +4064,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_572",
+            "id": "tx_hist_579",
             "date": "2026-08-28",
             "particularId": "part_3",
             "categoryId": "cat_24",
@@ -4075,7 +4075,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_573",
+            "id": "tx_hist_580",
             "date": "2026-08-28",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4086,7 +4086,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_574",
+            "id": "tx_hist_581",
             "date": "2026-08-28",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4097,7 +4097,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_575",
+            "id": "tx_hist_582",
             "date": "2026-08-28",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4108,7 +4108,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_576",
+            "id": "tx_hist_583",
             "date": "2026-08-28",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -4119,7 +4119,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_577",
+            "id": "tx_hist_584",
             "date": "2026-08-28",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -4130,7 +4130,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_578",
+            "id": "tx_hist_585",
             "date": "2026-08-28",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4141,7 +4141,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_579",
+            "id": "tx_hist_586",
             "date": "2026-08-28",
             "particularId": "part_3",
             "categoryId": "cat_5",
@@ -4152,7 +4152,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_580",
+            "id": "tx_hist_587",
             "date": "2026-08-28",
             "particularId": "part_1",
             "categoryId": "cat_31",
@@ -4163,7 +4163,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_581",
+            "id": "tx_hist_588",
             "date": "2026-08-28",
             "particularId": "part_1",
             "categoryId": "cat_21",
@@ -4174,7 +4174,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_582",
+            "id": "tx_hist_589",
             "date": "2026-08-28",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -4185,7 +4185,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_583",
+            "id": "tx_hist_590",
             "date": "2026-08-28",
             "particularId": "part_3",
             "categoryId": "cat_55",
@@ -4196,7 +4196,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_584",
+            "id": "tx_hist_591",
             "date": "2026-08-28",
             "particularId": "part_3",
             "categoryId": "cat_55",
@@ -4207,7 +4207,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_585",
+            "id": "tx_hist_592",
             "date": "2026-08-28",
             "particularId": "part_1",
             "categoryId": "cat_55",
@@ -4218,7 +4218,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_586",
+            "id": "tx_hist_593",
             "date": "2026-08-28",
             "particularId": "part_3",
             "categoryId": "cat_55",
@@ -4229,7 +4229,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_587",
+            "id": "tx_hist_594",
             "date": "2026-08-28",
             "particularId": "part_3",
             "categoryId": "cat_55",
@@ -4240,7 +4240,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_588",
+            "id": "tx_hist_595",
             "date": "2026-08-28",
             "particularId": "part_3",
             "categoryId": "cat_55",
@@ -4251,7 +4251,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_589",
+            "id": "tx_hist_596",
             "date": "2026-08-28",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4262,7 +4262,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_590",
+            "id": "tx_hist_597",
             "date": "2026-08-28",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4273,7 +4273,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_591",
+            "id": "tx_hist_598",
             "date": "2026-08-28",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4284,7 +4284,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_592",
+            "id": "tx_hist_599",
             "date": "2026-08-28",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4295,7 +4295,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_593",
+            "id": "tx_hist_600",
             "date": "2026-08-28",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4306,7 +4306,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_559",
+            "id": "tx_hist_566",
             "date": "2026-08-27",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4317,7 +4317,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_560",
+            "id": "tx_hist_567",
             "date": "2026-08-27",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -4328,7 +4328,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_561",
+            "id": "tx_hist_568",
             "date": "2026-08-27",
             "particularId": "part_1",
             "categoryId": "cat_12",
@@ -4339,7 +4339,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_562",
+            "id": "tx_hist_569",
             "date": "2026-08-27",
             "particularId": "part_1",
             "categoryId": "cat_21",
@@ -4350,7 +4350,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_563",
+            "id": "tx_hist_570",
             "date": "2026-08-27",
             "particularId": "part_1",
             "categoryId": "cat_16",
@@ -4361,7 +4361,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_564",
+            "id": "tx_hist_571",
             "date": "2026-08-27",
             "particularId": "part_3",
             "categoryId": "cat_30",
@@ -4372,7 +4372,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_565",
+            "id": "tx_hist_572",
             "date": "2026-08-27",
             "particularId": "part_3",
             "categoryId": "cat_30",
@@ -4383,7 +4383,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_551",
+            "id": "tx_hist_558",
             "date": "2026-08-25",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -4394,7 +4394,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_552",
+            "id": "tx_hist_559",
             "date": "2026-08-25",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4405,7 +4405,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_553",
+            "id": "tx_hist_560",
             "date": "2026-08-25",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -4416,7 +4416,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_554",
+            "id": "tx_hist_561",
             "date": "2026-08-25",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -4427,7 +4427,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_555",
+            "id": "tx_hist_562",
             "date": "2026-08-25",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4438,7 +4438,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_556",
+            "id": "tx_hist_563",
             "date": "2026-08-25",
             "particularId": "part_1",
             "categoryId": "cat_16",
@@ -4449,7 +4449,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_557",
+            "id": "tx_hist_564",
             "date": "2026-08-25",
             "particularId": "part_1",
             "categoryId": "cat_12",
@@ -4460,7 +4460,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_558",
+            "id": "tx_hist_565",
             "date": "2026-08-25",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -4471,7 +4471,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_541",
+            "id": "tx_hist_548",
             "date": "2026-08-24",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -4482,7 +4482,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_542",
+            "id": "tx_hist_549",
             "date": "2026-08-24",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -4493,7 +4493,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_543",
+            "id": "tx_hist_550",
             "date": "2026-08-24",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4504,7 +4504,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_544",
+            "id": "tx_hist_551",
             "date": "2026-08-24",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4515,7 +4515,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_545",
+            "id": "tx_hist_552",
             "date": "2026-08-24",
             "particularId": "part_1",
             "categoryId": "cat_12",
@@ -4526,7 +4526,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_546",
+            "id": "tx_hist_553",
             "date": "2026-08-24",
             "particularId": "part_3",
             "categoryId": "cat_37",
@@ -4537,7 +4537,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_547",
+            "id": "tx_hist_554",
             "date": "2026-08-24",
             "particularId": "part_3",
             "categoryId": "cat_24",
@@ -4548,7 +4548,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_548",
+            "id": "tx_hist_555",
             "date": "2026-08-24",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4559,7 +4559,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_549",
+            "id": "tx_hist_556",
             "date": "2026-08-24",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -4570,7 +4570,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_550",
+            "id": "tx_hist_557",
             "date": "2026-08-24",
             "particularId": "part_3",
             "categoryId": "cat_46",
@@ -4581,7 +4581,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_537",
+            "id": "tx_hist_544",
             "date": "2026-08-23",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4592,7 +4592,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_538",
+            "id": "tx_hist_545",
             "date": "2026-08-23",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4603,7 +4603,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_539",
+            "id": "tx_hist_546",
             "date": "2026-08-23",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4614,7 +4614,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_540",
+            "id": "tx_hist_547",
             "date": "2026-08-23",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -4625,7 +4625,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_534",
+            "id": "tx_hist_541",
             "date": "2026-08-22",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4636,7 +4636,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_535",
+            "id": "tx_hist_542",
             "date": "2026-08-22",
             "particularId": "part_1",
             "categoryId": "cat_23",
@@ -4647,7 +4647,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_536",
+            "id": "tx_hist_543",
             "date": "2026-08-22",
             "particularId": "part_1",
             "categoryId": "cat_50",
@@ -4658,7 +4658,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_530",
+            "id": "tx_hist_537",
             "date": "2026-08-21",
             "particularId": "part_1",
             "categoryId": "cat_21",
@@ -4669,7 +4669,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_531",
+            "id": "tx_hist_538",
             "date": "2026-08-21",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4680,7 +4680,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_532",
+            "id": "tx_hist_539",
             "date": "2026-08-21",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -4691,7 +4691,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_533",
+            "id": "tx_hist_540",
             "date": "2026-08-21",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4702,7 +4702,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_526",
+            "id": "tx_hist_533",
             "date": "2026-08-20",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -4713,7 +4713,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_527",
+            "id": "tx_hist_534",
             "date": "2026-08-20",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -4724,7 +4724,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_528",
+            "id": "tx_hist_535",
             "date": "2026-08-20",
             "particularId": "part_1",
             "categoryId": "cat_13",
@@ -4735,7 +4735,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_529",
+            "id": "tx_hist_536",
             "date": "2026-08-20",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4746,7 +4746,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_211",
+            "id": "tx_hist_525",
             "date": "2026-08-19",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -4757,7 +4757,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_212",
+            "id": "tx_hist_526",
             "date": "2026-08-19",
             "particularId": "part_3",
             "categoryId": "cat_48",
@@ -4768,7 +4768,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_213",
+            "id": "tx_hist_527",
             "date": "2026-08-19",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4779,7 +4779,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_214",
+            "id": "tx_hist_528",
             "date": "2026-08-19",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4790,7 +4790,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_215",
+            "id": "tx_hist_529",
             "date": "2026-08-19",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4801,7 +4801,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_216",
+            "id": "tx_hist_530",
             "date": "2026-08-19",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4812,7 +4812,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_217",
+            "id": "tx_hist_531",
             "date": "2026-08-19",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -4823,7 +4823,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_218",
+            "id": "tx_hist_532",
             "date": "2026-08-19",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4834,7 +4834,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_207",
+            "id": "tx_hist_521",
             "date": "2026-08-18",
             "particularId": "part_7",
             "categoryId": "cat_50",
@@ -4845,7 +4845,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_208",
+            "id": "tx_hist_522",
             "date": "2026-08-18",
             "particularId": "part_1",
             "categoryId": "cat_16",
@@ -4856,7 +4856,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_209",
+            "id": "tx_hist_523",
             "date": "2026-08-18",
             "particularId": "part_7",
             "categoryId": "cat_38",
@@ -4867,7 +4867,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_210",
+            "id": "tx_hist_524",
             "date": "2026-08-18",
             "particularId": "part_7",
             "categoryId": "cat_12",
@@ -4878,7 +4878,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_197",
+            "id": "tx_hist_511",
             "date": "2026-08-17",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4889,7 +4889,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_198",
+            "id": "tx_hist_512",
             "date": "2026-08-17",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4900,7 +4900,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_199",
+            "id": "tx_hist_513",
             "date": "2026-08-17",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4911,7 +4911,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_200",
+            "id": "tx_hist_514",
             "date": "2026-08-17",
             "particularId": "part_1",
             "categoryId": "cat_11",
@@ -4922,7 +4922,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_201",
+            "id": "tx_hist_515",
             "date": "2026-08-17",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4933,7 +4933,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_202",
+            "id": "tx_hist_516",
             "date": "2026-08-17",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4944,7 +4944,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_203",
+            "id": "tx_hist_517",
             "date": "2026-08-17",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4955,7 +4955,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_204",
+            "id": "tx_hist_518",
             "date": "2026-08-17",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4966,7 +4966,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_205",
+            "id": "tx_hist_519",
             "date": "2026-08-17",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -4977,7 +4977,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_206",
+            "id": "tx_hist_520",
             "date": "2026-08-17",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -4988,7 +4988,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_183",
+            "id": "tx_hist_497",
             "date": "2026-08-16",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -4999,7 +4999,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_184",
+            "id": "tx_hist_498",
             "date": "2026-08-16",
             "particularId": "part_1",
             "categoryId": "cat_12",
@@ -5010,7 +5010,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_185",
+            "id": "tx_hist_499",
             "date": "2026-08-16",
             "particularId": "part_1",
             "categoryId": "cat_10",
@@ -5021,7 +5021,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_186",
+            "id": "tx_hist_500",
             "date": "2026-08-16",
             "particularId": "part_6",
             "categoryId": "cat_19",
@@ -5032,18 +5032,18 @@
             "media": null
       },
       {
-            "id": "tx_hist_187",
+            "id": "tx_hist_501",
             "date": "2026-08-16",
             "particularId": "part_7",
             "categoryId": "cat_25",
-            "personName": "N/A",
+            "personName": "BMPATIL",
             "amount": 5433,
             "paymentMode": "Cash",
-            "notes": "BMPATIL",
+            "notes": "-",
             "media": null
       },
       {
-            "id": "tx_hist_188",
+            "id": "tx_hist_502",
             "date": "2026-08-16",
             "particularId": "part_7",
             "categoryId": "cat_1",
@@ -5054,7 +5054,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_189",
+            "id": "tx_hist_503",
             "date": "2026-08-16",
             "particularId": "part_7",
             "categoryId": "cat_14",
@@ -5065,7 +5065,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_190",
+            "id": "tx_hist_504",
             "date": "2026-08-16",
             "particularId": "part_1",
             "categoryId": "cat_6",
@@ -5076,7 +5076,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_191",
+            "id": "tx_hist_505",
             "date": "2026-08-16",
             "particularId": "part_1",
             "categoryId": "cat_34",
@@ -5087,7 +5087,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_192",
+            "id": "tx_hist_506",
             "date": "2026-08-16",
             "particularId": "part_1",
             "categoryId": "cat_21",
@@ -5098,7 +5098,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_193",
+            "id": "tx_hist_507",
             "date": "2026-08-16",
             "particularId": "part_1",
             "categoryId": "cat_21",
@@ -5109,7 +5109,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_194",
+            "id": "tx_hist_508",
             "date": "2026-08-16",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -5120,7 +5120,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_195",
+            "id": "tx_hist_509",
             "date": "2026-08-16",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -5131,7 +5131,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_196",
+            "id": "tx_hist_510",
             "date": "2026-08-16",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -5142,7 +5142,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_171",
+            "id": "tx_hist_485",
             "date": "2026-08-15",
             "particularId": "part_3",
             "categoryId": "cat_33",
@@ -5153,7 +5153,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_172",
+            "id": "tx_hist_486",
             "date": "2026-08-15",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -5164,7 +5164,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_173",
+            "id": "tx_hist_487",
             "date": "2026-08-15",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -5175,7 +5175,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_174",
+            "id": "tx_hist_488",
             "date": "2026-08-15",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -5186,7 +5186,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_175",
+            "id": "tx_hist_489",
             "date": "2026-08-15",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -5197,7 +5197,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_176",
+            "id": "tx_hist_490",
             "date": "2026-08-15",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -5208,7 +5208,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_177",
+            "id": "tx_hist_491",
             "date": "2026-08-15",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -5219,7 +5219,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_178",
+            "id": "tx_hist_492",
             "date": "2026-08-15",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -5230,7 +5230,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_179",
+            "id": "tx_hist_493",
             "date": "2026-08-15",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -5241,7 +5241,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_180",
+            "id": "tx_hist_494",
             "date": "2026-08-15",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -5252,7 +5252,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_181",
+            "id": "tx_hist_495",
             "date": "2026-08-15",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -5263,7 +5263,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_182",
+            "id": "tx_hist_496",
             "date": "2026-08-15",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -5274,7 +5274,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_168",
+            "id": "tx_hist_482",
             "date": "2026-08-14",
             "particularId": "part_7",
             "categoryId": "cat_13",
@@ -5285,7 +5285,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_169",
+            "id": "tx_hist_483",
             "date": "2026-08-14",
             "particularId": "part_1",
             "categoryId": "cat_12",
@@ -5296,7 +5296,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_170",
+            "id": "tx_hist_484",
             "date": "2026-08-14",
             "particularId": "part_1",
             "categoryId": "cat_32",
@@ -5307,7 +5307,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_158",
+            "id": "tx_hist_472",
             "date": "2026-08-13",
             "particularId": "part_7",
             "categoryId": "cat_13",
@@ -5318,7 +5318,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_159",
+            "id": "tx_hist_473",
             "date": "2026-08-13",
             "particularId": "part_1",
             "categoryId": "cat_21",
@@ -5329,7 +5329,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_160",
+            "id": "tx_hist_474",
             "date": "2026-08-13",
             "particularId": "part_1",
             "categoryId": "cat_6",
@@ -5340,7 +5340,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_161",
+            "id": "tx_hist_475",
             "date": "2026-08-13",
             "particularId": "part_1",
             "categoryId": "cat_24",
@@ -5351,7 +5351,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_162",
+            "id": "tx_hist_476",
             "date": "2026-08-13",
             "particularId": "part_1",
             "categoryId": "cat_40",
@@ -5362,7 +5362,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_163",
+            "id": "tx_hist_477",
             "date": "2026-08-13",
             "particularId": "part_1",
             "categoryId": "cat_40",
@@ -5373,7 +5373,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_164",
+            "id": "tx_hist_478",
             "date": "2026-08-13",
             "particularId": "part_7",
             "categoryId": "cat_29",
@@ -5384,7 +5384,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_165",
+            "id": "tx_hist_479",
             "date": "2026-08-13",
             "particularId": "part_7",
             "categoryId": "cat_29",
@@ -5395,7 +5395,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_166",
+            "id": "tx_hist_480",
             "date": "2026-08-13",
             "particularId": "part_7",
             "categoryId": "cat_29",
@@ -5406,7 +5406,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_167",
+            "id": "tx_hist_481",
             "date": "2026-08-13",
             "particularId": "part_7",
             "categoryId": "cat_12",
@@ -5417,7 +5417,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_148",
+            "id": "tx_hist_462",
             "date": "2026-08-12",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -5428,7 +5428,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_149",
+            "id": "tx_hist_463",
             "date": "2026-08-12",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -5439,7 +5439,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_150",
+            "id": "tx_hist_464",
             "date": "2026-08-12",
             "particularId": "part_3",
             "categoryId": "cat_30",
@@ -5450,7 +5450,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_151",
+            "id": "tx_hist_465",
             "date": "2026-08-12",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -5461,7 +5461,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_152",
+            "id": "tx_hist_466",
             "date": "2026-08-12",
             "particularId": "part_6",
             "categoryId": "cat_33",
@@ -5472,7 +5472,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_153",
+            "id": "tx_hist_467",
             "date": "2026-08-12",
             "particularId": "part_1",
             "categoryId": "cat_13",
@@ -5483,7 +5483,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_154",
+            "id": "tx_hist_468",
             "date": "2026-08-12",
             "particularId": "part_7",
             "categoryId": "cat_6",
@@ -5494,7 +5494,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_155",
+            "id": "tx_hist_469",
             "date": "2026-08-12",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -5505,7 +5505,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_156",
+            "id": "tx_hist_470",
             "date": "2026-08-12",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -5516,7 +5516,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_157",
+            "id": "tx_hist_471",
             "date": "2026-08-12",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -5527,7 +5527,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_141",
+            "id": "tx_hist_454",
             "date": "2026-08-11",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -5538,7 +5538,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_142",
+            "id": "tx_hist_455",
             "date": "2026-08-11",
             "particularId": "part_1",
             "categoryId": "cat_1",
@@ -5549,7 +5549,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_143",
+            "id": "tx_hist_456",
             "date": "2026-08-11",
             "particularId": "part_1",
             "categoryId": "cat_21",
@@ -5560,7 +5560,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_144",
+            "id": "tx_hist_457",
             "date": "2026-08-11",
             "particularId": "part_1",
             "categoryId": "cat_21",
@@ -5571,7 +5571,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_145",
+            "id": "tx_hist_458",
             "date": "2026-08-11",
             "particularId": "part_7",
             "categoryId": "cat_15",
@@ -5582,7 +5582,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_146",
+            "id": "tx_hist_459",
             "date": "2026-08-11",
             "particularId": "part_7",
             "categoryId": "cat_25",
@@ -5593,7 +5593,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_147",
+            "id": "tx_hist_460",
             "date": "2026-08-11",
             "particularId": "part_7",
             "categoryId": "cat_43",
@@ -5604,7 +5604,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_525",
+            "id": "tx_hist_461",
             "date": "2026-08-11",
             "particularId": "part_7",
             "categoryId": "cat_43",
@@ -5615,7 +5615,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_133",
+            "id": "tx_hist_446",
             "date": "2026-08-10",
             "particularId": "part_7",
             "categoryId": "cat_26",
@@ -5626,7 +5626,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_134",
+            "id": "tx_hist_447",
             "date": "2026-08-10",
             "particularId": "part_1",
             "categoryId": "cat_31",
@@ -5637,7 +5637,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_135",
+            "id": "tx_hist_448",
             "date": "2026-08-10",
             "particularId": "part_7",
             "categoryId": "cat_15",
@@ -5648,7 +5648,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_136",
+            "id": "tx_hist_449",
             "date": "2026-08-10",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -5659,7 +5659,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_137",
+            "id": "tx_hist_450",
             "date": "2026-08-10",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -5670,7 +5670,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_138",
+            "id": "tx_hist_451",
             "date": "2026-08-10",
             "particularId": "part_7",
             "categoryId": "cat_35",
@@ -5681,7 +5681,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_139",
+            "id": "tx_hist_452",
             "date": "2026-08-10",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -5692,7 +5692,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_140",
+            "id": "tx_hist_453",
             "date": "2026-08-10",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -5703,7 +5703,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_129",
+            "id": "tx_hist_442",
             "date": "2026-08-09",
             "particularId": "part_1",
             "categoryId": "cat_23",
@@ -5714,7 +5714,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_130",
+            "id": "tx_hist_443",
             "date": "2026-08-09",
             "particularId": "part_1",
             "categoryId": "cat_31",
@@ -5725,7 +5725,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_131",
+            "id": "tx_hist_444",
             "date": "2026-08-09",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -5736,7 +5736,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_132",
+            "id": "tx_hist_445",
             "date": "2026-08-09",
             "particularId": "part_1",
             "categoryId": "cat_40",
@@ -5747,7 +5747,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_121",
+            "id": "tx_hist_434",
             "date": "2026-08-08",
             "particularId": "part_3",
             "categoryId": "cat_29",
@@ -5758,7 +5758,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_122",
+            "id": "tx_hist_435",
             "date": "2026-08-08",
             "particularId": "part_7",
             "categoryId": "cat_12",
@@ -5769,51 +5769,51 @@
             "media": null
       },
       {
-            "id": "tx_hist_123",
+            "id": "tx_hist_436",
             "date": "2026-08-08",
             "particularId": "part_7",
             "categoryId": "cat_12",
             "personName": "N/A",
             "amount": 1099,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "-",
             "media": null
       },
       {
-            "id": "tx_hist_124",
+            "id": "tx_hist_437",
             "date": "2026-08-08",
             "particularId": "part_1",
             "categoryId": "cat_31",
             "personName": "N/A",
             "amount": 15000,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "-",
             "media": null
       },
       {
-            "id": "tx_hist_125",
+            "id": "tx_hist_438",
             "date": "2026-08-08",
             "particularId": "part_7",
             "categoryId": "cat_35",
             "personName": "N/A",
             "amount": 5099,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "REEBOK SHOES",
             "media": null
       },
       {
-            "id": "tx_hist_126",
+            "id": "tx_hist_439",
             "date": "2026-08-08",
             "particularId": "part_7",
             "categoryId": "cat_12",
             "personName": "N/A",
             "amount": 805,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "-",
             "media": null
       },
       {
-            "id": "tx_hist_127",
+            "id": "tx_hist_440",
             "date": "2026-08-08",
             "particularId": "part_7",
             "categoryId": "cat_13",
@@ -5824,7 +5824,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_128",
+            "id": "tx_hist_441",
             "date": "2026-08-08",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -5835,40 +5835,40 @@
             "media": null
       },
       {
-            "id": "tx_hist_118",
+            "id": "tx_hist_431",
             "date": "2026-08-07",
             "particularId": "part_3",
             "categoryId": "cat_1",
             "personName": "JAGADEVI POST",
             "amount": 1000,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "-",
             "media": null
       },
       {
-            "id": "tx_hist_119",
+            "id": "tx_hist_432",
             "date": "2026-08-07",
             "particularId": "part_3",
             "categoryId": "cat_17",
             "personName": "HAMALI",
             "amount": 900,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "-",
             "media": null
       },
       {
-            "id": "tx_hist_120",
+            "id": "tx_hist_433",
             "date": "2026-08-07",
             "particularId": "part_3",
             "categoryId": "cat_42",
             "personName": "SHARNU POST",
             "amount": 1200,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "-",
             "media": null
       },
       {
-            "id": "tx_hist_116",
+            "id": "tx_hist_429",
             "date": "2026-08-06",
             "particularId": "part_7",
             "categoryId": "cat_15",
@@ -5879,18 +5879,18 @@
             "media": null
       },
       {
-            "id": "tx_hist_117",
+            "id": "tx_hist_430",
             "date": "2026-08-06",
             "particularId": "part_7",
             "categoryId": "cat_13",
             "personName": "N/A",
             "amount": 500,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "TVS",
             "media": null
       },
       {
-            "id": "tx_hist_114",
+            "id": "tx_hist_427",
             "date": "2026-08-05",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -5901,18 +5901,18 @@
             "media": null
       },
       {
-            "id": "tx_hist_115",
+            "id": "tx_hist_428",
             "date": "2026-08-05",
             "particularId": "part_3",
             "categoryId": "cat_1",
             "personName": "MEHBOOBSAAB",
             "amount": 12500,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "-",
             "media": null
       },
       {
-            "id": "tx_hist_113",
+            "id": "tx_hist_426",
             "date": "2026-08-04",
             "particularId": "part_1",
             "categoryId": "cat_13",
@@ -5923,7 +5923,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_108",
+            "id": "tx_hist_421",
             "date": "2026-08-02",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -5934,7 +5934,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_109",
+            "id": "tx_hist_422",
             "date": "2026-08-02",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -5945,7 +5945,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_110",
+            "id": "tx_hist_423",
             "date": "2026-08-02",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -5956,7 +5956,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_111",
+            "id": "tx_hist_424",
             "date": "2026-08-02",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -5967,7 +5967,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_112",
+            "id": "tx_hist_425",
             "date": "2026-08-02",
             "particularId": "part_3",
             "categoryId": "cat_24",
@@ -5978,40 +5978,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_105",
-            "date": "2026-08-01",
-            "particularId": "part_7",
-            "categoryId": "cat_38",
-            "personName": "N/A",
-            "amount": 3000,
-            "paymentMode": "Cash",
-            "notes": "HOTEL",
-            "media": null
-      },
-      {
-            "id": "tx_hist_106",
-            "date": "2026-08-01",
-            "particularId": "part_7",
-            "categoryId": "cat_24",
-            "personName": "N/A",
-            "amount": 1800,
-            "paymentMode": "Cash",
-            "notes": "COMPUTER REPAIR",
-            "media": null
-      },
-      {
-            "id": "tx_hist_107",
-            "date": "2026-08-01",
-            "particularId": "part_3",
-            "categoryId": "cat_17",
-            "personName": "HAMALI",
-            "amount": 100,
-            "paymentMode": "Cash",
-            "notes": "SPRAY",
-            "media": null
-      },
-      {
-            "id": "tx_hist_524",
+            "id": "tx_hist_417",
             "date": "2026-08-01",
             "particularId": "part_7",
             "categoryId": "cat_15",
@@ -6022,7 +5989,447 @@
             "media": null
       },
       {
-            "id": "tx_hist_262",
+            "id": "tx_hist_418",
+            "date": "2026-08-01",
+            "particularId": "part_7",
+            "categoryId": "cat_38",
+            "personName": "N/A",
+            "amount": 3000,
+            "paymentMode": "Cash",
+            "notes": "HOTEL",
+            "media": null
+      },
+      {
+            "id": "tx_hist_419",
+            "date": "2026-08-01",
+            "particularId": "part_7",
+            "categoryId": "cat_24",
+            "personName": "N/A",
+            "amount": 1800,
+            "paymentMode": "Cash",
+            "notes": "COMPUTER REPAIR",
+            "media": null
+      },
+      {
+            "id": "tx_hist_420",
+            "date": "2026-08-01",
+            "particularId": "part_3",
+            "categoryId": "cat_17",
+            "personName": "HAMALI",
+            "amount": 100,
+            "paymentMode": "Cash",
+            "notes": "SPRAY",
+            "media": null
+      },
+      {
+            "id": "tx_hist_413",
+            "date": "2026-07-30",
+            "particularId": "part_3",
+            "categoryId": "cat_47",
+            "personName": "BASWARAJ SHARNAIYA",
+            "amount": 182341,
+            "paymentMode": "Cash",
+            "notes": "-",
+            "media": null
+      },
+      {
+            "id": "tx_hist_414",
+            "date": "2026-07-30",
+            "particularId": "part_3",
+            "categoryId": "cat_47",
+            "personName": "DANDAPPA",
+            "amount": 78662,
+            "paymentMode": "Cash",
+            "notes": "-",
+            "media": null
+      },
+      {
+            "id": "tx_hist_415",
+            "date": "2026-07-30",
+            "particularId": "part_3",
+            "categoryId": "cat_37",
+            "personName": "N/A",
+            "amount": 3800,
+            "paymentMode": "Cash",
+            "notes": "-",
+            "media": null
+      },
+      {
+            "id": "tx_hist_416",
+            "date": "2026-07-30",
+            "particularId": "part_7",
+            "categoryId": "cat_35",
+            "personName": "N/A",
+            "amount": 2000,
+            "paymentMode": "Cash",
+            "notes": "BANGALORE TICKETS",
+            "media": null
+      },
+      {
+            "id": "tx_hist_412",
+            "date": "2026-07-29",
+            "particularId": "part_7",
+            "categoryId": "cat_53",
+            "personName": "N/A",
+            "amount": 20000,
+            "paymentMode": "Cash",
+            "notes": "ADVOCATE GUDI HOLA",
+            "media": null
+      },
+      {
+            "id": "tx_hist_411",
+            "date": "2026-07-28",
+            "particularId": "part_7",
+            "categoryId": "cat_35",
+            "personName": "N/A",
+            "amount": 1700,
+            "paymentMode": "Cash",
+            "notes": "-",
+            "media": null
+      },
+      {
+            "id": "tx_hist_410",
+            "date": "2026-07-27",
+            "particularId": "part_3",
+            "categoryId": "cat_17",
+            "personName": "HAMALI",
+            "amount": 615,
+            "paymentMode": "Cash",
+            "notes": "-",
+            "media": null
+      },
+      {
+            "id": "tx_hist_409",
+            "date": "2026-07-26",
+            "particularId": "part_7",
+            "categoryId": "cat_35",
+            "personName": "N/A",
+            "amount": 2250,
+            "paymentMode": "Cash",
+            "notes": "-",
+            "media": null
+      },
+      {
+            "id": "tx_hist_408",
+            "date": "2026-07-25",
+            "particularId": "part_6",
+            "categoryId": "cat_37",
+            "personName": "N/A",
+            "amount": 3500,
+            "paymentMode": "Cash",
+            "notes": "-",
+            "media": null
+      },
+      {
+            "id": "tx_hist_407",
+            "date": "2026-07-24",
+            "particularId": "part_7",
+            "categoryId": "cat_13",
+            "personName": "N/A",
+            "amount": 1100,
+            "paymentMode": "Cash",
+            "notes": "KIA PETROL",
+            "media": null
+      },
+      {
+            "id": "tx_hist_406",
+            "date": "2026-07-23",
+            "particularId": "part_7",
+            "categoryId": "cat_25",
+            "personName": "N/A",
+            "amount": 3000,
+            "paymentMode": "Cash",
+            "notes": "DENTIST",
+            "media": null
+      },
+      {
+            "id": "tx_hist_405",
+            "date": "2026-07-22",
+            "particularId": "part_7",
+            "categoryId": "cat_35",
+            "personName": "N/A",
+            "amount": 2500,
+            "paymentMode": "Cash",
+            "notes": "-",
+            "media": null
+      },
+      {
+            "id": "tx_hist_404",
+            "date": "2026-07-21",
+            "particularId": "part_7",
+            "categoryId": "cat_13",
+            "personName": "N/A",
+            "amount": 300,
+            "paymentMode": "Cash",
+            "notes": "TVS PETOL",
+            "media": null
+      },
+      {
+            "id": "tx_hist_403",
+            "date": "2026-07-20",
+            "particularId": "part_6",
+            "categoryId": "cat_34",
+            "personName": "HANMANTH RAO",
+            "amount": 15000,
+            "paymentMode": "Cash",
+            "notes": "-",
+            "media": null
+      },
+      {
+            "id": "tx_hist_393",
+            "date": "2026-07-19",
+            "particularId": "part_3",
+            "categoryId": "cat_47",
+            "personName": "N/A",
+            "amount": 12550,
+            "paymentMode": "Cash",
+            "notes": "MALLIKARJUN SALLALLI",
+            "media": null
+      },
+      {
+            "id": "tx_hist_394",
+            "date": "2026-07-19",
+            "particularId": "part_3",
+            "categoryId": "cat_1",
+            "personName": "MEHBOOBSAAB",
+            "amount": 2000,
+            "paymentMode": "Cash",
+            "notes": "-",
+            "media": null
+      },
+      {
+            "id": "tx_hist_395",
+            "date": "2026-07-19",
+            "particularId": "part_3",
+            "categoryId": "cat_1",
+            "personName": "SHANKREPPA JAMADAR",
+            "amount": 1000,
+            "paymentMode": "Cash",
+            "notes": "-",
+            "media": null
+      },
+      {
+            "id": "tx_hist_396",
+            "date": "2026-07-19",
+            "particularId": "part_3",
+            "categoryId": "cat_34",
+            "personName": "JAGUSWAMY",
+            "amount": 35000,
+            "paymentMode": "Cash",
+            "notes": "-",
+            "media": null
+      },
+      {
+            "id": "tx_hist_397",
+            "date": "2026-07-19",
+            "particularId": "part_1",
+            "categoryId": "cat_11",
+            "personName": "N/A",
+            "amount": 3500,
+            "paymentMode": "Cash",
+            "notes": "19 ALL",
+            "media": null
+      },
+      {
+            "id": "tx_hist_398",
+            "date": "2026-07-19",
+            "particularId": "part_3",
+            "categoryId": "cat_17",
+            "personName": "HAMALI",
+            "amount": 1300,
+            "paymentMode": "Cash",
+            "notes": "-",
+            "media": null
+      },
+      {
+            "id": "tx_hist_399",
+            "date": "2026-07-19",
+            "particularId": "part_7",
+            "categoryId": "cat_50",
+            "personName": "N/A",
+            "amount": 1100,
+            "paymentMode": "Cash",
+            "notes": "TVS SERVICING",
+            "media": null
+      },
+      {
+            "id": "tx_hist_400",
+            "date": "2026-07-19",
+            "particularId": "part_1",
+            "categoryId": "cat_24",
+            "personName": "N/A",
+            "amount": 1300,
+            "paymentMode": "Cash",
+            "notes": "REPAIR",
+            "media": null
+      },
+      {
+            "id": "tx_hist_401",
+            "date": "2026-07-19",
+            "particularId": "part_3",
+            "categoryId": "cat_17",
+            "personName": "HAMALI",
+            "amount": 600,
+            "paymentMode": "Cash",
+            "notes": "-",
+            "media": null
+      },
+      {
+            "id": "tx_hist_402",
+            "date": "2026-07-19",
+            "particularId": "part_3",
+            "categoryId": "cat_30",
+            "personName": "TUR",
+            "amount": 4275,
+            "paymentMode": "Cash",
+            "notes": "-",
+            "media": null
+      },
+      {
+            "id": "tx_hist_392",
+            "date": "2026-07-18",
+            "particularId": "part_3",
+            "categoryId": "cat_47",
+            "personName": "CHANNU POLICE PATIL",
+            "amount": 24934,
+            "paymentMode": "Cash",
+            "notes": "-",
+            "media": null
+      },
+      {
+            "id": "tx_hist_391",
+            "date": "2026-07-17",
+            "particularId": "part_3",
+            "categoryId": "cat_47",
+            "personName": "SHARNU POLICE PATIL",
+            "amount": 35934,
+            "paymentMode": "Cash",
+            "notes": "-",
+            "media": null
+      },
+      {
+            "id": "tx_hist_380",
+            "date": "2026-07-16",
+            "particularId": "part_7",
+            "categoryId": "cat_25",
+            "personName": "N/A",
+            "amount": 600,
+            "paymentMode": "Cash",
+            "notes": "XRAY",
+            "media": null
+      },
+      {
+            "id": "tx_hist_381",
+            "date": "2026-07-16",
+            "particularId": "part_6",
+            "categoryId": "cat_19",
+            "personName": "HANMANTH RAO",
+            "amount": 4000,
+            "paymentMode": "Cash",
+            "notes": "-",
+            "media": null
+      },
+      {
+            "id": "tx_hist_382",
+            "date": "2026-07-16",
+            "particularId": "part_7",
+            "categoryId": "cat_25",
+            "personName": "N/A",
+            "amount": 200,
+            "paymentMode": "Cash",
+            "notes": "DENTIST",
+            "media": null
+      },
+      {
+            "id": "tx_hist_383",
+            "date": "2026-07-16",
+            "particularId": "part_1",
+            "categoryId": "cat_24",
+            "personName": "N/A",
+            "amount": 1000,
+            "paymentMode": "Cash",
+            "notes": "TRACTOR",
+            "media": null
+      },
+      {
+            "id": "tx_hist_384",
+            "date": "2026-07-16",
+            "particularId": "part_7",
+            "categoryId": "cat_9",
+            "personName": "N/A",
+            "amount": 33000,
+            "paymentMode": "Cash",
+            "notes": "AYUSH  TRIP",
+            "media": null
+      },
+      {
+            "id": "tx_hist_385",
+            "date": "2026-07-16",
+            "particularId": "part_7",
+            "categoryId": "cat_43",
+            "personName": "N/A",
+            "amount": 5000,
+            "paymentMode": "Cash",
+            "notes": "SMP BC",
+            "media": null
+      },
+      {
+            "id": "tx_hist_386",
+            "date": "2026-07-16",
+            "particularId": "part_3",
+            "categoryId": "cat_1",
+            "personName": "YALLAPPA PUJARI",
+            "amount": 5000,
+            "paymentMode": "Cash",
+            "notes": "-",
+            "media": null
+      },
+      {
+            "id": "tx_hist_387",
+            "date": "2026-07-16",
+            "particularId": "part_6",
+            "categoryId": "cat_19",
+            "personName": "HANMANTH RAO",
+            "amount": 5000,
+            "paymentMode": "Cash",
+            "notes": "RAJANNA SHIRGOND",
+            "media": null
+      },
+      {
+            "id": "tx_hist_388",
+            "date": "2026-07-16",
+            "particularId": "part_7",
+            "categoryId": "cat_15",
+            "personName": "N/A",
+            "amount": 600,
+            "paymentMode": "Cash",
+            "notes": "FRUITS GROCERIES",
+            "media": null
+      },
+      {
+            "id": "tx_hist_389",
+            "date": "2026-07-16",
+            "particularId": "part_3",
+            "categoryId": "cat_1",
+            "personName": "BHEEMU DEBBI",
+            "amount": 10000,
+            "paymentMode": "Cash",
+            "notes": "-",
+            "media": null
+      },
+      {
+            "id": "tx_hist_390",
+            "date": "2026-07-16",
+            "particularId": "part_3",
+            "categoryId": "cat_47",
+            "personName": "SHANKAPPA MALAGI",
+            "amount": 31417,
+            "paymentMode": "Cash",
+            "notes": "-",
+            "media": null
+      },
+      {
+            "id": "tx_hist_366",
             "date": "2026-07-15",
             "particularId": "part_7",
             "categoryId": "cat_31",
@@ -6033,7 +6440,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_263",
+            "id": "tx_hist_367",
             "date": "2026-07-15",
             "particularId": "part_7",
             "categoryId": "cat_9",
@@ -6044,7 +6451,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_264",
+            "id": "tx_hist_368",
             "date": "2026-07-15",
             "particularId": "part_1",
             "categoryId": "cat_28",
@@ -6055,7 +6462,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_265",
+            "id": "tx_hist_369",
             "date": "2026-07-15",
             "particularId": "part_7",
             "categoryId": "cat_35",
@@ -6066,7 +6473,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_266",
+            "id": "tx_hist_370",
             "date": "2026-07-15",
             "particularId": "part_7",
             "categoryId": "cat_13",
@@ -6077,7 +6484,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_267",
+            "id": "tx_hist_371",
             "date": "2026-07-15",
             "particularId": "part_1",
             "categoryId": "cat_24",
@@ -6088,7 +6495,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_268",
+            "id": "tx_hist_372",
             "date": "2026-07-15",
             "particularId": "part_1",
             "categoryId": "cat_13",
@@ -6099,7 +6506,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_269",
+            "id": "tx_hist_373",
             "date": "2026-07-15",
             "particularId": "part_1",
             "categoryId": "cat_40",
@@ -6110,18 +6517,18 @@
             "media": null
       },
       {
-            "id": "tx_hist_270",
+            "id": "tx_hist_374",
             "date": "2026-07-15",
             "particularId": "part_7",
             "categoryId": "cat_43",
-            "personName": "N/A",
+            "personName": "AKANKSHA",
             "amount": 5000,
             "paymentMode": "Cash",
-            "notes": "AKANKSHA",
+            "notes": "-",
             "media": null
       },
       {
-            "id": "tx_hist_271",
+            "id": "tx_hist_375",
             "date": "2026-07-15",
             "particularId": "part_7",
             "categoryId": "cat_29",
@@ -6132,18 +6539,18 @@
             "media": null
       },
       {
-            "id": "tx_hist_272",
+            "id": "tx_hist_376",
             "date": "2026-07-15",
             "particularId": "part_7",
             "categoryId": "cat_25",
-            "personName": "N/A",
+            "personName": "BMPATIL",
             "amount": 7989,
             "paymentMode": "Cash",
-            "notes": "BMPATIL",
+            "notes": "-",
             "media": null
       },
       {
-            "id": "tx_hist_273",
+            "id": "tx_hist_377",
             "date": "2026-07-15",
             "particularId": "part_7",
             "categoryId": "cat_9",
@@ -6154,7 +6561,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_274",
+            "id": "tx_hist_378",
             "date": "2026-07-15",
             "particularId": "part_5",
             "categoryId": "cat_36",
@@ -6165,7 +6572,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_275",
+            "id": "tx_hist_379",
             "date": "2026-07-15",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -6176,414 +6583,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_276",
-            "date": "2026-07-15",
-            "particularId": "part_7",
-            "categoryId": "cat_25",
-            "personName": "N/A",
-            "amount": 600,
-            "paymentMode": "Cash",
-            "notes": "XRAY",
-            "media": null
-      },
-      {
-            "id": "tx_hist_277",
-            "date": "2026-07-15",
-            "particularId": "part_6",
-            "categoryId": "cat_19",
-            "personName": "HANMANTH RAO",
-            "amount": 4000,
-            "paymentMode": "Cash",
-            "notes": "-",
-            "media": null
-      },
-      {
-            "id": "tx_hist_278",
-            "date": "2026-07-15",
-            "particularId": "part_7",
-            "categoryId": "cat_25",
-            "personName": "N/A",
-            "amount": 200,
-            "paymentMode": "Cash",
-            "notes": "DENTIST",
-            "media": null
-      },
-      {
-            "id": "tx_hist_279",
-            "date": "2026-07-15",
-            "particularId": "part_1",
-            "categoryId": "cat_24",
-            "personName": "N/A",
-            "amount": 1000,
-            "paymentMode": "Cash",
-            "notes": "TRACTOR",
-            "media": null
-      },
-      {
-            "id": "tx_hist_280",
-            "date": "2026-07-15",
-            "particularId": "part_7",
-            "categoryId": "cat_9",
-            "personName": "N/A",
-            "amount": 33000,
-            "paymentMode": "Cash",
-            "notes": "AYUSH  TRIP",
-            "media": null
-      },
-      {
-            "id": "tx_hist_281",
-            "date": "2026-07-15",
-            "particularId": "part_7",
-            "categoryId": "cat_43",
-            "personName": "N/A",
-            "amount": 5000,
-            "paymentMode": "Cash",
-            "notes": "SMP BC",
-            "media": null
-      },
-      {
-            "id": "tx_hist_282",
-            "date": "2026-07-15",
-            "particularId": "part_3",
-            "categoryId": "cat_1",
-            "personName": "YALLAPPA PUJARI",
-            "amount": 5000,
-            "paymentMode": "Cash",
-            "notes": "-",
-            "media": null
-      },
-      {
-            "id": "tx_hist_283",
-            "date": "2026-07-15",
-            "particularId": "part_6",
-            "categoryId": "cat_19",
-            "personName": "HANMANTH RAO",
-            "amount": 5000,
-            "paymentMode": "Cash",
-            "notes": "RAJANNA SHIRGOND",
-            "media": null
-      },
-      {
-            "id": "tx_hist_284",
-            "date": "2026-07-15",
-            "particularId": "part_7",
-            "categoryId": "cat_15",
-            "personName": "N/A",
-            "amount": 600,
-            "paymentMode": "Cash",
-            "notes": "FRUITS GROCERIES",
-            "media": null
-      },
-      {
-            "id": "tx_hist_285",
-            "date": "2026-07-15",
-            "particularId": "part_3",
-            "categoryId": "cat_1",
-            "personName": "BHEEMU DEBBI",
-            "amount": 10000,
-            "paymentMode": "Cash",
-            "notes": "-",
-            "media": null
-      },
-      {
-            "id": "tx_hist_286",
-            "date": "2026-07-15",
-            "particularId": "part_3",
-            "categoryId": "cat_47",
-            "personName": "SHANKAPPA MALAGI",
-            "amount": 31417,
-            "paymentMode": "Cash",
-            "notes": "-",
-            "media": null
-      },
-      {
-            "id": "tx_hist_287",
-            "date": "2026-07-15",
-            "particularId": "part_3",
-            "categoryId": "cat_47",
-            "personName": "SHARNU POLICE PATIL",
-            "amount": 35934,
-            "paymentMode": "Cash",
-            "notes": "-",
-            "media": null
-      },
-      {
-            "id": "tx_hist_288",
-            "date": "2026-07-15",
-            "particularId": "part_3",
-            "categoryId": "cat_47",
-            "personName": "CHANNU POLICE PATIL",
-            "amount": 24934,
-            "paymentMode": "Cash",
-            "notes": "-",
-            "media": null
-      },
-      {
-            "id": "tx_hist_289",
-            "date": "2026-07-15",
-            "particularId": "part_3",
-            "categoryId": "cat_47",
-            "personName": "N/A",
-            "amount": 12550,
-            "paymentMode": "Cash",
-            "notes": "MALLIKARJUN SALLALLI",
-            "media": null
-      },
-      {
-            "id": "tx_hist_290",
-            "date": "2026-07-15",
-            "particularId": "part_3",
-            "categoryId": "cat_1",
-            "personName": "MEHBOOBSAAB",
-            "amount": 2000,
-            "paymentMode": "Cash",
-            "notes": "-",
-            "media": null
-      },
-      {
-            "id": "tx_hist_291",
-            "date": "2026-07-15",
-            "particularId": "part_3",
-            "categoryId": "cat_1",
-            "personName": "SHANKREPPA JAMADAR",
-            "amount": 1000,
-            "paymentMode": "Cash",
-            "notes": "-",
-            "media": null
-      },
-      {
-            "id": "tx_hist_292",
-            "date": "2026-07-15",
-            "particularId": "part_3",
-            "categoryId": "cat_34",
-            "personName": "JAGUSWAMY",
-            "amount": 35000,
-            "paymentMode": "Cash",
-            "notes": "-",
-            "media": null
-      },
-      {
-            "id": "tx_hist_293",
-            "date": "2026-07-15",
-            "particularId": "part_1",
-            "categoryId": "cat_11",
-            "personName": "N/A",
-            "amount": 3500,
-            "paymentMode": "Cash",
-            "notes": "19 ALL",
-            "media": null
-      },
-      {
-            "id": "tx_hist_294",
-            "date": "2026-07-15",
-            "particularId": "part_3",
-            "categoryId": "cat_17",
-            "personName": "HAMALI",
-            "amount": 1300,
-            "paymentMode": "Cash",
-            "notes": "-",
-            "media": null
-      },
-      {
-            "id": "tx_hist_295",
-            "date": "2026-07-15",
-            "particularId": "part_7",
-            "categoryId": "cat_50",
-            "personName": "N/A",
-            "amount": 1100,
-            "paymentMode": "Cash",
-            "notes": "TVS SERVICING",
-            "media": null
-      },
-      {
-            "id": "tx_hist_296",
-            "date": "2026-07-15",
-            "particularId": "part_1",
-            "categoryId": "cat_24",
-            "personName": "N/A",
-            "amount": 1300,
-            "paymentMode": "Cash",
-            "notes": "REPAIR",
-            "media": null
-      },
-      {
-            "id": "tx_hist_297",
-            "date": "2026-07-15",
-            "particularId": "part_3",
-            "categoryId": "cat_17",
-            "personName": "HAMALI",
-            "amount": 600,
-            "paymentMode": "Cash",
-            "notes": "-",
-            "media": null
-      },
-      {
-            "id": "tx_hist_298",
-            "date": "2026-07-15",
-            "particularId": "part_3",
-            "categoryId": "cat_30",
-            "personName": "TUR",
-            "amount": 4275,
-            "paymentMode": "Cash",
-            "notes": "-",
-            "media": null
-      },
-      {
-            "id": "tx_hist_299",
-            "date": "2026-07-15",
-            "particularId": "part_6",
-            "categoryId": "cat_34",
-            "personName": "HANMANTH RAO",
-            "amount": 15000,
-            "paymentMode": "Cash",
-            "notes": "-",
-            "media": null
-      },
-      {
-            "id": "tx_hist_300",
-            "date": "2026-07-15",
-            "particularId": "part_7",
-            "categoryId": "cat_13",
-            "personName": "N/A",
-            "amount": 300,
-            "paymentMode": "Cash",
-            "notes": "TVS PETOL",
-            "media": null
-      },
-      {
-            "id": "tx_hist_301",
-            "date": "2026-07-15",
-            "particularId": "part_7",
-            "categoryId": "cat_35",
-            "personName": "N/A",
-            "amount": 2500,
-            "paymentMode": "Cash",
-            "notes": "-",
-            "media": null
-      },
-      {
-            "id": "tx_hist_302",
-            "date": "2026-07-15",
-            "particularId": "part_7",
-            "categoryId": "cat_25",
-            "personName": "N/A",
-            "amount": 3000,
-            "paymentMode": "Cash",
-            "notes": "DENTIST",
-            "media": null
-      },
-      {
-            "id": "tx_hist_303",
-            "date": "2026-07-15",
-            "particularId": "part_7",
-            "categoryId": "cat_13",
-            "personName": "N/A",
-            "amount": 1100,
-            "paymentMode": "Cash",
-            "notes": "KIA PETROL",
-            "media": null
-      },
-      {
-            "id": "tx_hist_304",
-            "date": "2026-07-15",
-            "particularId": "part_6",
-            "categoryId": "cat_37",
-            "personName": "N/A",
-            "amount": 3500,
-            "paymentMode": "Cash",
-            "notes": "-",
-            "media": null
-      },
-      {
-            "id": "tx_hist_305",
-            "date": "2026-07-15",
-            "particularId": "part_7",
-            "categoryId": "cat_35",
-            "personName": "N/A",
-            "amount": 2250,
-            "paymentMode": "Cash",
-            "notes": "-",
-            "media": null
-      },
-      {
-            "id": "tx_hist_306",
-            "date": "2026-07-15",
-            "particularId": "part_3",
-            "categoryId": "cat_17",
-            "personName": "HAMALI",
-            "amount": 615,
-            "paymentMode": "Cash",
-            "notes": "-",
-            "media": null
-      },
-      {
-            "id": "tx_hist_307",
-            "date": "2026-07-15",
-            "particularId": "part_7",
-            "categoryId": "cat_35",
-            "personName": "N/A",
-            "amount": 1700,
-            "paymentMode": "Cash",
-            "notes": "-",
-            "media": null
-      },
-      {
-            "id": "tx_hist_308",
-            "date": "2026-07-15",
-            "particularId": "part_7",
-            "categoryId": "cat_53",
-            "personName": "N/A",
-            "amount": 20000,
-            "paymentMode": "Cash",
-            "notes": "ADVOCATE GUDI HOLA",
-            "media": null
-      },
-      {
-            "id": "tx_hist_309",
-            "date": "2026-07-15",
-            "particularId": "part_3",
-            "categoryId": "cat_47",
-            "personName": "BASWARAJ SHARNAIYA",
-            "amount": 182341,
-            "paymentMode": "Cash",
-            "notes": "-",
-            "media": null
-      },
-      {
-            "id": "tx_hist_310",
-            "date": "2026-07-15",
-            "particularId": "part_3",
-            "categoryId": "cat_47",
-            "personName": "DANDAPPA",
-            "amount": 78662,
-            "paymentMode": "Cash",
-            "notes": "-",
-            "media": null
-      },
-      {
-            "id": "tx_hist_311",
-            "date": "2026-07-15",
-            "particularId": "part_3",
-            "categoryId": "cat_37",
-            "personName": "N/A",
-            "amount": 3800,
-            "paymentMode": "Cash",
-            "notes": "-",
-            "media": null
-      },
-      {
-            "id": "tx_hist_312",
-            "date": "2026-07-15",
-            "particularId": "part_7",
-            "categoryId": "cat_35",
-            "personName": "N/A",
-            "amount": 2000,
-            "paymentMode": "Cash",
-            "notes": "BANGALORE TICKETS",
-            "media": null
-      },
-      {
-            "id": "tx_hist_260",
+            "id": "tx_hist_364",
             "date": "2026-07-12",
             "particularId": "part_6",
             "categoryId": "cat_19",
@@ -6594,7 +6594,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_261",
+            "id": "tx_hist_365",
             "date": "2026-07-12",
             "particularId": "part_7",
             "categoryId": "cat_12",
@@ -6605,7 +6605,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_252",
+            "id": "tx_hist_356",
             "date": "2026-07-10",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -6616,7 +6616,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_253",
+            "id": "tx_hist_357",
             "date": "2026-07-10",
             "particularId": "part_3",
             "categoryId": "cat_47",
@@ -6627,7 +6627,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_254",
+            "id": "tx_hist_358",
             "date": "2026-07-10",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -6638,7 +6638,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_255",
+            "id": "tx_hist_359",
             "date": "2026-07-10",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -6649,7 +6649,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_256",
+            "id": "tx_hist_360",
             "date": "2026-07-10",
             "particularId": "part_3",
             "categoryId": "cat_27",
@@ -6660,7 +6660,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_257",
+            "id": "tx_hist_361",
             "date": "2026-07-10",
             "particularId": "part_3",
             "categoryId": "cat_37",
@@ -6671,7 +6671,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_258",
+            "id": "tx_hist_362",
             "date": "2026-07-10",
             "particularId": "part_3",
             "categoryId": "cat_47",
@@ -6682,7 +6682,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_259",
+            "id": "tx_hist_363",
             "date": "2026-07-10",
             "particularId": "part_3",
             "categoryId": "cat_13",
@@ -6693,7 +6693,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_250",
+            "id": "tx_hist_354",
             "date": "2026-07-09",
             "particularId": "part_7",
             "categoryId": "cat_12",
@@ -6704,7 +6704,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_251",
+            "id": "tx_hist_355",
             "date": "2026-07-09",
             "particularId": "part_7",
             "categoryId": "cat_14",
@@ -6715,7 +6715,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_246",
+            "id": "tx_hist_350",
             "date": "2026-07-08",
             "particularId": "part_3",
             "categoryId": "cat_18",
@@ -6726,7 +6726,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_247",
+            "id": "tx_hist_351",
             "date": "2026-07-08",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -6737,7 +6737,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_248",
+            "id": "tx_hist_352",
             "date": "2026-07-08",
             "particularId": "part_7",
             "categoryId": "cat_12",
@@ -6748,7 +6748,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_249",
+            "id": "tx_hist_353",
             "date": "2026-07-08",
             "particularId": "part_7",
             "categoryId": "cat_35",
@@ -6759,51 +6759,51 @@
             "media": null
       },
       {
-            "id": "tx_hist_240",
+            "id": "tx_hist_344",
             "date": "2026-07-06",
             "particularId": "part_3",
             "categoryId": "cat_47",
             "personName": "CHANNU POLICE PATIL",
             "amount": 200000,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "-",
             "media": null
       },
       {
-            "id": "tx_hist_241",
+            "id": "tx_hist_345",
             "date": "2026-07-06",
             "particularId": "part_7",
             "categoryId": "cat_12",
             "personName": "N/A",
             "amount": 600,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "CHAT",
             "media": null
       },
       {
-            "id": "tx_hist_242",
+            "id": "tx_hist_346",
             "date": "2026-07-06",
             "particularId": "part_7",
             "categoryId": "cat_15",
             "personName": "N/A",
             "amount": 20000,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "MONTHLY EXPENCES",
             "media": null
       },
       {
-            "id": "tx_hist_243",
+            "id": "tx_hist_347",
             "date": "2026-07-06",
             "particularId": "part_7",
             "categoryId": "cat_15",
             "personName": "N/A",
             "amount": 11000,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "MONTHLY EXPENCES",
             "media": null
       },
       {
-            "id": "tx_hist_244",
+            "id": "tx_hist_348",
             "date": "2026-07-06",
             "particularId": "part_7",
             "categoryId": "cat_15",
@@ -6814,7 +6814,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_245",
+            "id": "tx_hist_349",
             "date": "2026-07-06",
             "particularId": "part_7",
             "categoryId": "cat_36",
@@ -6825,7 +6825,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_238",
+            "id": "tx_hist_342",
             "date": "2026-07-04",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -6836,7 +6836,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_239",
+            "id": "tx_hist_343",
             "date": "2026-07-04",
             "particularId": "part_3",
             "categoryId": "cat_31",
@@ -6847,18 +6847,18 @@
             "media": null
       },
       {
-            "id": "tx_hist_237",
+            "id": "tx_hist_341",
             "date": "2026-07-03",
             "particularId": "part_7",
             "categoryId": "cat_53",
             "personName": "N/A",
             "amount": 1000,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "MISELENIOUS",
             "media": null
       },
       {
-            "id": "tx_hist_226",
+            "id": "tx_hist_330",
             "date": "2026-07-02",
             "particularId": "part_1",
             "categoryId": "cat_31",
@@ -6869,18 +6869,18 @@
             "media": null
       },
       {
-            "id": "tx_hist_227",
+            "id": "tx_hist_331",
             "date": "2026-07-02",
             "particularId": "part_7",
             "categoryId": "cat_26",
-            "personName": "N/A",
+            "personName": "BMPATIL",
             "amount": 8000,
             "paymentMode": "Cash",
-            "notes": "BMPATIL",
+            "notes": "-",
             "media": null
       },
       {
-            "id": "tx_hist_228",
+            "id": "tx_hist_332",
             "date": "2026-07-02",
             "particularId": "part_7",
             "categoryId": "cat_50",
@@ -6891,7 +6891,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_229",
+            "id": "tx_hist_333",
             "date": "2026-07-02",
             "particularId": "part_1",
             "categoryId": "cat_40",
@@ -6902,7 +6902,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_230",
+            "id": "tx_hist_334",
             "date": "2026-07-02",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -6913,29 +6913,29 @@
             "media": null
       },
       {
-            "id": "tx_hist_231",
+            "id": "tx_hist_335",
             "date": "2026-07-02",
             "particularId": "part_7",
             "categoryId": "cat_13",
             "personName": "N/A",
             "amount": 2000,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "KIA PETROL",
             "media": null
       },
       {
-            "id": "tx_hist_232",
+            "id": "tx_hist_336",
             "date": "2026-07-02",
             "particularId": "part_7",
             "categoryId": "cat_50",
             "personName": "N/A",
             "amount": 5500,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "BATTERY",
             "media": null
       },
       {
-            "id": "tx_hist_233",
+            "id": "tx_hist_337",
             "date": "2026-07-02",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -6946,40 +6946,40 @@
             "media": null
       },
       {
-            "id": "tx_hist_234",
+            "id": "tx_hist_338",
             "date": "2026-07-02",
             "particularId": "part_3",
             "categoryId": "cat_1",
             "personName": "SHANKAPPA MALAGI",
             "amount": 2000,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "-",
             "media": null
       },
       {
-            "id": "tx_hist_235",
+            "id": "tx_hist_339",
             "date": "2026-07-02",
             "particularId": "part_3",
             "categoryId": "cat_17",
             "personName": "N/A",
             "amount": 276,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "-",
             "media": null
       },
       {
-            "id": "tx_hist_236",
+            "id": "tx_hist_340",
             "date": "2026-07-02",
             "particularId": "part_3",
             "categoryId": "cat_30",
             "personName": "TUR",
             "amount": 980,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "-",
             "media": null
       },
       {
-            "id": "tx_hist_395",
+            "id": "tx_hist_302",
             "date": "2026-06-25",
             "particularId": "part_7",
             "categoryId": "cat_3",
@@ -6990,7 +6990,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_396",
+            "id": "tx_hist_303",
             "date": "2026-06-25",
             "particularId": "part_7",
             "categoryId": "cat_38",
@@ -7001,7 +7001,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_397",
+            "id": "tx_hist_304",
             "date": "2026-06-25",
             "particularId": "part_6",
             "categoryId": "cat_19",
@@ -7012,7 +7012,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_391",
+            "id": "tx_hist_298",
             "date": "2026-06-24",
             "particularId": "part_1",
             "categoryId": "cat_21",
@@ -7023,7 +7023,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_392",
+            "id": "tx_hist_299",
             "date": "2026-06-24",
             "particularId": "part_1",
             "categoryId": "cat_13",
@@ -7034,7 +7034,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_393",
+            "id": "tx_hist_300",
             "date": "2026-06-24",
             "particularId": "part_5",
             "categoryId": "cat_36",
@@ -7045,7 +7045,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_394",
+            "id": "tx_hist_301",
             "date": "2026-06-24",
             "particularId": "part_7",
             "categoryId": "cat_50",
@@ -7056,7 +7056,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_410",
+            "id": "tx_hist_319",
             "date": "2026-06-24",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -7067,7 +7067,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_411",
+            "id": "tx_hist_320",
             "date": "2026-06-24",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -7078,7 +7078,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_412",
+            "id": "tx_hist_321",
             "date": "2026-06-24",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -7089,7 +7089,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_386",
+            "id": "tx_hist_293",
             "date": "2026-06-23",
             "particularId": "part_3",
             "categoryId": "cat_34",
@@ -7100,7 +7100,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_387",
+            "id": "tx_hist_294",
             "date": "2026-06-23",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -7111,7 +7111,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_388",
+            "id": "tx_hist_295",
             "date": "2026-06-23",
             "particularId": "part_3",
             "categoryId": "cat_19",
@@ -7122,7 +7122,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_389",
+            "id": "tx_hist_296",
             "date": "2026-06-23",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -7133,7 +7133,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_390",
+            "id": "tx_hist_297",
             "date": "2026-06-23",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -7144,7 +7144,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_382",
+            "id": "tx_hist_289",
             "date": "2026-06-22",
             "particularId": "part_7",
             "categoryId": "cat_15",
@@ -7155,7 +7155,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_383",
+            "id": "tx_hist_290",
             "date": "2026-06-22",
             "particularId": "part_7",
             "categoryId": "cat_15",
@@ -7166,7 +7166,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_384",
+            "id": "tx_hist_291",
             "date": "2026-06-22",
             "particularId": "part_7",
             "categoryId": "cat_26",
@@ -7177,7 +7177,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_385",
+            "id": "tx_hist_292",
             "date": "2026-06-22",
             "particularId": "part_7",
             "categoryId": "cat_35",
@@ -7188,7 +7188,18 @@
             "media": null
       },
       {
-            "id": "tx_hist_380",
+            "id": "tx_hist_286",
+            "date": "2026-06-21",
+            "particularId": "part_7",
+            "categoryId": "cat_29",
+            "personName": "N/A",
+            "amount": 498,
+            "paymentMode": "Cash",
+            "notes": "NET FLIX,BMP RC",
+            "media": null
+      },
+      {
+            "id": "tx_hist_287",
             "date": "2026-06-21",
             "particularId": "part_7",
             "categoryId": "cat_15",
@@ -7199,7 +7210,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_381",
+            "id": "tx_hist_288",
             "date": "2026-06-21",
             "particularId": "part_7",
             "categoryId": "cat_12",
@@ -7210,7 +7221,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_377",
+            "id": "tx_hist_283",
             "date": "2026-06-20",
             "particularId": "part_7",
             "categoryId": "cat_14",
@@ -7221,7 +7232,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_378",
+            "id": "tx_hist_284",
             "date": "2026-06-20",
             "particularId": "part_7",
             "categoryId": "cat_35",
@@ -7232,7 +7243,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_379",
+            "id": "tx_hist_285",
             "date": "2026-06-20",
             "particularId": "part_6",
             "categoryId": "cat_8",
@@ -7243,7 +7254,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_409",
+            "id": "tx_hist_318",
             "date": "2026-06-20",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -7254,7 +7265,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_370",
+            "id": "tx_hist_276",
             "date": "2026-06-19",
             "particularId": "part_7",
             "categoryId": "cat_35",
@@ -7265,7 +7276,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_371",
+            "id": "tx_hist_277",
             "date": "2026-06-19",
             "particularId": "part_7",
             "categoryId": "cat_12",
@@ -7276,7 +7287,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_372",
+            "id": "tx_hist_278",
             "date": "2026-06-19",
             "particularId": "part_7",
             "categoryId": "cat_29",
@@ -7287,7 +7298,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_373",
+            "id": "tx_hist_279",
             "date": "2026-06-19",
             "particularId": "part_5",
             "categoryId": "cat_53",
@@ -7298,7 +7309,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_374",
+            "id": "tx_hist_280",
             "date": "2026-06-19",
             "particularId": "part_7",
             "categoryId": "cat_38",
@@ -7309,7 +7320,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_375",
+            "id": "tx_hist_281",
             "date": "2026-06-19",
             "particularId": "part_7",
             "categoryId": "cat_29",
@@ -7320,7 +7331,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_376",
+            "id": "tx_hist_282",
             "date": "2026-06-19",
             "particularId": "part_1",
             "categoryId": "cat_24",
@@ -7331,7 +7342,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_369",
+            "id": "tx_hist_275",
             "date": "2026-06-18",
             "particularId": "part_3",
             "categoryId": "cat_47",
@@ -7342,7 +7353,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_362",
+            "id": "tx_hist_268",
             "date": "2026-06-17",
             "particularId": "part_6",
             "categoryId": "cat_34",
@@ -7353,7 +7364,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_363",
+            "id": "tx_hist_269",
             "date": "2026-06-17",
             "particularId": "part_7",
             "categoryId": "cat_53",
@@ -7364,7 +7375,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_364",
+            "id": "tx_hist_270",
             "date": "2026-06-17",
             "particularId": "part_7",
             "categoryId": "cat_13",
@@ -7375,7 +7386,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_365",
+            "id": "tx_hist_271",
             "date": "2026-06-17",
             "particularId": "part_3",
             "categoryId": "cat_47",
@@ -7386,7 +7397,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_366",
+            "id": "tx_hist_272",
             "date": "2026-06-17",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -7397,7 +7408,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_367",
+            "id": "tx_hist_273",
             "date": "2026-06-17",
             "particularId": "part_3",
             "categoryId": "cat_53",
@@ -7408,7 +7419,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_368",
+            "id": "tx_hist_274",
             "date": "2026-06-17",
             "particularId": "part_1",
             "categoryId": "cat_13",
@@ -7419,7 +7430,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_357",
+            "id": "tx_hist_263",
             "date": "2026-06-15",
             "particularId": "part_7",
             "categoryId": "cat_12",
@@ -7430,7 +7441,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_358",
+            "id": "tx_hist_264",
             "date": "2026-06-15",
             "particularId": "part_1",
             "categoryId": "cat_13",
@@ -7441,7 +7452,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_359",
+            "id": "tx_hist_265",
             "date": "2026-06-15",
             "particularId": "part_1",
             "categoryId": "cat_21",
@@ -7452,7 +7463,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_360",
+            "id": "tx_hist_266",
             "date": "2026-06-15",
             "particularId": "part_3",
             "categoryId": "cat_47",
@@ -7463,7 +7474,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_361",
+            "id": "tx_hist_267",
             "date": "2026-06-15",
             "particularId": "part_1",
             "categoryId": "cat_13",
@@ -7474,7 +7485,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_408",
+            "id": "tx_hist_317",
             "date": "2026-06-15",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -7485,7 +7496,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_352",
+            "id": "tx_hist_258",
             "date": "2026-06-13",
             "particularId": "part_1",
             "categoryId": "cat_13",
@@ -7496,7 +7507,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_353",
+            "id": "tx_hist_259",
             "date": "2026-06-13",
             "particularId": "part_1",
             "categoryId": "cat_21",
@@ -7507,7 +7518,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_354",
+            "id": "tx_hist_260",
             "date": "2026-06-13",
             "particularId": "part_3",
             "categoryId": "cat_37",
@@ -7518,7 +7529,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_355",
+            "id": "tx_hist_261",
             "date": "2026-06-13",
             "particularId": "part_7",
             "categoryId": "cat_15",
@@ -7529,7 +7540,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_356",
+            "id": "tx_hist_262",
             "date": "2026-06-13",
             "particularId": "part_3",
             "categoryId": "cat_18",
@@ -7540,7 +7551,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_345",
+            "id": "tx_hist_251",
             "date": "2026-06-12",
             "particularId": "part_1",
             "categoryId": "cat_21",
@@ -7551,7 +7562,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_346",
+            "id": "tx_hist_252",
             "date": "2026-06-12",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -7562,7 +7573,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_347",
+            "id": "tx_hist_253",
             "date": "2026-06-12",
             "particularId": "part_3",
             "categoryId": "cat_47",
@@ -7573,7 +7584,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_348",
+            "id": "tx_hist_254",
             "date": "2026-06-12",
             "particularId": "part_1",
             "categoryId": "cat_13",
@@ -7584,7 +7595,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_349",
+            "id": "tx_hist_255",
             "date": "2026-06-12",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -7595,7 +7606,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_350",
+            "id": "tx_hist_256",
             "date": "2026-06-12",
             "particularId": "part_7",
             "categoryId": "cat_29",
@@ -7606,7 +7617,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_351",
+            "id": "tx_hist_257",
             "date": "2026-06-12",
             "particularId": "part_1",
             "categoryId": "cat_11",
@@ -7617,7 +7628,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_407",
+            "id": "tx_hist_316",
             "date": "2026-06-12",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -7628,7 +7639,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_339",
+            "id": "tx_hist_245",
             "date": "2026-06-11",
             "particularId": "part_7",
             "categoryId": "cat_15",
@@ -7639,7 +7650,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_340",
+            "id": "tx_hist_246",
             "date": "2026-06-11",
             "particularId": "part_7",
             "categoryId": "cat_43",
@@ -7650,7 +7661,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_341",
+            "id": "tx_hist_247",
             "date": "2026-06-11",
             "particularId": "part_7",
             "categoryId": "cat_43",
@@ -7661,7 +7672,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_342",
+            "id": "tx_hist_248",
             "date": "2026-06-11",
             "particularId": "part_7",
             "categoryId": "cat_35",
@@ -7672,7 +7683,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_343",
+            "id": "tx_hist_249",
             "date": "2026-06-11",
             "particularId": "part_6",
             "categoryId": "cat_24",
@@ -7683,7 +7694,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_344",
+            "id": "tx_hist_250",
             "date": "2026-06-11",
             "particularId": "part_7",
             "categoryId": "cat_25",
@@ -7694,7 +7705,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_406",
+            "id": "tx_hist_315",
             "date": "2026-06-10",
             "particularId": "part_1",
             "categoryId": "cat_11",
@@ -7705,7 +7716,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_329",
+            "id": "tx_hist_235",
             "date": "2026-06-08",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -7716,51 +7727,51 @@
             "media": null
       },
       {
-            "id": "tx_hist_330",
+            "id": "tx_hist_236",
             "date": "2026-06-08",
             "particularId": "part_3",
             "categoryId": "cat_47",
             "personName": "JAGU TENT HOUSE",
             "amount": 28800,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "-",
             "media": null
       },
       {
-            "id": "tx_hist_331",
+            "id": "tx_hist_237",
             "date": "2026-06-08",
             "particularId": "part_3",
             "categoryId": "cat_31",
             "personName": "MOUNESHWAR FERTILIZER",
             "amount": 100000,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "-",
             "media": null
       },
       {
-            "id": "tx_hist_332",
+            "id": "tx_hist_238",
             "date": "2026-06-08",
             "particularId": "part_7",
             "categoryId": "cat_53",
             "personName": "N/A",
             "amount": 500,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "ADVOCATE",
             "media": null
       },
       {
-            "id": "tx_hist_333",
+            "id": "tx_hist_239",
             "date": "2026-06-08",
             "particularId": "part_3",
             "categoryId": "cat_47",
             "personName": "RUDRAPPA KATTIMANI",
             "amount": 33600,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "-",
             "media": null
       },
       {
-            "id": "tx_hist_334",
+            "id": "tx_hist_240",
             "date": "2026-06-08",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -7771,7 +7782,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_335",
+            "id": "tx_hist_241",
             "date": "2026-06-08",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -7782,7 +7793,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_336",
+            "id": "tx_hist_242",
             "date": "2026-06-08",
             "particularId": "part_1",
             "categoryId": "cat_34",
@@ -7793,7 +7804,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_337",
+            "id": "tx_hist_243",
             "date": "2026-06-08",
             "particularId": "part_1",
             "categoryId": "cat_34",
@@ -7804,7 +7815,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_338",
+            "id": "tx_hist_244",
             "date": "2026-06-08",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -7815,7 +7826,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_404",
+            "id": "tx_hist_311",
             "date": "2026-06-08",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -7826,7 +7837,18 @@
             "media": null
       },
       {
-            "id": "tx_hist_405",
+            "id": "tx_hist_312",
+            "date": "2026-06-08",
+            "particularId": "part_3",
+            "categoryId": "cat_31",
+            "personName": "MOUNESHWAR FERTILIZER",
+            "amount": 100000,
+            "paymentMode": "Cash",
+            "notes": "-",
+            "media": null
+      },
+      {
+            "id": "tx_hist_313",
             "date": "2026-06-08",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -7837,29 +7859,40 @@
             "media": null
       },
       {
-            "id": "tx_hist_326",
-            "date": "2026-06-06",
-            "particularId": "part_7",
-            "categoryId": "cat_26",
-            "personName": "N/A",
-            "amount": 6000,
-            "paymentMode": "Cash",
-            "notes": "BMPATIL",
-            "media": null
-      },
-      {
-            "id": "tx_hist_327",
-            "date": "2026-06-06",
-            "particularId": "part_6",
-            "categoryId": "cat_19",
-            "personName": "HANMANTH RAO",
-            "amount": 35000,
+            "id": "tx_hist_314",
+            "date": "2026-06-08",
+            "particularId": "part_3",
+            "categoryId": "cat_1",
+            "personName": "SHANKAPPA MALAGI",
+            "amount": 500,
             "paymentMode": "Cash",
             "notes": "-",
             "media": null
       },
       {
-            "id": "tx_hist_328",
+            "id": "tx_hist_232",
+            "date": "2026-06-06",
+            "particularId": "part_7",
+            "categoryId": "cat_26",
+            "personName": "BMPATIL",
+            "amount": 6000,
+            "paymentMode": "Online",
+            "notes": "-",
+            "media": null
+      },
+      {
+            "id": "tx_hist_233",
+            "date": "2026-06-06",
+            "particularId": "part_6",
+            "categoryId": "cat_19",
+            "personName": "HANMANTH RAO",
+            "amount": 35000,
+            "paymentMode": "Online",
+            "notes": "-",
+            "media": null
+      },
+      {
+            "id": "tx_hist_234",
             "date": "2026-06-06",
             "particularId": "part_7",
             "categoryId": "cat_35",
@@ -7870,7 +7903,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_402",
+            "id": "tx_hist_309",
             "date": "2026-06-06",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -7881,7 +7914,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_403",
+            "id": "tx_hist_310",
             "date": "2026-06-06",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -7892,29 +7925,29 @@
             "media": null
       },
       {
-            "id": "tx_hist_324",
+            "id": "tx_hist_230",
             "date": "2026-06-05",
             "particularId": "part_7",
             "categoryId": "cat_35",
             "personName": "N/A",
             "amount": 1000,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "-",
             "media": null
       },
       {
-            "id": "tx_hist_325",
+            "id": "tx_hist_231",
             "date": "2026-06-05",
             "particularId": "part_5",
             "categoryId": "cat_51",
             "personName": "N/A",
             "amount": 16650,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "GAZIPUR HOUSE",
             "media": null
       },
       {
-            "id": "tx_hist_401",
+            "id": "tx_hist_308",
             "date": "2026-06-05",
             "particularId": "part_3",
             "categoryId": "cat_17",
@@ -7925,7 +7958,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_320",
+            "id": "tx_hist_226",
             "date": "2026-06-04",
             "particularId": "part_7",
             "categoryId": "cat_35",
@@ -7936,7 +7969,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_321",
+            "id": "tx_hist_227",
             "date": "2026-06-04",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -7947,7 +7980,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_322",
+            "id": "tx_hist_228",
             "date": "2026-06-04",
             "particularId": "part_1",
             "categoryId": "cat_10",
@@ -7958,18 +7991,18 @@
             "media": null
       },
       {
-            "id": "tx_hist_323",
+            "id": "tx_hist_229",
             "date": "2026-06-04",
             "particularId": "part_1",
             "categoryId": "cat_13",
             "personName": "N/A",
             "amount": 4500,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "SOWING",
             "media": null
       },
       {
-            "id": "tx_hist_318",
+            "id": "tx_hist_224",
             "date": "2026-06-03",
             "particularId": "part_7",
             "categoryId": "cat_5",
@@ -7980,7 +8013,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_319",
+            "id": "tx_hist_225",
             "date": "2026-06-03",
             "particularId": "part_7",
             "categoryId": "cat_14",
@@ -7991,7 +8024,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_314",
+            "id": "tx_hist_220",
             "date": "2026-06-02",
             "particularId": "part_1",
             "categoryId": "cat_13",
@@ -8002,7 +8035,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_315",
+            "id": "tx_hist_221",
             "date": "2026-06-02",
             "particularId": "part_5",
             "categoryId": "cat_18",
@@ -8013,7 +8046,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_316",
+            "id": "tx_hist_222",
             "date": "2026-06-02",
             "particularId": "part_7",
             "categoryId": "cat_15",
@@ -8024,7 +8057,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_317",
+            "id": "tx_hist_223",
             "date": "2026-06-02",
             "particularId": "part_7",
             "categoryId": "cat_14",
@@ -8035,7 +8068,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_400",
+            "id": "tx_hist_307",
             "date": "2026-06-02",
             "particularId": "part_3",
             "categoryId": "cat_47",
@@ -8046,7 +8079,18 @@
             "media": null
       },
       {
-            "id": "tx_hist_313",
+            "id": "tx_hist_218",
+            "date": "2026-06-01",
+            "particularId": "part_7",
+            "categoryId": "cat_26",
+            "personName": "N/A",
+            "amount": 6500,
+            "paymentMode": "Cash",
+            "notes": "-",
+            "media": null
+      },
+      {
+            "id": "tx_hist_219",
             "date": "2026-06-01",
             "particularId": "part_1",
             "categoryId": "cat_34",
@@ -8057,7 +8101,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_398",
+            "id": "tx_hist_305",
             "date": "2026-06-01",
             "particularId": "part_1",
             "categoryId": "cat_11",
@@ -8068,7 +8112,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_399",
+            "id": "tx_hist_306",
             "date": "2026-06-01",
             "particularId": "part_7",
             "categoryId": "cat_26",
@@ -8079,7 +8123,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_509",
+            "id": "tx_hist_203",
             "date": "2026-05-30",
             "particularId": "part_7",
             "categoryId": "cat_26",
@@ -8090,7 +8134,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_510",
+            "id": "tx_hist_204",
             "date": "2026-05-30",
             "particularId": "part_6",
             "categoryId": "cat_53",
@@ -8101,7 +8145,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_511",
+            "id": "tx_hist_205",
             "date": "2026-05-30",
             "particularId": "part_6",
             "categoryId": "cat_37",
@@ -8112,7 +8156,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_512",
+            "id": "tx_hist_206",
             "date": "2026-05-30",
             "particularId": "part_7",
             "categoryId": "cat_26",
@@ -8123,7 +8167,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_513",
+            "id": "tx_hist_207",
             "date": "2026-05-30",
             "particularId": "part_7",
             "categoryId": "cat_26",
@@ -8134,7 +8178,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_514",
+            "id": "tx_hist_208",
             "date": "2026-05-30",
             "particularId": "part_7",
             "categoryId": "cat_12",
@@ -8145,7 +8189,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_515",
+            "id": "tx_hist_209",
             "date": "2026-05-30",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -8156,7 +8200,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_516",
+            "id": "tx_hist_210",
             "date": "2026-05-30",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -8167,7 +8211,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_517",
+            "id": "tx_hist_211",
             "date": "2026-05-30",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -8178,7 +8222,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_518",
+            "id": "tx_hist_212",
             "date": "2026-05-30",
             "particularId": "part_7",
             "categoryId": "cat_24",
@@ -8189,7 +8233,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_519",
+            "id": "tx_hist_213",
             "date": "2026-05-27",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -8200,7 +8244,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_520",
+            "id": "tx_hist_214",
             "date": "2026-05-27",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -8211,7 +8255,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_521",
+            "id": "tx_hist_215",
             "date": "2026-05-27",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -8222,7 +8266,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_500",
+            "id": "tx_hist_194",
             "date": "2026-05-26",
             "particularId": "part_7",
             "categoryId": "cat_9",
@@ -8233,18 +8277,18 @@
             "media": null
       },
       {
-            "id": "tx_hist_501",
+            "id": "tx_hist_195",
             "date": "2026-05-26",
             "particularId": "part_7",
             "categoryId": "cat_9",
             "personName": "N/A",
-            "amount": 690000,
+            "amount": 69000,
             "paymentMode": "Cash",
             "notes": "-",
             "media": null
       },
       {
-            "id": "tx_hist_502",
+            "id": "tx_hist_196",
             "date": "2026-05-26",
             "particularId": "part_7",
             "categoryId": "cat_13",
@@ -8255,7 +8299,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_503",
+            "id": "tx_hist_197",
             "date": "2026-05-26",
             "particularId": "part_7",
             "categoryId": "cat_53",
@@ -8266,7 +8310,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_504",
+            "id": "tx_hist_198",
             "date": "2026-05-26",
             "particularId": "part_7",
             "categoryId": "cat_26",
@@ -8277,18 +8321,18 @@
             "media": null
       },
       {
-            "id": "tx_hist_505",
+            "id": "tx_hist_199",
             "date": "2026-05-26",
             "particularId": "part_7",
             "categoryId": "cat_25",
-            "personName": "N/A",
+            "personName": "AKANKSHA",
             "amount": 1000,
             "paymentMode": "Cash",
-            "notes": "AKANKSHA",
+            "notes": "-",
             "media": null
       },
       {
-            "id": "tx_hist_506",
+            "id": "tx_hist_200",
             "date": "2026-05-26",
             "particularId": "part_2",
             "categoryId": "cat_31",
@@ -8299,7 +8343,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_507",
+            "id": "tx_hist_201",
             "date": "2026-05-26",
             "particularId": "part_7",
             "categoryId": "cat_53",
@@ -8310,7 +8354,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_508",
+            "id": "tx_hist_202",
             "date": "2026-05-26",
             "particularId": "part_7",
             "categoryId": "cat_29",
@@ -8321,7 +8365,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_498",
+            "id": "tx_hist_192",
             "date": "2026-05-25",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -8332,7 +8376,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_499",
+            "id": "tx_hist_193",
             "date": "2026-05-25",
             "particularId": "part_3",
             "categoryId": "cat_47",
@@ -8343,7 +8387,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_497",
+            "id": "tx_hist_191",
             "date": "2026-05-24",
             "particularId": "part_7",
             "categoryId": "cat_43",
@@ -8354,7 +8398,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_495",
+            "id": "tx_hist_189",
             "date": "2026-05-23",
             "particularId": "part_7",
             "categoryId": "cat_3",
@@ -8365,7 +8409,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_496",
+            "id": "tx_hist_190",
             "date": "2026-05-23",
             "particularId": "part_7",
             "categoryId": "cat_26",
@@ -8376,7 +8420,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_493",
+            "id": "tx_hist_187",
             "date": "2026-05-22",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -8387,7 +8431,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_494",
+            "id": "tx_hist_188",
             "date": "2026-05-22",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -8398,7 +8442,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_487",
+            "id": "tx_hist_181",
             "date": "2026-05-21",
             "particularId": "part_1",
             "categoryId": "cat_24",
@@ -8409,7 +8453,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_488",
+            "id": "tx_hist_182",
             "date": "2026-05-21",
             "particularId": "part_6",
             "categoryId": "cat_24",
@@ -8420,7 +8464,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_489",
+            "id": "tx_hist_183",
             "date": "2026-05-21",
             "particularId": "part_6",
             "categoryId": "cat_37",
@@ -8431,7 +8475,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_490",
+            "id": "tx_hist_184",
             "date": "2026-05-21",
             "particularId": "part_7",
             "categoryId": "cat_29",
@@ -8442,7 +8486,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_491",
+            "id": "tx_hist_185",
             "date": "2026-05-21",
             "particularId": "part_7",
             "categoryId": "cat_12",
@@ -8453,7 +8497,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_492",
+            "id": "tx_hist_186",
             "date": "2026-05-21",
             "particularId": "part_6",
             "categoryId": "cat_19",
@@ -8464,7 +8508,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_522",
+            "id": "tx_hist_216",
             "date": "2026-05-20",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -8475,7 +8519,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_485",
+            "id": "tx_hist_179",
             "date": "2026-05-19",
             "particularId": "part_7",
             "categoryId": "cat_12",
@@ -8486,7 +8530,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_486",
+            "id": "tx_hist_180",
             "date": "2026-05-19",
             "particularId": "part_1",
             "categoryId": "cat_34",
@@ -8497,7 +8541,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_481",
+            "id": "tx_hist_175",
             "date": "2026-05-18",
             "particularId": "part_1",
             "categoryId": "cat_34",
@@ -8508,7 +8552,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_482",
+            "id": "tx_hist_176",
             "date": "2026-05-18",
             "particularId": "part_1",
             "categoryId": "cat_24",
@@ -8519,7 +8563,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_483",
+            "id": "tx_hist_177",
             "date": "2026-05-18",
             "particularId": "part_7",
             "categoryId": "cat_26",
@@ -8530,7 +8574,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_484",
+            "id": "tx_hist_178",
             "date": "2026-05-18",
             "particularId": "part_3",
             "categoryId": "cat_22",
@@ -8541,7 +8585,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_523",
+            "id": "tx_hist_217",
             "date": "2026-05-18",
             "particularId": "part_3",
             "categoryId": "cat_31",
@@ -8552,7 +8596,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_475",
+            "id": "tx_hist_169",
             "date": "2026-05-17",
             "particularId": "part_7",
             "categoryId": "cat_26",
@@ -8563,7 +8607,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_476",
+            "id": "tx_hist_170",
             "date": "2026-05-17",
             "particularId": "part_3",
             "categoryId": "cat_47",
@@ -8574,7 +8618,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_477",
+            "id": "tx_hist_171",
             "date": "2026-05-17",
             "particularId": "part_3",
             "categoryId": "cat_47",
@@ -8585,7 +8629,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_478",
+            "id": "tx_hist_172",
             "date": "2026-05-17",
             "particularId": "part_3",
             "categoryId": "cat_47",
@@ -8596,7 +8640,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_479",
+            "id": "tx_hist_173",
             "date": "2026-05-17",
             "particularId": "part_3",
             "categoryId": "cat_47",
@@ -8607,7 +8651,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_480",
+            "id": "tx_hist_174",
             "date": "2026-05-17",
             "particularId": "part_7",
             "categoryId": "cat_13",
@@ -8618,7 +8662,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_460",
+            "id": "tx_hist_154",
             "date": "2026-05-16",
             "particularId": "part_6",
             "categoryId": "cat_37",
@@ -8629,7 +8673,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_473",
+            "id": "tx_hist_167",
             "date": "2026-05-16",
             "particularId": "part_7",
             "categoryId": "cat_12",
@@ -8640,7 +8684,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_474",
+            "id": "tx_hist_168",
             "date": "2026-05-16",
             "particularId": "part_7",
             "categoryId": "cat_25",
@@ -8651,7 +8695,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_459",
+            "id": "tx_hist_153",
             "date": "2026-05-15",
             "particularId": "part_3",
             "categoryId": "cat_47",
@@ -8662,7 +8706,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_470",
+            "id": "tx_hist_164",
             "date": "2026-05-15",
             "particularId": "part_1",
             "categoryId": "cat_24",
@@ -8673,7 +8717,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_471",
+            "id": "tx_hist_165",
             "date": "2026-05-15",
             "particularId": "part_6",
             "categoryId": "cat_4",
@@ -8684,7 +8728,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_472",
+            "id": "tx_hist_166",
             "date": "2026-05-15",
             "particularId": "part_6",
             "categoryId": "cat_1",
@@ -8695,7 +8739,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_458",
+            "id": "tx_hist_152",
             "date": "2026-05-14",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -8706,7 +8750,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_462",
+            "id": "tx_hist_156",
             "date": "2026-05-14",
             "particularId": "part_1",
             "categoryId": "cat_24",
@@ -8717,7 +8761,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_463",
+            "id": "tx_hist_157",
             "date": "2026-05-14",
             "particularId": "part_3",
             "categoryId": "cat_47",
@@ -8728,7 +8772,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_464",
+            "id": "tx_hist_158",
             "date": "2026-05-14",
             "particularId": "part_3",
             "categoryId": "cat_47",
@@ -8739,7 +8783,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_465",
+            "id": "tx_hist_159",
             "date": "2026-05-14",
             "particularId": "part_7",
             "categoryId": "cat_13",
@@ -8750,7 +8794,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_466",
+            "id": "tx_hist_160",
             "date": "2026-05-14",
             "particularId": "part_7",
             "categoryId": "cat_12",
@@ -8761,7 +8805,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_467",
+            "id": "tx_hist_161",
             "date": "2026-05-14",
             "particularId": "part_7",
             "categoryId": "cat_25",
@@ -8772,7 +8816,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_468",
+            "id": "tx_hist_162",
             "date": "2026-05-14",
             "particularId": "part_7",
             "categoryId": "cat_53",
@@ -8783,7 +8827,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_469",
+            "id": "tx_hist_163",
             "date": "2026-05-14",
             "particularId": "part_3",
             "categoryId": "cat_47",
@@ -8794,7 +8838,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_457",
+            "id": "tx_hist_151",
             "date": "2026-05-13",
             "particularId": "part_3",
             "categoryId": "cat_47",
@@ -8805,7 +8849,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_461",
+            "id": "tx_hist_155",
             "date": "2026-05-13",
             "particularId": "part_3",
             "categoryId": "cat_19",
@@ -8816,7 +8860,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_454",
+            "id": "tx_hist_148",
             "date": "2026-05-12",
             "particularId": "part_1",
             "categoryId": "cat_34",
@@ -8827,7 +8871,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_455",
+            "id": "tx_hist_149",
             "date": "2026-05-12",
             "particularId": "part_3",
             "categoryId": "cat_47",
@@ -8838,7 +8882,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_456",
+            "id": "tx_hist_150",
             "date": "2026-05-12",
             "particularId": "part_7",
             "categoryId": "cat_26",
@@ -8849,18 +8893,18 @@
             "media": null
       },
       {
-            "id": "tx_hist_443",
+            "id": "tx_hist_136",
             "date": "2026-05-11",
             "particularId": "part_7",
             "categoryId": "cat_26",
-            "personName": "N/A",
+            "personName": "BMPATIL",
             "amount": 8000,
             "paymentMode": "Cash",
-            "notes": "BMPATIL",
+            "notes": "-",
             "media": null
       },
       {
-            "id": "tx_hist_444",
+            "id": "tx_hist_137",
             "date": "2026-05-11",
             "particularId": "part_1",
             "categoryId": "cat_13",
@@ -8871,7 +8915,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_445",
+            "id": "tx_hist_138",
             "date": "2026-05-11",
             "particularId": "part_7",
             "categoryId": "cat_14",
@@ -8882,7 +8926,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_446",
+            "id": "tx_hist_139",
             "date": "2026-05-11",
             "particularId": "part_7",
             "categoryId": "cat_38",
@@ -8893,7 +8937,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_447",
+            "id": "tx_hist_140",
             "date": "2026-05-11",
             "particularId": "part_3",
             "categoryId": "cat_47",
@@ -8904,7 +8948,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_448",
+            "id": "tx_hist_141",
             "date": "2026-05-11",
             "particularId": "part_2",
             "categoryId": "cat_53",
@@ -8915,7 +8959,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_449",
+            "id": "tx_hist_142",
             "date": "2026-05-11",
             "particularId": "part_7",
             "categoryId": "cat_26",
@@ -8926,7 +8970,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_450",
+            "id": "tx_hist_143",
             "date": "2026-05-11",
             "particularId": "part_7",
             "categoryId": "cat_5",
@@ -8937,7 +8981,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_451",
+            "id": "tx_hist_144",
             "date": "2026-05-11",
             "particularId": "part_7",
             "categoryId": "cat_35",
@@ -8948,7 +8992,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_452",
+            "id": "tx_hist_145",
             "date": "2026-05-11",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -8959,7 +9003,18 @@
             "media": null
       },
       {
-            "id": "tx_hist_453",
+            "id": "tx_hist_146",
+            "date": "2026-05-11",
+            "particularId": "part_7",
+            "categoryId": "cat_5",
+            "personName": "N/A",
+            "amount": 2500,
+            "paymentMode": "Cash",
+            "notes": "BALAJI TEMPLE",
+            "media": null
+      },
+      {
+            "id": "tx_hist_147",
             "date": "2026-05-11",
             "particularId": "part_7",
             "categoryId": "cat_12",
@@ -8970,7 +9025,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_436",
+            "id": "tx_hist_129",
             "date": "2026-05-10",
             "particularId": "part_7",
             "categoryId": "cat_26",
@@ -8981,7 +9036,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_437",
+            "id": "tx_hist_130",
             "date": "2026-05-10",
             "particularId": "part_6",
             "categoryId": "cat_37",
@@ -8992,7 +9047,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_438",
+            "id": "tx_hist_131",
             "date": "2026-05-10",
             "particularId": "part_1",
             "categoryId": "cat_31",
@@ -9003,7 +9058,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_439",
+            "id": "tx_hist_132",
             "date": "2026-05-10",
             "particularId": "part_3",
             "categoryId": "cat_24",
@@ -9014,7 +9069,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_440",
+            "id": "tx_hist_133",
             "date": "2026-05-10",
             "particularId": "part_7",
             "categoryId": "cat_35",
@@ -9025,7 +9080,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_441",
+            "id": "tx_hist_134",
             "date": "2026-05-10",
             "particularId": "part_1",
             "categoryId": "cat_24",
@@ -9036,7 +9091,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_442",
+            "id": "tx_hist_135",
             "date": "2026-05-10",
             "particularId": "part_1",
             "categoryId": "cat_24",
@@ -9047,51 +9102,51 @@
             "media": null
       },
       {
-            "id": "tx_hist_432",
+            "id": "tx_hist_125",
             "date": "2026-05-09",
             "particularId": "part_7",
             "categoryId": "cat_12",
             "personName": "N/A",
             "amount": 1200,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "SMP",
             "media": null
       },
       {
-            "id": "tx_hist_433",
+            "id": "tx_hist_126",
             "date": "2026-05-09",
             "particularId": "part_7",
             "categoryId": "cat_43",
             "personName": "ONLINE",
             "amount": 10000,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "-",
             "media": null
       },
       {
-            "id": "tx_hist_434",
+            "id": "tx_hist_127",
             "date": "2026-05-09",
             "particularId": "part_7",
             "categoryId": "cat_42",
             "personName": "ONLINE",
             "amount": 4000,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "AKANKSHA",
             "media": null
       },
       {
-            "id": "tx_hist_435",
+            "id": "tx_hist_128",
             "date": "2026-05-09",
             "particularId": "part_7",
             "categoryId": "cat_15",
             "personName": "ONLINE",
             "amount": 5000,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "LIGHT BILL",
             "media": null
       },
       {
-            "id": "tx_hist_431",
+            "id": "tx_hist_124",
             "date": "2026-05-08",
             "particularId": "part_7",
             "categoryId": "cat_14",
@@ -9102,7 +9157,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_430",
+            "id": "tx_hist_123",
             "date": "2026-05-07",
             "particularId": "part_6",
             "categoryId": "cat_19",
@@ -9113,84 +9168,84 @@
             "media": null
       },
       {
-            "id": "tx_hist_423",
+            "id": "tx_hist_116",
             "date": "2026-05-06",
             "particularId": "part_7",
             "categoryId": "cat_25",
             "personName": "N/A",
             "amount": 1000,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "SMP PILES MEDICINE",
             "media": null
       },
       {
-            "id": "tx_hist_424",
+            "id": "tx_hist_117",
             "date": "2026-05-06",
             "particularId": "part_7",
             "categoryId": "cat_13",
             "personName": "N/A",
             "amount": 8094,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "CC BILL PAYMENT",
             "media": null
       },
       {
-            "id": "tx_hist_425",
+            "id": "tx_hist_118",
             "date": "2026-05-06",
             "particularId": "part_7",
             "categoryId": "cat_29",
             "personName": "N/A",
             "amount": 349,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "AKANKSHA RECHARGE",
             "media": null
       },
       {
-            "id": "tx_hist_426",
+            "id": "tx_hist_119",
             "date": "2026-05-06",
             "particularId": "part_7",
             "categoryId": "cat_25",
             "personName": "N/A",
             "amount": 7900,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "BMP MEDICINE",
             "media": null
       },
       {
-            "id": "tx_hist_427",
+            "id": "tx_hist_120",
             "date": "2026-05-06",
             "particularId": "part_7",
             "categoryId": "cat_18",
             "personName": "N/A",
             "amount": 7500,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "SNPATIL",
             "media": null
       },
       {
-            "id": "tx_hist_428",
+            "id": "tx_hist_121",
             "date": "2026-05-06",
             "particularId": "part_7",
             "categoryId": "cat_35",
             "personName": "N/A",
             "amount": 2000,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "-",
             "media": null
       },
       {
-            "id": "tx_hist_429",
+            "id": "tx_hist_122",
             "date": "2026-05-06",
             "particularId": "part_5",
             "categoryId": "cat_22",
             "personName": "N/A",
             "amount": 96000,
-            "paymentMode": "Cash",
+            "paymentMode": "Online",
             "notes": "ICICI",
             "media": null
       },
       {
-            "id": "tx_hist_417",
+            "id": "tx_hist_110",
             "date": "2026-05-02",
             "particularId": "part_7",
             "categoryId": "cat_12",
@@ -9201,7 +9256,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_418",
+            "id": "tx_hist_111",
             "date": "2026-05-02",
             "particularId": "part_5",
             "categoryId": "cat_42",
@@ -9212,7 +9267,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_419",
+            "id": "tx_hist_112",
             "date": "2026-05-02",
             "particularId": "part_5",
             "categoryId": "cat_18",
@@ -9223,7 +9278,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_420",
+            "id": "tx_hist_113",
             "date": "2026-05-02",
             "particularId": "part_7",
             "categoryId": "cat_14",
@@ -9234,7 +9289,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_421",
+            "id": "tx_hist_114",
             "date": "2026-05-02",
             "particularId": "part_7",
             "categoryId": "cat_13",
@@ -9245,7 +9300,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_422",
+            "id": "tx_hist_115",
             "date": "2026-05-02",
             "particularId": "part_7",
             "categoryId": "cat_3",
@@ -9256,7 +9311,18 @@
             "media": null
       },
       {
-            "id": "tx_hist_413",
+            "id": "tx_hist_105",
+            "date": "2026-05-01",
+            "particularId": "part_7",
+            "categoryId": "cat_15",
+            "personName": "N/A",
+            "amount": 15000,
+            "paymentMode": "Cash",
+            "notes": "-",
+            "media": null
+      },
+      {
+            "id": "tx_hist_106",
             "date": "2026-05-01",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -9267,7 +9333,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_414",
+            "id": "tx_hist_107",
             "date": "2026-05-01",
             "particularId": "part_3",
             "categoryId": "cat_45",
@@ -9278,7 +9344,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_415",
+            "id": "tx_hist_108",
             "date": "2026-05-01",
             "particularId": "part_1",
             "categoryId": "cat_41",
@@ -9289,7 +9355,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_416",
+            "id": "tx_hist_109",
             "date": "2026-05-01",
             "particularId": "part_1",
             "categoryId": "cat_41",
@@ -9348,10 +9414,10 @@
             "date": "2026-04-28",
             "particularId": "part_7",
             "categoryId": "cat_15",
-            "personName": "N/A",
+            "personName": "AKANKSHA",
             "amount": 3000,
             "paymentMode": "Cash",
-            "notes": "AKANKSHA",
+            "notes": "-",
             "media": null
       },
       {
@@ -9436,10 +9502,10 @@
             "date": "2026-04-25",
             "particularId": "part_7",
             "categoryId": "cat_26",
-            "personName": "N/A",
+            "personName": "BMPATIL",
             "amount": 300,
             "paymentMode": "Cash",
-            "notes": "BMPATIL",
+            "notes": "-",
             "media": null
       },
       {
@@ -9542,6 +9608,17 @@
             "media": null
       },
       {
+            "id": "tx_hist_82",
+            "date": "2026-04-20",
+            "particularId": "part_7",
+            "categoryId": "cat_35",
+            "personName": "STUTI",
+            "amount": 8150,
+            "paymentMode": "Cash",
+            "notes": "-",
+            "media": null
+      },
+      {
             "id": "tx_hist_81",
             "date": "2026-04-19",
             "particularId": "part_7",
@@ -9550,17 +9627,6 @@
             "amount": 21455,
             "paymentMode": "Cash",
             "notes": "MANGALSUREA",
-            "media": null
-      },
-      {
-            "id": "tx_hist_82",
-            "date": "2026-04-19",
-            "particularId": "part_7",
-            "categoryId": "cat_35",
-            "personName": "N/A",
-            "amount": 8150,
-            "paymentMode": "Cash",
-            "notes": "STUTI",
             "media": null
       },
       {
@@ -10293,7 +10359,7 @@
             "id": "tx_hist_42",
             "date": "2026-04-04",
             "particularId": "part_3",
-            "categoryId": "cat_54",
+            "categoryId": "cat_53",
             "personName": "N/A",
             "amount": 1321,
             "paymentMode": "Cash",
@@ -10382,10 +10448,10 @@
             "date": "2026-04-01",
             "particularId": "part_7",
             "categoryId": "cat_15",
-            "personName": "N/A",
+            "personName": "AKANKSHA",
             "amount": 9000,
             "paymentMode": "Cash",
-            "notes": "AKANKSHA",
+            "notes": "-",
             "media": null
       },
       {
@@ -10393,10 +10459,10 @@
             "date": "2026-04-01",
             "particularId": "part_7",
             "categoryId": "cat_26",
-            "personName": "N/A",
+            "personName": "BMPATIL",
             "amount": 5000,
             "paymentMode": "Cash",
-            "notes": "BMPATIL",
+            "notes": "-",
             "media": null
       },
       {
@@ -10444,7 +10510,18 @@
             "media": null
       },
       {
-            "id": "tx_hist_219",
+            "id": "tx_hist_322",
+            "date": "2026-01-06",
+            "particularId": "part_3",
+            "categoryId": "cat_17",
+            "personName": "N/A",
+            "amount": 144,
+            "paymentMode": "Cash",
+            "notes": "-",
+            "media": null
+      },
+      {
+            "id": "tx_hist_323",
             "date": "2026-01-06",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -10455,7 +10532,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_220",
+            "id": "tx_hist_324",
             "date": "2026-01-06",
             "particularId": "part_3",
             "categoryId": "cat_1",
@@ -10466,7 +10543,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_221",
+            "id": "tx_hist_325",
             "date": "2026-01-06",
             "particularId": "part_3",
             "categoryId": "cat_47",
@@ -10477,7 +10554,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_222",
+            "id": "tx_hist_326",
             "date": "2026-01-06",
             "particularId": "part_3",
             "categoryId": "cat_47",
@@ -10488,7 +10565,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_223",
+            "id": "tx_hist_327",
             "date": "2026-01-06",
             "particularId": "part_7",
             "categoryId": "cat_35",
@@ -10499,7 +10576,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_224",
+            "id": "tx_hist_328",
             "date": "2026-01-06",
             "particularId": "part_1",
             "categoryId": "cat_31",
@@ -10510,7 +10587,7 @@
             "media": null
       },
       {
-            "id": "tx_hist_225",
+            "id": "tx_hist_329",
             "date": "2026-01-06",
             "particularId": "part_3",
             "categoryId": "cat_30",
@@ -10534,8 +10611,8 @@
         if (raw) {
           const parsed = JSON.parse(raw);
           if (parsed && parsed.master && Array.isArray(parsed.transactions)) {
-            if (!parsed.schemaVersion || parsed.schemaVersion < 4) {
-              parsed.schemaVersion = 4;
+            if (!parsed.schemaVersion || parsed.schemaVersion < 5) {
+              parsed.schemaVersion = 5;
               parsed.master = JSON.parse(JSON.stringify(DEFAULT_INITIAL_STATE.master));
               parsed.transactions = JSON.parse(JSON.stringify(DEFAULT_INITIAL_STATE.transactions));
             }
@@ -12494,6 +12571,203 @@
       this.pendingImport = null;
       this.closeModals();
       this.showToast('Import cancelled', 'info');
+    }
+
+    importMasterExcel(e) {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      if (!window.XLSX) {
+        this.showToast('Excel library not loaded yet. Please try again.', 'error');
+        e.target.value = '';
+        return;
+      }
+
+      const reader = new FileReader();
+      reader.onload = (evt) => {
+        try {
+          const data = new Uint8Array(evt.target.result);
+          const wb = XLSX.read(data, { type: 'array', raw: false });
+          const sheetName = wb.SheetNames.find(n => n.toUpperCase().includes('MASTER 26-27'))
+            || wb.SheetNames.find(n => n.toUpperCase().includes('JUN 26'))
+            || wb.SheetNames[0];
+          const sheet = wb.Sheets[sheetName];
+          const rows = XLSX.utils.sheet_to_json(sheet, { header: 1, raw: false });
+
+          // Build lookup maps
+          const partById = {};
+          const partByName = {};
+          store.state.master.particulars.forEach(p => {
+            partById[p.id] = p.name.toUpperCase().trim();
+            partByName[p.name.toUpperCase().trim()] = p;
+          });
+
+          const catById = {};
+          const catByName = {};
+          store.state.master.categories.forEach(c => {
+            catById[c.id] = c.name.toUpperCase().trim();
+            catByName[c.name.toUpperCase().trim()] = c;
+          });
+
+          const peopleSet = new Set((store.state.master.people || []).map(p => p.name.toUpperCase().trim()));
+
+          // Build multiset pool of existing transactions for deduplication
+          const existingPool = store.state.transactions.map(t => ({
+            date: t.date,
+            particular: partById[t.particularId] || '',
+            category: catById[t.categoryId] || '',
+            amount: Number(t.amount) || 0,
+            used: false
+          }));
+
+          // Detect column offsets from header row
+          let dateCol = 0, partCol = 1, catCol = 3, personCol = 4, modeCol = 5, noteCol = 6, amtCol = 7;
+          let startRow = 1;
+          for (let r = 0; r < Math.min(10, rows.length); r++) {
+            const row = rows[r] || [];
+            const upperRow = row.map(c => String(c || '').toUpperCase().trim());
+            const dIdx = upperRow.indexOf('DATE');
+            const pIdx = upperRow.indexOf('CATAGOIRY');
+            const aIdx = upperRow.indexOf('AMOUNT');
+            if (dIdx !== -1 && pIdx !== -1 && aIdx !== -1) {
+              dateCol = dIdx;
+              partCol = pIdx;
+              catCol = upperRow.indexOf('PERTICULER') !== -1 ? upperRow.indexOf('PERTICULER') : pIdx + 2;
+              personCol = upperRow.indexOf('TRANSACTION') !== -1 ? upperRow.indexOf('TRANSACTION') : catCol + 1;
+              modeCol = personCol + 1;
+              noteCol = upperRow.indexOf('DETAIL') !== -1 ? upperRow.indexOf('DETAIL') : personCol + 2;
+              amtCol = aIdx;
+              startRow = r + 1;
+              break;
+            }
+          }
+
+          let lastDate = getTodayDateString();
+          let addedCount = 0;
+          let skippedCount = 0;
+
+          for (let r = startRow; r < rows.length; r++) {
+            const row = rows[r];
+            if (!row || !row.length) continue;
+
+            const rawDate = row[dateCol] ? String(row[dateCol]).trim() : '';
+            if (rawDate && rawDate.toUpperCase() !== 'X') {
+              const m = rawDate.match(/^(\d{1,2})\/(\d{1,2})\/(\d{2,4})$/);
+              if (m) {
+                let d = parseInt(m[1], 10);
+                let mo = parseInt(m[2], 10);
+                let y = parseInt(m[3], 10);
+                if (y < 100) y += 2000;
+                if (y === 2025 && mo === 9) y = 2026;
+                if (mo > 12 && d <= 12) { const tmp = d; d = mo; mo = tmp; }
+                lastDate = `${y}-${String(mo).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+              } else if (/^\d{4}-\d{2}-\d{2}$/.test(rawDate)) {
+                lastDate = rawDate;
+              }
+            }
+
+            const partVal = row[partCol] ? String(row[partCol]).trim() : '';
+            const catVal = row[catCol] ? String(row[catCol]).trim() : '';
+            const contactVal = row[personCol] ? String(row[personCol]).trim() : '';
+            const modeVal = row[modeCol] ? String(row[modeCol]).trim() : '';
+            const noteVal = row[noteCol] ? String(row[noteCol]).trim() : '';
+            const amtVal = row[amtCol] ? String(row[amtCol]).replace(/,/g, '').trim() : '';
+
+            if (!partVal || partVal.toUpperCase() === 'X' || partVal.toUpperCase() === 'CATAGOIRY') continue;
+            const amt = parseFloat(amtVal);
+            if (isNaN(amt) || amt <= 0) continue;
+
+            const pName = partVal.toUpperCase();
+            const cName = (catVal && catVal.toUpperCase() !== 'X') ? catVal.toUpperCase() : 'OTHERS';
+
+            // Check if already entered
+            const matchIdx = existingPool.findIndex(item =>
+              !item.used &&
+              item.date === lastDate &&
+              item.particular === pName &&
+              item.category === cName &&
+              Math.abs(item.amount - amt) < 0.01
+            );
+
+            if (matchIdx !== -1) {
+              existingPool[matchIdx].used = true;
+              skippedCount++;
+              continue;
+            }
+
+            // Ensure Particular exists
+            let part = partByName[pName];
+            if (!part) {
+              part = { id: generateId('part'), name: pName, status: 'active', order: store.state.master.particulars.length + 1 };
+              store.state.master.particulars.push(part);
+              partByName[pName] = part;
+            }
+
+            // Ensure Category exists
+            let cat = catByName[cName];
+            if (!cat) {
+              cat = { id: generateId('cat'), name: cName, linkedParticularId: null };
+              store.state.master.categories.push(cat);
+              catByName[cName] = cat;
+            }
+
+            let person = contactVal;
+            let note = noteVal;
+            if (!person || person.toUpperCase() === 'X' || person === '0') {
+              if (noteVal && peopleSet.has(noteVal.toUpperCase().trim())) {
+                person = noteVal.trim();
+                note = '-';
+              } else {
+                person = 'N/A';
+              }
+            } else {
+              const pUp = person.toUpperCase().trim();
+              if (!peopleSet.has(pUp) && pUp !== 'N/A') {
+                if (!store.state.master.people) store.state.master.people = [];
+                store.state.master.people.push({ id: generateId('p'), name: pUp, roleTag: null, phone: null });
+                peopleSet.add(pUp);
+              }
+            }
+
+            if (!note || note.toUpperCase() === 'X' || note === '0') note = '-';
+
+            let mode = 'Cash';
+            if (modeVal && (modeVal.toUpperCase().includes('ON') || modeVal.toUpperCase().includes('GPAY') || modeVal.toUpperCase().includes('ONLINE'))) {
+              mode = 'Online';
+            }
+
+            store.state.transactions.unshift({
+              id: generateId('tx'),
+              date: lastDate,
+              particularId: part.id,
+              categoryId: cat.id,
+              personName: person,
+              amount: amt,
+              paymentMode: mode,
+              notes: note,
+              media: null
+            });
+            addedCount++;
+          }
+
+          if (addedCount > 0) {
+            store.saveState();
+            this.renderMasterUI();
+            this.populateEntryDropdowns();
+            this.populateLedgerFilterDropdowns();
+            this.applyFilters();
+            this.renderRecentEntries();
+            this.updateCountsBadge();
+          }
+
+          this.showToast(`Excel Sync: ${addedCount} new added, ${skippedCount} already entered skipped.`, addedCount > 0 ? 'success' : 'info');
+        } catch (err) {
+          console.error('Excel import error:', err);
+          this.showToast('Failed to read Excel file. Check format.', 'error');
+        } finally {
+          e.target.value = '';
+        }
+      };
+      reader.readAsArrayBuffer(file);
     }
 
     commitImportTransactions(rawTransactions) {
