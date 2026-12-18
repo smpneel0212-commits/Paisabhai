@@ -10636,99 +10636,190 @@
 
     syncWithGtcoLedger() {
       try {
-        if (!this.state || !this.state.transactions) return;
+        if (!this.state || !Array.isArray(this.state.transactions)) return;
 
-        // Find GTCO particular
-        const gtcoPart = (this.state.master.particulars || []).find(p => (p.name || '').trim().toUpperCase() === 'GTCO' || p.id === 'part_3');
-        const gtcoPartId = gtcoPart ? gtcoPart.id : 'part_3';
-
-        // Filter all GTCO transactions
-        const gtcoTxList = this.state.transactions.filter(t => t.particularId === gtcoPartId);
-        if (gtcoTxList.length === 0) return;
-
-        // Read or initialize GTCO_LEDGER_DATA_V2
-        let gtcoData = { farmers: [], advances: [], bills: [], customCommodities: [] };
-        const rawGtco = localStorage.getItem('GTCO_LEDGER_DATA_V2');
-        if (rawGtco) {
-          try {
-            gtcoData = JSON.parse(rawGtco);
-            if (!gtcoData.farmers) gtcoData.farmers = [];
-            if (!gtcoData.advances) gtcoData.advances = [];
-            if (!gtcoData.bills) gtcoData.bills = [];
-          } catch(e) {}
-        }
+        const gtcoParticularIds = new Set(
+          (this.state.master.particulars || [])
+            .filter(p => (p.name || '').trim().toUpperCase() === 'GTCO' || p.id === 'part_3')
+            .map(p => p.id)
+        );
+        if (gtcoParticularIds.size === 0) gtcoParticularIds.add('part_3');
 
         const catMap = {};
-        (this.state.master.categories || []).forEach(c => { catMap[c.id] = (c.name || '').toUpperCase(); });
+        (this.state.master.categories || []).forEach(c => {
+          catMap[c.id] = (c.name || '').trim();
+        });
 
-        let updated = false;
+        const gtcoTxList = this.state.transactions.filter(t => gtcoParticularIds.has(t.particularId));
+        const feedItems = gtcoTxList.map(tx => ({
+          id: tx.id,
+          date: tx.date || new Date().toISOString().split('T')[0],
+          particularId: tx.particularId,
+          particularName: 'GTCO',
+          categoryId: tx.categoryId || '',
+          categoryName: catMap[tx.categoryId] || 'GENERAL',
+          personName: (tx.personName || '').trim(),
+          amount: Number(tx.amount) || 0,
+          paymentMode: tx.paymentMode || 'Cash',
+          notes: (tx.notes || '').trim()
+        }));
 
-        gtcoTxList.forEach(tx => {
-          const catName = catMap[tx.categoryId] || '';
-          const person = (tx.personName || '').trim();
-          if (!person || person === '-' || person === 'N/A') return;
+        const feedPayload = {
+          updatedAt: Date.now(),
+          source: 'Paisabhai',
+          items: feedItems
+        };
+        try {
+          localStorage.setItem('paisabhai_gtco_feed_v1', JSON.stringify(feedPayload));
+        } catch (e) { /* ignore quota */ }
 
-          // Check categories: ADVANCE, FERTILIZER, DAP, MEDICINE/PESTICIDE, SEEDS, or PATTI
-          const isAdvance = catName.includes('ADVANCE');
-          const isFertilizer = catName.includes('FERTILIZER') || catName.includes('DAP');
-          const isPesticide = catName.includes('MEDICINE') || catName.includes('PESTICIDE');
-          const isSeeds = catName.includes('SEED');
+        // Reconcile directly into GTCO_LEDGER_DATA_V5 in localStorage for instant same-browser sync
+        let gtcoData = { farmers: [], advances: [], bills: [], expenses: [] };
+        const rawGtco = localStorage.getItem('GTCO_LEDGER_DATA_V5');
+        if (rawGtco) {
+          try {
+            const parsed = JSON.parse(rawGtco);
+            if (parsed && typeof parsed === 'object') {
+              gtcoData = parsed;
+              if (!Array.isArray(gtcoData.farmers)) gtcoData.farmers = [];
+              if (!Array.isArray(gtcoData.advances)) gtcoData.advances = [];
+              if (!Array.isArray(gtcoData.bills)) gtcoData.bills = [];
+              if (!Array.isArray(gtcoData.expenses)) gtcoData.expenses = [];
+            }
+          } catch (e) { /* ignore parse */ }
+        }
 
-          // Ensure farmer exists in GTCO-LEDGER
-          let farmer = gtcoData.farmers.find(f => (f.name || '').trim().toLowerCase() === person.toLowerCase());
-          if (!farmer) {
-            farmer = {
-              id: 'FARMER-PB-' + Math.abs(person.split('').reduce((acc, char) => (acc << 5) - acc + char.charCodeAt(0), 0)),
-              name: person,
-              phone: '',
-              village: 'NEELAHALLI',
-              notes: 'Imported from Paisabhai GTCO ledger',
-              createdAt: new Date().toISOString()
-            };
-            gtcoData.farmers.push(farmer);
-            updated = true;
-          }
+        const activeAdvTxIds = new Set();
+        const activeExpTxIds = new Set();
+        const overheadKeywords = ['HAMALI', 'DUKAN', 'MAINTAIN', 'MAINTEN', 'RENT', 'INSHURANCE', 'INSURANCE', 'PHONE', 'SALARY', 'PATTI', 'BARDAN', 'GUTGI', 'DANA & TEMPLE', 'ELECTRICITY', 'LIGHT'];
+        const advanceKeywords = ['ADVANCE', 'FERTILIZER', 'DAP', 'MEDICINE', 'PESTICIDE', 'SEED', 'LOAN', 'MACHINE', 'KULI', 'AGRICULTURE'];
 
-          if (isAdvance || isFertilizer || isPesticide || isSeeds) {
-            const purpose = (isFertilizer || isPesticide) ? 'Fertilizer & Pesticide'
-                          : isSeeds ? 'Seeds'
-                          : 'Cultivation';
+        feedItems.forEach(item => {
+          const catUpper = (item.categoryName || '').toUpperCase();
+          const person = item.personName;
+          const hasPerson = Boolean(person && person !== '-' && person.toUpperCase() !== 'N/A');
+          const isOverhead = overheadKeywords.some(kw => catUpper.includes(kw));
+          const isAdvance = advanceKeywords.some(kw => catUpper.includes(kw)) || (hasPerson && !isOverhead);
+          const txDate = item.date || new Date().toISOString().split('T')[0];
+          const txYear = txDate.split('-')[0] || String(new Date().getFullYear());
+          const noteText = item.notes && item.notes !== '-'
+            ? `${item.notes} (${item.categoryName} · ${item.paymentMode})`
+            : `${item.categoryName} via ${item.paymentMode}`;
 
-            const amt = Number(tx.amount) || 0;
-            const existingAdv = gtcoData.advances.find(a => a.paisabhaiTxId === tx.id || a.id === `ADV-PB-${tx.id}`);
+          if (isAdvance && hasPerson) {
+            activeAdvTxIds.add(item.id);
+            let farmer = gtcoData.farmers.find(f => (f.name || '').trim().toLowerCase() === person.toLowerCase());
+            if (!farmer) {
+              farmer = {
+                id: 'FARMER-PB-' + Math.abs(person.split('').reduce((acc, ch) => (acc << 5) - acc + ch.charCodeAt(0), 0)),
+                name: person,
+                phone: '',
+                village: 'Neelahalli Mandi',
+                notes: 'Synced from Paisabhai GTCO',
+                createdAt: new Date().toISOString()
+              };
+              gtcoData.farmers.push(farmer);
+            }
 
+            const purpose = (catUpper.includes('FERTILIZER') || catUpper.includes('DAP') || catUpper.includes('MEDICINE') || catUpper.includes('PESTICIDE'))
+              ? 'Fertilizer & Pesticide'
+              : catUpper.includes('SEED')
+                ? 'Seeds'
+                : (catUpper.includes('MACHINE') || catUpper.includes('KULI'))
+                  ? 'Harvesting'
+                  : catUpper.includes('LOAN')
+                    ? 'Loan Advance'
+                    : 'Cultivation';
+
+            const existingAdv = gtcoData.advances.find(a => a.paisabhaiTxId === item.id || a.id === `ADV-PB-${item.id}`);
             if (!existingAdv) {
               gtcoData.advances.push({
-                id: `ADV-PB-${tx.id}`,
-                advanceNumber: `ADV-PB-${(tx.id || '').replace('tx_hist_', '').replace('tx_', '')}`,
+                id: `ADV-PB-${item.id}`,
+                advanceNumber: `PB-${String(item.id).replace(/^tx_hist_|^tx_/, '')}`,
                 farmerId: farmer.id,
                 farmerName: farmer.name,
-                date: tx.date || new Date().toISOString().split('T')[0],
-                originalAmount: amt,
+                date: txDate,
+                year: txYear,
+                originalAmount: item.amount,
                 deductedAmount: 0,
-                unpaidBalance: amt,
+                unpaidBalance: item.amount,
                 purpose: purpose,
-                notes: `${catName} payment via ${tx.paymentMode || 'Cash'} [Synced from Paisabhai GTCO]`,
+                notes: noteText,
+                sourceSheet: 'Paisabhai',
                 status: 'UNPAID',
                 deductionHistory: [],
-                paisabhaiTxId: tx.id
+                paisabhaiTxId: item.id
               });
-              updated = true;
-            } else {
-              if (existingAdv.originalAmount !== amt || existingAdv.date !== tx.date) {
-                existingAdv.originalAmount = amt;
-                existingAdv.date = tx.date;
-                existingAdv.unpaidBalance = Math.max(0, amt - (existingAdv.deductedAmount || 0));
-                existingAdv.status = existingAdv.unpaidBalance === 0 ? 'PAID' : (existingAdv.deductedAmount > 0 ? 'PARTIALLY PAID' : 'UNPAID');
-                updated = true;
+            } else if (!existingAdv.localEdited) {
+              const deducted = Number(existingAdv.deductedAmount) || 0;
+              existingAdv.farmerId = farmer.id;
+              existingAdv.farmerName = farmer.name;
+              existingAdv.date = txDate;
+              existingAdv.year = txYear;
+              existingAdv.originalAmount = item.amount;
+              existingAdv.unpaidBalance = Math.max(0, Math.round((item.amount - deducted) * 100) / 100);
+              existingAdv.status = existingAdv.unpaidBalance === 0 && item.amount > 0 ? 'PAID' : (deducted > 0 ? 'PARTIALLY PAID' : 'UNPAID');
+              if (!existingAdv.notesEdited) {
+                existingAdv.notes = noteText;
               }
+            }
+          } else {
+            activeExpTxIds.add(item.id);
+            const expId = `EXP-PB-${item.id}`;
+            const existingExp = gtcoData.expenses.find(ex => ex.paisabhaiTxId === item.id || ex.id === expId);
+            if (!existingExp) {
+              gtcoData.expenses.push({
+                id: expId,
+                date: txDate,
+                year: txYear,
+                category: item.categoryName || 'Mandi Expenses',
+                partyName: hasPerson ? person : 'GTCO Mandi Expense',
+                amount: item.amount,
+                notes: noteText,
+                sourceSheet: 'Paisabhai',
+                paisabhaiTxId: item.id
+              });
+            } else {
+              existingExp.date = txDate;
+              existingExp.year = txYear;
+              existingExp.category = item.categoryName || 'Mandi Expenses';
+              existingExp.partyName = hasPerson ? person : 'GTCO Mandi Expense';
+              existingExp.amount = item.amount;
+              existingExp.notes = noteText;
             }
           }
         });
 
-        if (updated) {
-          localStorage.setItem('GTCO_LEDGER_DATA_V2', JSON.stringify(gtcoData));
-          window.dispatchEvent(new Event('gtco_ledger_updated'));
+        // Remove Paisabhai-synced rows that were deleted or changed away from GTCO particular (if not settled)
+        gtcoData.advances = gtcoData.advances.filter(a => {
+          if (!a.paisabhaiTxId) return true;
+          if (activeAdvTxIds.has(a.paisabhaiTxId)) return true;
+          return (Number(a.deductedAmount) || 0) > 0 || a.status === 'PAID';
+        });
+        gtcoData.expenses = gtcoData.expenses.filter(ex => !ex.paisabhaiTxId || activeExpTxIds.has(ex.paisabhaiTxId));
+
+        if (rawGtco) {
+          localStorage.setItem('GTCO_LEDGER_DATA_V5', JSON.stringify(gtcoData));
+        }
+
+        // Notify open GTCO-LEDGER tabs immediately
+        try {
+          if (typeof BroadcastChannel !== 'undefined') {
+            if (!this._gtcoChannel) this._gtcoChannel = new BroadcastChannel('paisabhai_gtco_sync_v1');
+            this._gtcoChannel.postMessage({ type: 'PAISABHAI_GTCO_SYNC', payload: feedPayload });
+          }
+        } catch (e) { /* ignore */ }
+
+        // Push to Firebase RTDB so GTCO-LEDGER receives updates across devices too
+        if (typeof fetch === 'function' && typeof window !== 'undefined' && /^https?:/i.test(window.location.protocol) && !/^(localhost|127\.0\.0\.1)$/i.test(window.location.hostname || '')) {
+          if (this._gtcoCloudTimer) clearTimeout(this._gtcoCloudTimer);
+          this._gtcoCloudTimer = setTimeout(() => {
+            fetch('https://gtco-patil-sync-default-rtdb.asia-southeast1.firebasedatabase.app/gtco_sync/gtco-patil-main/paisabhai_gtco.json', {
+              method: 'PUT',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify(feedPayload)
+            }).catch(() => {});
+          }, 500);
         }
       } catch (err) {
         console.error('Error syncing Paisabhai to GTCO-LEDGER:', err);
