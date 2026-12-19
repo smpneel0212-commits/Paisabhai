@@ -10702,9 +10702,12 @@
           const isAdvance = advanceKeywords.some(kw => catUpper.includes(kw)) || (hasPerson && !isOverhead);
           const txDate = item.date || new Date().toISOString().split('T')[0];
           const txYear = txDate.split('-')[0] || String(new Date().getFullYear());
-          const noteText = item.notes && item.notes !== '-'
+          const baseNote = item.notes && item.notes !== '-'
             ? `${item.notes} (${item.categoryName} · ${item.paymentMode})`
             : `${item.categoryName} via ${item.paymentMode}`;
+          const noteText = item.paidStatus === 'Paid'
+            ? `${baseNote} [${item.paidNote || 'Paid'}]`
+            : baseNote;
 
           if (isAdvance && hasPerson) {
             activeAdvTxIds.add(item.id);
@@ -10757,8 +10760,14 @@
               existingAdv.date = txDate;
               existingAdv.year = txYear;
               existingAdv.originalAmount = item.amount;
-              existingAdv.unpaidBalance = Math.max(0, Math.round((item.amount - deducted) * 100) / 100);
-              existingAdv.status = existingAdv.unpaidBalance === 0 && item.amount > 0 ? 'PAID' : (deducted > 0 ? 'PARTIALLY PAID' : 'UNPAID');
+              if (item.paidStatus === 'Paid') {
+                existingAdv.deductedAmount = item.amount;
+                existingAdv.unpaidBalance = 0;
+                existingAdv.status = 'PAID';
+              } else {
+                existingAdv.unpaidBalance = Math.max(0, Math.round((item.amount - deducted) * 100) / 100);
+                existingAdv.status = existingAdv.unpaidBalance === 0 && item.amount > 0 ? 'PAID' : (deducted > 0 ? 'PARTIALLY PAID' : 'UNPAID');
+              }
               if (!existingAdv.notesEdited) {
                 existingAdv.notes = noteText;
               }
@@ -10948,12 +10957,38 @@
       if (window.lucide) lucide.createIcons();
     }
 
+    togglePaidStatus(txId, status) {
+      const tx = store.state.transactions.find(t => t.id === txId);
+      if (!tx) return;
+      tx.paidStatus = status === 'Paid' ? 'Paid' : 'Unpaid';
+      tx.paidNote = tx.paidStatus === 'Paid' ? `Paid (${getTodayDateString()})` : '';
+      store.saveState();
+      this.applyFilters();
+      this.showToast(
+        tx.paidStatus === 'Paid' ? 'Marked as Paid & synced to GTCO Ledger' : 'Marked as Unpaid',
+        tx.paidStatus === 'Paid' ? 'success' : 'info'
+      );
+    }
+
     showAppShell() {
       const loginView = document.getElementById('view-login');
       const appShell = document.getElementById('app-shell');
       if (loginView) loginView.classList.add('hidden');
       if (appShell) appShell.classList.remove('hidden');
       if (window.lucide) lucide.createIcons();
+    }
+
+    togglePaidStatus(txId, status) {
+      const tx = store.state.transactions.find(t => t.id === txId);
+      if (!tx) return;
+      tx.paidStatus = status === 'Paid' ? 'Paid' : 'Unpaid';
+      tx.paidNote = tx.paidStatus === 'Paid' ? `Paid (${getTodayDateString()})` : '';
+      store.saveState();
+      this.applyFilters();
+      this.showToast(
+        tx.paidStatus === 'Paid' ? 'Marked as Paid & synced to GTCO Ledger' : 'Marked as Unpaid',
+        tx.paidStatus === 'Paid' ? 'success' : 'info'
+      );
     }
 
     handleLogin(e) {
@@ -11006,6 +11041,19 @@
         if (eyeIcon) eyeIcon.setAttribute('data-lucide', 'eye');
       }
       if (window.lucide) lucide.createIcons();
+    }
+
+    togglePaidStatus(txId, status) {
+      const tx = store.state.transactions.find(t => t.id === txId);
+      if (!tx) return;
+      tx.paidStatus = status === 'Paid' ? 'Paid' : 'Unpaid';
+      tx.paidNote = tx.paidStatus === 'Paid' ? `Paid (${getTodayDateString()})` : '';
+      store.saveState();
+      this.applyFilters();
+      this.showToast(
+        tx.paidStatus === 'Paid' ? 'Marked as Paid & synced to GTCO Ledger' : 'Marked as Unpaid',
+        tx.paidStatus === 'Paid' ? 'success' : 'info'
+      );
     }
 
         init() {
@@ -11078,6 +11126,19 @@
       if (window.lucide) lucide.createIcons();
     }
 
+    togglePaidStatus(txId, status) {
+      const tx = store.state.transactions.find(t => t.id === txId);
+      if (!tx) return;
+      tx.paidStatus = status === 'Paid' ? 'Paid' : 'Unpaid';
+      tx.paidNote = tx.paidStatus === 'Paid' ? `Paid (${getTodayDateString()})` : '';
+      store.saveState();
+      this.applyFilters();
+      this.showToast(
+        tx.paidStatus === 'Paid' ? 'Marked as Paid & synced to GTCO Ledger' : 'Marked as Unpaid',
+        tx.paidStatus === 'Paid' ? 'success' : 'info'
+      );
+    }
+
     // -----------------------------------------------------------------------
     // UI Helpers & Currency
     // -----------------------------------------------------------------------
@@ -11101,6 +11162,19 @@
     openSettingsModal() {
       document.getElementById('modal-settings').classList.remove('hidden');
       if (window.lucide) lucide.createIcons();
+    }
+
+    togglePaidStatus(txId, status) {
+      const tx = store.state.transactions.find(t => t.id === txId);
+      if (!tx) return;
+      tx.paidStatus = status === 'Paid' ? 'Paid' : 'Unpaid';
+      tx.paidNote = tx.paidStatus === 'Paid' ? `Paid (${getTodayDateString()})` : '';
+      store.saveState();
+      this.applyFilters();
+      this.showToast(
+        tx.paidStatus === 'Paid' ? 'Marked as Paid & synced to GTCO Ledger' : 'Marked as Unpaid',
+        tx.paidStatus === 'Paid' ? 'success' : 'info'
+      );
     }
 
     showToast(message, type = 'info') {
@@ -11138,6 +11212,19 @@
       this.renderMasterPeople();
       this.updateCountsBadge();
       if (window.lucide) lucide.createIcons();
+    }
+
+    togglePaidStatus(txId, status) {
+      const tx = store.state.transactions.find(t => t.id === txId);
+      if (!tx) return;
+      tx.paidStatus = status === 'Paid' ? 'Paid' : 'Unpaid';
+      tx.paidNote = tx.paidStatus === 'Paid' ? `Paid (${getTodayDateString()})` : '';
+      store.saveState();
+      this.applyFilters();
+      this.showToast(
+        tx.paidStatus === 'Paid' ? 'Marked as Paid & synced to GTCO Ledger' : 'Marked as Unpaid',
+        tx.paidStatus === 'Paid' ? 'success' : 'info'
+      );
     }
 
     updateCountsBadge() {
@@ -11246,6 +11333,19 @@
       if (window.lucide) lucide.createIcons();
     }
 
+    togglePaidStatus(txId, status) {
+      const tx = store.state.transactions.find(t => t.id === txId);
+      if (!tx) return;
+      tx.paidStatus = status === 'Paid' ? 'Paid' : 'Unpaid';
+      tx.paidNote = tx.paidStatus === 'Paid' ? `Paid (${getTodayDateString()})` : '';
+      store.saveState();
+      this.applyFilters();
+      this.showToast(
+        tx.paidStatus === 'Paid' ? 'Marked as Paid & synced to GTCO Ledger' : 'Marked as Unpaid',
+        tx.paidStatus === 'Paid' ? 'success' : 'info'
+      );
+    }
+
     toggleParticularStatus(id) {
       const part = store.state.master.particulars.find(p => p.id === id);
       if (part) {
@@ -11273,6 +11373,19 @@
       this.renderMasterParticulars();
       this.populateEntryDropdowns();
       if (window.lucide) lucide.createIcons();
+    }
+
+    togglePaidStatus(txId, status) {
+      const tx = store.state.transactions.find(t => t.id === txId);
+      if (!tx) return;
+      tx.paidStatus = status === 'Paid' ? 'Paid' : 'Unpaid';
+      tx.paidNote = tx.paidStatus === 'Paid' ? `Paid (${getTodayDateString()})` : '';
+      store.saveState();
+      this.applyFilters();
+      this.showToast(
+        tx.paidStatus === 'Paid' ? 'Marked as Paid & synced to GTCO Ledger' : 'Marked as Unpaid',
+        tx.paidStatus === 'Paid' ? 'success' : 'info'
+      );
     }
 
     promptEditParticular(id) {
@@ -11385,6 +11498,19 @@
       if (window.lucide) lucide.createIcons();
     }
 
+    togglePaidStatus(txId, status) {
+      const tx = store.state.transactions.find(t => t.id === txId);
+      if (!tx) return;
+      tx.paidStatus = status === 'Paid' ? 'Paid' : 'Unpaid';
+      tx.paidNote = tx.paidStatus === 'Paid' ? `Paid (${getTodayDateString()})` : '';
+      store.saveState();
+      this.applyFilters();
+      this.showToast(
+        tx.paidStatus === 'Paid' ? 'Marked as Paid & synced to GTCO Ledger' : 'Marked as Unpaid',
+        tx.paidStatus === 'Paid' ? 'success' : 'info'
+      );
+    }
+
     promptEditCategory(id) {
       const cat = store.state.master.categories.find(c => c.id === id);
       if (!cat) return;
@@ -11492,6 +11618,19 @@
       this.updateCountsBadge();
       this.showToast(`Contact "${name}" registered!`, 'success');
       if (window.lucide) lucide.createIcons();
+    }
+
+    togglePaidStatus(txId, status) {
+      const tx = store.state.transactions.find(t => t.id === txId);
+      if (!tx) return;
+      tx.paidStatus = status === 'Paid' ? 'Paid' : 'Unpaid';
+      tx.paidNote = tx.paidStatus === 'Paid' ? `Paid (${getTodayDateString()})` : '';
+      store.saveState();
+      this.applyFilters();
+      this.showToast(
+        tx.paidStatus === 'Paid' ? 'Marked as Paid & synced to GTCO Ledger' : 'Marked as Unpaid',
+        tx.paidStatus === 'Paid' ? 'success' : 'info'
+      );
     }
 
     promptEditPerson(id) {
@@ -11642,6 +11781,19 @@
       if (window.lucide) lucide.createIcons();
     }
 
+    togglePaidStatus(txId, status) {
+      const tx = store.state.transactions.find(t => t.id === txId);
+      if (!tx) return;
+      tx.paidStatus = status === 'Paid' ? 'Paid' : 'Unpaid';
+      tx.paidNote = tx.paidStatus === 'Paid' ? `Paid (${getTodayDateString()})` : '';
+      store.saveState();
+      this.applyFilters();
+      this.showToast(
+        tx.paidStatus === 'Paid' ? 'Marked as Paid & synced to GTCO Ledger' : 'Marked as Unpaid',
+        tx.paidStatus === 'Paid' ? 'success' : 'info'
+      );
+    }
+
     handleQuickAddParticular(e) {
       e.preventDefault();
       const name = document.getElementById('quick-particular-name').value.trim();
@@ -11676,6 +11828,19 @@
       if (window.lucide) lucide.createIcons();
     }
 
+    togglePaidStatus(txId, status) {
+      const tx = store.state.transactions.find(t => t.id === txId);
+      if (!tx) return;
+      tx.paidStatus = status === 'Paid' ? 'Paid' : 'Unpaid';
+      tx.paidNote = tx.paidStatus === 'Paid' ? `Paid (${getTodayDateString()})` : '';
+      store.saveState();
+      this.applyFilters();
+      this.showToast(
+        tx.paidStatus === 'Paid' ? 'Marked as Paid & synced to GTCO Ledger' : 'Marked as Unpaid',
+        tx.paidStatus === 'Paid' ? 'success' : 'info'
+      );
+    }
+
     handleQuickAddCategory(e) {
       e.preventDefault();
       const name = document.getElementById('quick-category-name').value.trim();
@@ -11705,6 +11870,19 @@
       document.getElementById('modal-quick-person').classList.remove('hidden');
       setTimeout(() => document.getElementById('quick-person-name').focus(), 50);
       if (window.lucide) lucide.createIcons();
+    }
+
+    togglePaidStatus(txId, status) {
+      const tx = store.state.transactions.find(t => t.id === txId);
+      if (!tx) return;
+      tx.paidStatus = status === 'Paid' ? 'Paid' : 'Unpaid';
+      tx.paidNote = tx.paidStatus === 'Paid' ? `Paid (${getTodayDateString()})` : '';
+      store.saveState();
+      this.applyFilters();
+      this.showToast(
+        tx.paidStatus === 'Paid' ? 'Marked as Paid & synced to GTCO Ledger' : 'Marked as Unpaid',
+        tx.paidStatus === 'Paid' ? 'success' : 'info'
+      );
     }
 
     handleQuickAddPerson(e) {
@@ -11799,6 +11977,19 @@
       if (window.lucide) lucide.createIcons();
     }
 
+    togglePaidStatus(txId, status) {
+      const tx = store.state.transactions.find(t => t.id === txId);
+      if (!tx) return;
+      tx.paidStatus = status === 'Paid' ? 'Paid' : 'Unpaid';
+      tx.paidNote = tx.paidStatus === 'Paid' ? `Paid (${getTodayDateString()})` : '';
+      store.saveState();
+      this.applyFilters();
+      this.showToast(
+        tx.paidStatus === 'Paid' ? 'Marked as Paid & synced to GTCO Ledger' : 'Marked as Unpaid',
+        tx.paidStatus === 'Paid' ? 'success' : 'info'
+      );
+    }
+
     removeMedia(context) {
       if (context === 'entry') {
         this.currentEntryMedia = null;
@@ -11844,6 +12035,19 @@
 
       modal.classList.remove('hidden');
       if (window.lucide) lucide.createIcons();
+    }
+
+    togglePaidStatus(txId, status) {
+      const tx = store.state.transactions.find(t => t.id === txId);
+      if (!tx) return;
+      tx.paidStatus = status === 'Paid' ? 'Paid' : 'Unpaid';
+      tx.paidNote = tx.paidStatus === 'Paid' ? `Paid (${getTodayDateString()})` : '';
+      store.saveState();
+      this.applyFilters();
+      this.showToast(
+        tx.paidStatus === 'Paid' ? 'Marked as Paid & synced to GTCO Ledger' : 'Marked as Unpaid',
+        tx.paidStatus === 'Paid' ? 'success' : 'info'
+      );
     }
 
     // --- Save Transaction Submit ---
@@ -12197,6 +12401,16 @@
             </div>
           </td>
           <td class="py-3 px-4 text-center whitespace-nowrap">
+            <div class="inline-flex flex-col items-center">
+              <select onchange="app.togglePaidStatus('${tx.id}', this.value)"
+                class="px-2 py-1 rounded-lg border text-[11px] font-bold cursor-pointer transition ${tx.paidStatus === 'Paid' ? 'bg-emerald-50 text-emerald-700 border-emerald-300' : 'bg-slate-50 text-slate-600 border-slate-200'}">
+                <option value="Unpaid" ${tx.paidStatus !== 'Paid' ? 'selected' : ''}>Unpaid</option>
+                <option value="Paid" ${tx.paidStatus === 'Paid' ? 'selected' : ''}>Paid</option>
+              </select>
+              ${tx.paidStatus === 'Paid' ? `<span class="text-[10px] font-semibold text-emerald-700 mt-1 leading-tight">${tx.paidNote || 'Paid'}</span>` : ''}
+            </div>
+          </td>
+          <td class="py-3 px-4 text-center whitespace-nowrap">
             <div class="flex items-center justify-center gap-1">
               <button onclick="app.openEditTransactionModal('${tx.id}')" title="Edit Row" class="p-1.5 text-slate-400 hover:text-brand-600 rounded-lg hover:bg-slate-100 transition">
                 <i data-lucide="edit-2" class="w-3.5 h-3.5"></i>
@@ -12211,6 +12425,19 @@
       });
 
       if (window.lucide) lucide.createIcons();
+    }
+
+    togglePaidStatus(txId, status) {
+      const tx = store.state.transactions.find(t => t.id === txId);
+      if (!tx) return;
+      tx.paidStatus = status === 'Paid' ? 'Paid' : 'Unpaid';
+      tx.paidNote = tx.paidStatus === 'Paid' ? `Paid (${getTodayDateString()})` : '';
+      store.saveState();
+      this.applyFilters();
+      this.showToast(
+        tx.paidStatus === 'Paid' ? 'Marked as Paid & synced to GTCO Ledger' : 'Marked as Unpaid',
+        tx.paidStatus === 'Paid' ? 'success' : 'info'
+      );
     }
 
     updateRunningSummaries(filteredTransactions) {
@@ -12299,6 +12526,19 @@
 
       document.getElementById('modal-edit-transaction').classList.remove('hidden');
       if (window.lucide) lucide.createIcons();
+    }
+
+    togglePaidStatus(txId, status) {
+      const tx = store.state.transactions.find(t => t.id === txId);
+      if (!tx) return;
+      tx.paidStatus = status === 'Paid' ? 'Paid' : 'Unpaid';
+      tx.paidNote = tx.paidStatus === 'Paid' ? `Paid (${getTodayDateString()})` : '';
+      store.saveState();
+      this.applyFilters();
+      this.showToast(
+        tx.paidStatus === 'Paid' ? 'Marked as Paid & synced to GTCO Ledger' : 'Marked as Unpaid',
+        tx.paidStatus === 'Paid' ? 'success' : 'info'
+      );
     }
 
     onEditParticularChange() {
@@ -12623,6 +12863,19 @@
 
       modal.classList.remove('hidden');
       if (window.lucide) lucide.createIcons();
+    }
+
+    togglePaidStatus(txId, status) {
+      const tx = store.state.transactions.find(t => t.id === txId);
+      if (!tx) return;
+      tx.paidStatus = status === 'Paid' ? 'Paid' : 'Unpaid';
+      tx.paidNote = tx.paidStatus === 'Paid' ? `Paid (${getTodayDateString()})` : '';
+      store.saveState();
+      this.applyFilters();
+      this.showToast(
+        tx.paidStatus === 'Paid' ? 'Marked as Paid & synced to GTCO Ledger' : 'Marked as Unpaid',
+        tx.paidStatus === 'Paid' ? 'success' : 'info'
+      );
     }
 
     confirmImportWithAutoRegister() {
