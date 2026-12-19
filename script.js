@@ -10790,13 +10790,22 @@
           }
         });
 
-        // Remove Paisabhai-synced rows that were deleted or changed away from GTCO particular (if not settled)
+        // Remove legacy Excel-seeded entries & stale Paisabhai rows that were deleted or changed away from GTCO particular
+        const isExcelSeed = (rec) => Boolean(
+          rec && (
+            rec.sourceSheet === '2026 Ledger' ||
+            /^(ADV|BILL|EXP)-26-/i.test(String(rec.id || '')) ||
+            /\[2026 Ledger Row/i.test(`${rec.notes || ''} ${rec.description || ''}`)
+          )
+        );
         gtcoData.advances = gtcoData.advances.filter(a => {
+          if (isExcelSeed(a)) return false;
           if (!a.paisabhaiTxId) return true;
           if (activeAdvTxIds.has(a.paisabhaiTxId)) return true;
           return (Number(a.deductedAmount) || 0) > 0 || a.status === 'PAID';
         });
-        gtcoData.expenses = gtcoData.expenses.filter(ex => !ex.paisabhaiTxId || activeExpTxIds.has(ex.paisabhaiTxId));
+        gtcoData.bills = gtcoData.bills.filter(b => !isExcelSeed(b));
+        gtcoData.expenses = gtcoData.expenses.filter(ex => !isExcelSeed(ex) && (!ex.paisabhaiTxId || activeExpTxIds.has(ex.paisabhaiTxId)));
 
         if (rawGtco) {
           localStorage.setItem('GTCO_LEDGER_DATA_V5', JSON.stringify(gtcoData));
