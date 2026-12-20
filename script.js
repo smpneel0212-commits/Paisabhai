@@ -10663,7 +10663,9 @@
           personName: (tx.personName || '').trim(),
           amount: Number(tx.amount) || 0,
           paymentMode: tx.paymentMode || 'Cash',
-          notes: (tx.notes || '').trim()
+          notes: (tx.notes || '').trim(),
+          paidStatus: tx.paidStatus === 'Paid' ? 'Paid' : 'Unpaid',
+          paidNote: (tx.paidNote || '').trim()
         }));
 
         const feedPayload = {
@@ -10737,6 +10739,7 @@
                     : 'Cultivation';
 
             const existingAdv = gtcoData.advances.find(a => a.paisabhaiTxId === item.id || a.id === `ADV-PB-${item.id}`);
+            const isPbPaid = item.paidStatus === 'Paid';
             if (!existingAdv) {
               gtcoData.advances.push({
                 id: `ADV-PB-${item.id}`,
@@ -10746,32 +10749,46 @@
                 date: txDate,
                 year: txYear,
                 originalAmount: item.amount,
-                deductedAmount: 0,
-                unpaidBalance: item.amount,
+                deductedAmount: isPbPaid ? item.amount : 0,
+                unpaidBalance: isPbPaid ? 0 : item.amount,
                 purpose: purpose,
                 notes: noteText,
                 sourceSheet: 'Paisabhai',
-                status: 'UNPAID',
+                status: isPbPaid ? 'PAID' : 'UNPAID',
+                settlementMethod: isPbPaid ? 'paisabhai' : undefined,
+                settledBillNo: isPbPaid ? (item.paidNote || 'Marked Paid in Paisabhai') : undefined,
+                paisabhaiPaidStatus: item.paidStatus,
                 deductionHistory: [],
                 paisabhaiTxId: item.id
               });
-            } else if (!existingAdv.localEdited) {
-              const deducted = Number(existingAdv.deductedAmount) || 0;
-              existingAdv.farmerId = farmer.id;
-              existingAdv.farmerName = farmer.name;
-              existingAdv.date = txDate;
-              existingAdv.year = txYear;
-              existingAdv.originalAmount = item.amount;
-              if (item.paidStatus === 'Paid') {
-                existingAdv.deductedAmount = item.amount;
-                existingAdv.unpaidBalance = 0;
-                existingAdv.status = 'PAID';
-              } else {
-                existingAdv.unpaidBalance = Math.max(0, Math.round((item.amount - deducted) * 100) / 100);
-                existingAdv.status = existingAdv.unpaidBalance === 0 && item.amount > 0 ? 'PAID' : (deducted > 0 ? 'PARTIALLY PAID' : 'UNPAID');
-              }
-              if (!existingAdv.notesEdited) {
-                existingAdv.notes = noteText;
+            } else {
+              const statusChangedInPb = existingAdv.paisabhaiPaidStatus !== undefined && existingAdv.paisabhaiPaidStatus !== item.paidStatus;
+              if (!existingAdv.localEdited || statusChangedInPb) {
+                existingAdv.farmerId = farmer.id;
+                existingAdv.farmerName = farmer.name;
+                existingAdv.date = txDate;
+                existingAdv.year = txYear;
+                existingAdv.originalAmount = item.amount;
+                if (isPbPaid) {
+                  existingAdv.deductedAmount = item.amount;
+                  existingAdv.unpaidBalance = 0;
+                  existingAdv.status = 'PAID';
+                  existingAdv.settlementMethod = existingAdv.settlementMethod || 'paisabhai';
+                  existingAdv.settledBillNo = existingAdv.settledBillNo || item.paidNote || 'Marked Paid in Paisabhai';
+                } else if (statusChangedInPb || !existingAdv.localEdited) {
+                  const deducted = statusChangedInPb ? 0 : (Number(existingAdv.deductedAmount) || 0);
+                  existingAdv.deductedAmount = deducted;
+                  existingAdv.unpaidBalance = Math.max(0, Math.round((item.amount - deducted) * 100) / 100);
+                  existingAdv.status = existingAdv.unpaidBalance === 0 && item.amount > 0 ? 'PAID' : (deducted > 0 ? 'PARTIALLY PAID' : 'UNPAID');
+                  if (statusChangedInPb) {
+                    delete existingAdv.settlementMethod;
+                    delete existingAdv.settledBillNo;
+                  }
+                }
+                existingAdv.paisabhaiPaidStatus = item.paidStatus;
+                if (!existingAdv.notesEdited) {
+                  existingAdv.notes = noteText;
+                }
               }
             }
           } else {
