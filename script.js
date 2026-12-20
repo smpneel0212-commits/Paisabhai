@@ -12926,6 +12926,18 @@
       this.showToast('Import cancelled', 'info');
     }
 
+    clearAllTransactions() {
+      if (!confirm('Clear all entries in Paisabhai? Your Master lists (Particulars, Categories, Contacts) will be kept so you can re-import from Excel cleanly.')) {
+        return;
+      }
+      store.state.transactions = [];
+      store.saveState();
+      this.applyFilters();
+      this.renderRecentEntries();
+      this.updateCountsBadge();
+      this.showToast('All entries cleared. Click Import Excel to load fresh entries.', 'info');
+    }
+
     importMasterExcel(e) {
       const file = e.target.files && e.target.files[0];
       if (!file) return;
