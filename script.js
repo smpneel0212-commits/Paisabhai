@@ -12963,11 +12963,13 @@
 
           const peopleSet = new Set((store.state.master.people || []).map(p => p.name.toUpperCase().trim()));
 
-          // Build multiset pool of existing transactions for deduplication
+          // Build multiset pool of existing transactions for deduplication & update matching
           const existingPool = store.state.transactions.map(t => ({
+            tx: t,
             date: t.date,
             particular: partById[t.particularId] || '',
             category: catById[t.categoryId] || '',
+            personName: (t.personName || 'N/A').toUpperCase().trim(),
             amount: Number(t.amount) || 0,
             used: false
           }));
@@ -12996,6 +12998,7 @@
 
           let lastDate = getTodayDateString();
           let addedCount = 0;
+          let updatedCount = 0;
           let skippedCount = 0;
 
           for (let r = startRow; r < rows.length; r++) {
@@ -13032,37 +13035,6 @@
             const pName = partVal.toUpperCase();
             const cName = (catVal && catVal.toUpperCase() !== 'X') ? catVal.toUpperCase() : 'OTHERS';
 
-            // Check if already entered
-            const matchIdx = existingPool.findIndex(item =>
-              !item.used &&
-              item.date === lastDate &&
-              item.particular === pName &&
-              item.category === cName &&
-              Math.abs(item.amount - amt) < 0.01
-            );
-
-            if (matchIdx !== -1) {
-              existingPool[matchIdx].used = true;
-              skippedCount++;
-              continue;
-            }
-
-            // Ensure Particular exists
-            let part = partByName[pName];
-            if (!part) {
-              part = { id: generateId('part'), name: pName, status: 'active', order: store.state.master.particulars.length + 1 };
-              store.state.master.particulars.push(part);
-              partByName[pName] = part;
-            }
-
-            // Ensure Category exists
-            let cat = catByName[cName];
-            if (!cat) {
-              cat = { id: generateId('cat'), name: cName, linkedParticularId: null };
-              store.state.master.categories.push(cat);
-              catByName[cName] = cat;
-            }
-
             let person = contactVal;
             let note = noteVal;
             if (!person || person.toUpperCase() === 'X' || person === '0') {
@@ -13088,6 +13060,64 @@
               mode = 'Online';
             }
 
+            const personUpper = (person || 'N/A').toUpperCase().trim();
+
+            // 1. Try exact match (date, particular, category, amount, personName)
+            let matchIdx = existingPool.findIndex(item =>
+              !item.used &&
+              item.date === lastDate &&
+              item.particular === pName &&
+              item.category === cName &&
+              item.personName === personUpper &&
+              Math.abs(item.amount - amt) < 0.01
+            );
+
+            // 2. Fallback match (date, particular, category, amount) to catch edited Payee/Notes/Mode
+            if (matchIdx === -1) {
+              matchIdx = existingPool.findIndex(item =>
+                !item.used &&
+                item.date === lastDate &&
+                item.particular === pName &&
+                item.category === cName &&
+                Math.abs(item.amount - amt) < 0.01
+              );
+            }
+
+            if (matchIdx !== -1) {
+              const matched = existingPool[matchIdx];
+              matched.used = true;
+              const existingTx = matched.tx;
+              if (
+                (existingTx.personName || 'N/A') !== person ||
+                (existingTx.notes || '-') !== note ||
+                (existingTx.paymentMode || 'Cash') !== mode
+              ) {
+                existingTx.personName = person;
+                existingTx.notes = note;
+                existingTx.paymentMode = mode;
+                updatedCount++;
+              } else {
+                skippedCount++;
+              }
+              continue;
+            }
+
+            // Ensure Particular exists
+            let part = partByName[pName];
+            if (!part) {
+              part = { id: generateId('part'), name: pName, status: 'active', order: store.state.master.particulars.length + 1 };
+              store.state.master.particulars.push(part);
+              partByName[pName] = part;
+            }
+
+            // Ensure Category exists
+            let cat = catByName[cName];
+            if (!cat) {
+              cat = { id: generateId('cat'), name: cName, linkedParticularId: null };
+              store.state.master.categories.push(cat);
+              catByName[cName] = cat;
+            }
+
             store.state.transactions.unshift({
               id: generateId('tx'),
               date: lastDate,
@@ -13102,7 +13132,7 @@
             addedCount++;
           }
 
-          if (addedCount > 0) {
+          if (addedCount > 0 || updatedCount > 0) {
             store.saveState();
             this.renderMasterUI();
             this.populateEntryDropdowns();
@@ -13112,7 +13142,7 @@
             this.updateCountsBadge();
           }
 
-          this.showToast(`Excel Sync: ${addedCount} new added, ${skippedCount} already entered skipped.`, addedCount > 0 ? 'success' : 'info');
+          this.showToast(`Excel Sync: ${addedCount} added, ${updatedCount} updated, ${skippedCount} unchanged.`, (addedCount > 0 || updatedCount > 0) ? 'success' : 'info');
         } catch (err) {
           console.error('Excel import error:', err);
           this.showToast('Failed to read Excel file. Check format.', 'error');
