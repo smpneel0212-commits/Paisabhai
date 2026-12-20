@@ -20,6 +20,8 @@
     storageKey: 'paisabhai_auth_session_v1'
   };
 
+  const GOOGLE_SHEET_CSV_URL = 'https://docs.google.com/spreadsheets/d/1wzCNkOdcK7d6pNDyS_TOtMsrtEwnlzfY/export?format=csv';
+
   const STORAGE_KEY = 'paisabhai_ledger_store_v5';
 
   // Neutral, fully editable starter defaults
@@ -11007,6 +11009,7 @@
         this.isAuthenticated = true;
         if (errEl) errEl.classList.add('hidden');
         this.showAppShell();
+        this.syncFromGoogleSheet(true);
         this.showToast('Welcome, ' + AUTH_CONFIG.username + '! Ledger unlocked.', 'success');
       } else {
         if (errEl) {
@@ -11062,6 +11065,7 @@
         this.showLoginView();
       } else {
         this.showAppShell();
+        this.syncFromGoogleSheet(true);
       }
 
       // Set today's date default
@@ -12924,6 +12928,178 @@
       this.pendingImport = null;
       this.closeModals();
       this.showToast('Import cancelled', 'info');
+    }
+
+    async syncFromGoogleSheet(silent = false) {
+      if (!GOOGLE_SHEET_CSV_URL || typeof fetch !== 'function' || !window.XLSX) {
+        if (!silent) this.showToast('Sync unavailable offline.', 'error');
+        return;
+      }
+      try {
+        if (!silent) this.showToast('Syncing from Google Sheet...', 'info');
+        const res = await fetch(`${GOOGLE_SHEET_CSV_URL}&t=${Date.now()}`);
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const csvText = await res.text();
+        const wb = XLSX.read(csvText, { type: 'string', raw: false });
+        const sheet = wb.Sheets[wb.SheetNames[0]];
+        const rows = XLSX.utils.sheet_to_json(sheet, { header: 1, raw: false });
+        if (!rows || rows.length < 2) {
+          if (!silent) this.showToast('No rows found in Google Sheet.', 'info');
+          return;
+        }
+
+        const partByName = {};
+        store.state.master.particulars.forEach(p => { partByName[p.name.toUpperCase().trim()] = p; });
+        const catByName = {};
+        store.state.master.categories.forEach(c => { catByName[c.name.toUpperCase().trim()] = c; });
+        const peopleSet = new Set((store.state.master.people || []).map(p => p.name.toUpperCase().trim()));
+
+        // Preserve paidStatus/paidNote/media from existing transactions by signature
+        const preservedMeta = new Map();
+        store.state.transactions.forEach(t => {
+          if (t.paidStatus === 'Paid' || t.media) {
+            const p = (store.state.master.particulars.find(x => x.id === t.particularId)?.name || '').toUpperCase();
+            const c = (store.state.master.categories.find(x => x.id === t.categoryId)?.name || '').toUpperCase();
+            const key = `${t.date}|${p}|${c}|${(t.personName || 'N/A').toUpperCase()}|${Number(t.amount) || 0}`;
+            preservedMeta.set(key, { paidStatus: t.paidStatus, paidNote: t.paidNote, media: t.media });
+          }
+        });
+
+        let dateCol = 5, partCol = 6, catCol = 8, personCol = 9, modeCol = 10, noteCol = 11, amtCol = 12;
+        let startRow = 1;
+        for (let r = 0; r < Math.min(10, rows.length); r++) {
+          const row = rows[r] || [];
+          const upperRow = row.map(c => String(c || '').toUpperCase().trim());
+          const dIdx = upperRow.indexOf('DATE');
+          const pIdx = upperRow.indexOf('CATAGOIRY');
+          const aIdx = upperRow.indexOf('AMOUNT');
+          if (dIdx !== -1 && pIdx !== -1 && aIdx !== -1) {
+            dateCol = dIdx;
+            partCol = pIdx;
+            catCol = upperRow.indexOf('PERTICULER') !== -1 ? upperRow.indexOf('PERTICULER') : pIdx + 2;
+            personCol = upperRow.indexOf('TRANSACTION') !== -1 ? upperRow.indexOf('TRANSACTION') : catCol + 1;
+            modeCol = personCol + 1;
+            noteCol = upperRow.indexOf('DETAIL') !== -1 ? upperRow.indexOf('DETAIL') : personCol + 2;
+            amtCol = aIdx;
+            startRow = r + 1;
+            break;
+          }
+        }
+
+        let lastDate = getTodayDateString();
+        const sheetTxs = [];
+
+        for (let r = startRow; r < rows.length; r++) {
+          const row = rows[r];
+          if (!row || !row.length) continue;
+
+          const rawDate = row[dateCol] ? String(row[dateCol]).trim() : '';
+          if (rawDate && rawDate.toUpperCase() !== 'X') {
+            const m = rawDate.match(/^(\d{1,2})\/(\d{1,2})\/(\d{2,4})$/);
+            if (m) {
+              let d = parseInt(m[1], 10);
+              let mo = parseInt(m[2], 10);
+              let y = parseInt(m[3], 10);
+              if (y < 100) y += 2000;
+              if (y === 2025 && mo === 9) y = 2026;
+              if (mo > 12 && d <= 12) { const tmp = d; d = mo; mo = tmp; }
+              lastDate = `${y}-${String(mo).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+            } else if (/^\d{4}-\d{2}-\d{2}$/.test(rawDate)) {
+              lastDate = rawDate;
+            }
+          }
+
+          const partVal = row[partCol] ? String(row[partCol]).trim() : '';
+          const catVal = row[catCol] ? String(row[catCol]).trim() : '';
+          const contactVal = row[personCol] ? String(row[personCol]).trim() : '';
+          const modeVal = row[modeCol] ? String(row[modeCol]).trim() : '';
+          const noteVal = row[noteCol] ? String(row[noteCol]).trim() : '';
+          const amtVal = row[amtCol] ? String(row[amtCol]).replace(/,/g, '').trim() : '';
+
+          if (!partVal || partVal.toUpperCase() === 'X' || partVal.toUpperCase() === 'CATAGOIRY') continue;
+          const amt = parseFloat(amtVal);
+          if (isNaN(amt) || amt <= 0) continue;
+
+          const pName = partVal.toUpperCase();
+          const cName = (catVal && catVal.toUpperCase() !== 'X') ? catVal.toUpperCase() : 'OTHERS';
+
+          let part = partByName[pName];
+          if (!part) {
+            part = { id: generateId('part'), name: pName, status: 'active', order: store.state.master.particulars.length + 1 };
+            store.state.master.particulars.push(part);
+            partByName[pName] = part;
+          }
+
+          let cat = catByName[cName];
+          if (!cat) {
+            cat = { id: generateId('cat'), name: cName, linkedParticularId: null };
+            store.state.master.categories.push(cat);
+            catByName[cName] = cat;
+          }
+
+          let person = contactVal;
+          let note = noteVal;
+          if (!person || person.toUpperCase() === 'X' || person === '0') {
+            if (noteVal && peopleSet.has(noteVal.toUpperCase().trim())) {
+              person = noteVal.trim();
+              note = '-';
+            } else {
+              person = 'N/A';
+            }
+          } else {
+            const pUp = person.toUpperCase().trim();
+            if (!peopleSet.has(pUp) && pUp !== 'N/A') {
+              if (!store.state.master.people) store.state.master.people = [];
+              store.state.master.people.push({ id: generateId('p'), name: pUp, roleTag: null, phone: null });
+              peopleSet.add(pUp);
+            }
+          }
+
+          if (!note || note.toUpperCase() === 'X' || note === '0') note = '-';
+
+          let mode = 'Cash';
+          if (modeVal && (modeVal.toUpperCase().includes('ON') || modeVal.toUpperCase().includes('GPAY') || modeVal.toUpperCase().includes('ONLINE'))) {
+            mode = 'Online';
+          }
+
+          const metaKey = `${lastDate}|${pName}|${cName}|${(person || 'N/A').toUpperCase()}|${amt}`;
+          const meta = preservedMeta.get(metaKey);
+
+          sheetTxs.push({
+            id: `tx_gs_${r}`,
+            date: lastDate,
+            particularId: part.id,
+            categoryId: cat.id,
+            personName: person,
+            amount: amt,
+            paymentMode: mode,
+            notes: note,
+            media: meta ? meta.media : null,
+            paidStatus: meta ? meta.paidStatus : undefined,
+            paidNote: meta ? meta.paidNote : undefined,
+            source: 'gsheet'
+          });
+        }
+
+        // Keep any manual in-app entries, replace sheet-synced/historical entries with exact Google Sheet state
+        const manualTxs = store.state.transactions.filter(t => !String(t.id).startsWith('tx_hist_') && !String(t.id).startsWith('tx_gs_') && t.source !== 'gsheet');
+        store.state.transactions = [...manualTxs, ...sheetTxs].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+
+        store.saveState();
+        this.renderMasterUI();
+        this.populateEntryDropdowns();
+        this.populateLedgerFilterDropdowns();
+        this.applyFilters();
+        this.renderRecentEntries();
+        this.updateCountsBadge();
+
+        if (!silent) {
+          this.showToast(`Synced ${sheetTxs.length} entries from Google Sheet!`, 'success');
+        }
+      } catch (err) {
+        console.error('Google Sheet sync error:', err);
+        if (!silent) this.showToast('Could not sync Google Sheet. Check internet/sharing.', 'error');
+      }
     }
 
     clearAllTransactions() {
