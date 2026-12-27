@@ -12364,6 +12364,7 @@
 
     renderLedgerTable(transactions) {
       const tbody = document.getElementById('ledger-table-body');
+      const mobileContainer = document.getElementById('ledger-mobile-cards');
       const emptyState = document.getElementById('ledger-empty-state');
       const table = document.getElementById('ledger-table');
       const showingCount = document.getElementById('ledger-showing-count');
@@ -12374,14 +12375,17 @@
 
       if (!tbody) return;
       tbody.innerHTML = '';
+      if (mobileContainer) mobileContainer.innerHTML = '';
 
       if (transactions.length === 0) {
         table.classList.add('hidden');
+        if (mobileContainer) mobileContainer.classList.add('hidden');
         emptyState.classList.remove('hidden');
         return;
       }
 
       table.classList.remove('hidden');
+      if (mobileContainer) mobileContainer.classList.remove('hidden');
       emptyState.classList.add('hidden');
 
       transactions.forEach(tx => {
@@ -12443,6 +12447,50 @@
           </td>
         `;
         tbody.appendChild(tr);
+
+        if (mobileContainer) {
+          const card = document.createElement('div');
+          card.className = 'p-4 space-y-2.5 hover:bg-slate-50 transition';
+          card.innerHTML = `
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <div class="flex items-center gap-1.5 flex-wrap">
+                  <span class="font-mono text-[11px] font-semibold text-slate-500">${tx.date}</span>
+                  <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-800 text-[11px] font-bold">${part ? part.name : 'Unassigned'}</span>
+                  <span class="px-2 py-0.5 rounded-md bg-brand-50 text-brand-700 text-[11px] font-semibold">${cat ? cat.name : 'Unassigned'}</span>
+                </div>
+                <div class="text-sm font-bold text-slate-900 mt-1">${tx.personName || '—'}</div>
+              </div>
+              <div class="text-right flex-shrink-0">
+                <div class="font-mono font-extrabold text-base text-slate-900">${formatCurrency(tx.amount)}</div>
+                <span class="inline-block mt-0.5 px-2 py-0.5 rounded-full border text-[10px] font-semibold ${modeBadgeClasses[tx.paymentMode] || 'bg-slate-100 text-slate-700'}">
+                  ${tx.paymentMode}
+                </span>
+              </div>
+            </div>
+            ${tx.notes && tx.notes !== '-' ? `<p class="text-xs text-slate-600 bg-slate-50 rounded-lg px-2.5 py-1.5 border border-slate-100">${tx.notes}</p>` : ''}
+            <div class="flex items-center justify-between gap-2 pt-1">
+              <div class="flex flex-col items-start">
+                <select onchange="app.togglePaidStatus('${tx.id}', this.value)"
+                  class="px-3 py-1.5 rounded-lg border text-xs font-bold cursor-pointer transition ${tx.paidStatus === 'Paid' ? 'bg-emerald-50 text-emerald-700 border-emerald-300' : 'bg-slate-50 text-slate-600 border-slate-200'}">
+                  <option value="Unpaid" ${tx.paidStatus !== 'Paid' ? 'selected' : ''}>Unpaid</option>
+                  <option value="Paid" ${tx.paidStatus === 'Paid' ? 'selected' : ''}>Paid</option>
+                </select>
+                ${tx.paidStatus === 'Paid' ? `<span class="text-[10px] font-semibold text-emerald-700 mt-1">${tx.paidNote || 'Paid'}</span>` : ''}
+              </div>
+              <div class="flex items-center gap-1.5">
+                ${tx.media ? `<button type="button" onclick="app.viewTransactionMedia('${tx.id}')" class="px-2.5 py-1.5 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-bold flex items-center gap-1"><i data-lucide="paperclip" class="w-3.5 h-3.5"></i> Media</button>` : ''}
+                <button onclick="app.openEditTransactionModal('${tx.id}')" class="p-2 text-slate-500 hover:text-brand-600 rounded-lg bg-slate-100 hover:bg-slate-200 transition" title="Edit">
+                  <i data-lucide="edit-2" class="w-4 h-4"></i>
+                </button>
+                <button onclick="app.deleteTransaction('${tx.id}')" class="p-2 text-slate-500 hover:text-rose-600 rounded-lg bg-slate-100 hover:bg-rose-50 transition" title="Delete">
+                  <i data-lucide="trash-2" class="w-4 h-4"></i>
+                </button>
+              </div>
+            </div>
+          `;
+          mobileContainer.appendChild(card);
+        }
       });
 
       if (window.lucide) lucide.createIcons();
